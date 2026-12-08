@@ -1,293 +1,7 @@
 {
-  "generatedAt": "2026-12-07T03:52:45.299Z",
-  "count": 6559,
+  "generatedAt": "2026-12-08T00:08:09.699Z",
+  "count": 6585,
   "events": [
-    {
-      "id": "jambase:16169673",
-      "title": "GWAR",
-      "category": "music",
-      "city": "McKees Rocks",
-      "state": "PA",
-      "venue": "Roxian Theatre",
-      "start": "2026-12-06T18:00:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/gwar-roxian-theatre-20261206",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2024/04/gwar-1480x832.jpg",
-      "lat": 40.4646,
-      "lon": -80.059
-    },
-    {
-      "id": "jambase:16025011",
-      "title": "The Rock Orchestra",
-      "category": "music",
-      "city": "Reading",
-      "state": "PA",
-      "venue": "Santander Performing Arts Center",
-      "start": "2026-12-06T19:00:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/the-rock-orchestra-by-candlelight-the-santander-performing-arts-center-20261206",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
-      "lat": 40.3379,
-      "lon": -75.9264
-    },
-    {
-      "id": "jambase:14925238",
-      "title": "Sabaton",
-      "category": "music",
-      "city": "Washington",
-      "state": "MD",
-      "venue": "The Theater at MGM National Harbor",
-      "start": "2026-12-06T19:00:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/sabaton-the-theater-at-mgm-national-harbor-20261206",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2019/10/sabaton-ticketmaster-ram-1480x832.jpg",
-      "lat": 38.7964,
-      "lon": -77.0082
-    },
-    {
-      "id": "jambase:16328870",
-      "title": "Death From Above 1979",
-      "category": "music",
-      "city": "Pittsburgh",
-      "state": "PA",
-      "venue": "Thunderbird Café & Music Hall",
-      "start": "2026-12-06T20:00:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/death-from-above-1979-thunderbird-cafe-music-hall-20261206",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2022/03/death-from-above-1979-1648000270-1480x832.png",
-      "lat": 40.4696,
-      "lon": -79.9615,
-      "neighborhood": "Central Lawrenceville"
-    },
-    {
-      "id": "ticketmaster:k7vGF_A1t81zI",
-      "title": "The Museum At Bethel Woods: Story of 60s & Woodstock",
-      "category": "theater",
-      "city": "Bethel",
-      "state": "NY",
-      "venue": "The Museum at Bethel Woods",
-      "start": "2026-12-07T10:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-museum-at-bethel-woods-story-bethel-new-york-12-07-2026/event/00006452A940AE28",
-      "source": "ticketmaster",
-      "lat": 41.69631204,
-      "lon": -74.87754464,
-      "neighborhood": "Bethel"
-    },
-    {
-      "id": "ticketmaster:LvZ18QlT2_nUFcSRWrB3E",
-      "title": "The Sports Museum Tour",
-      "category": "sports",
-      "city": "Boston",
-      "state": "MA",
-      "venue": "The Sports Museum",
-      "start": "2026-12-07T10:00:00",
-      "isFree": false,
-      "url": "https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=ticketmaster",
-      "source": "ticketmaster",
-      "lat": 42.36606,
-      "lon": -71.060956,
-      "neighborhood": "West End"
-    },
-    {
-      "id": "ticketmaster:17GZv0G6C53PUF8",
-      "title": "New York Islanders vs. Colorado Avalanche",
-      "category": "sports",
-      "city": "Belmont Park",
-      "state": "NY",
-      "venue": "UBS Arena",
-      "start": "2026-12-07T13:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/new-york-islanders-vs-colorado-avalanche-belmont-park-new-york-12-07-2026/event/300064E2D2976210",
-      "source": "ticketmaster",
-      "lat": 40.71179844,
-      "lon": -73.72602467
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1Afofbf",
-      "title": "The Shining (1980)",
-      "category": "other",
-      "city": "Rutherford",
-      "state": "NJ",
-      "venue": "Williams Center - Cinema Underground - Rutherford",
-      "start": "2026-12-07T17:00:00",
-      "isFree": false,
-      "priceMin": 13.63,
-      "priceMax": 15.69,
-      "url": "https://www.ticketweb.com/event/the-shining-1980-williams-center-cinema-tickets/14454614",
-      "source": "ticketmaster",
-      "lat": 40.82711,
-      "lon": -74.10333
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1AfofOf",
-      "title": "Punch Drunk Love (2002)",
-      "category": "other",
-      "city": "Rutherford",
-      "state": "NJ",
-      "venue": "Williams Center - Cinema Underground - Rutherford",
-      "start": "2026-12-07T17:15:00",
-      "isFree": false,
-      "priceMin": 13.63,
-      "priceMax": 15.69,
-      "url": "https://www.ticketweb.com/event/punch-drunk-love-2002-williams-center-cinema-tickets/14454814",
-      "source": "ticketmaster",
-      "lat": 40.82711,
-      "lon": -74.10333
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AA7OuM",
-      "title": "Army Black Knights Mens Basketball",
-      "category": "sports",
-      "city": "West Point",
-      "state": "NY",
-      "venue": "Christl Arena",
-      "start": "2026-12-07T18:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7OuM",
-      "source": "ticketmaster",
-      "lat": 41.3927,
-      "lon": -73.974098
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AA7eef",
-      "title": "Rhode Island Rams Womens Basketball vs. Providence College Friars Womens Basketball",
-      "category": "sports",
-      "city": "Kingston",
-      "state": "RI",
-      "venue": "Ryan Center",
-      "start": "2026-12-07T18:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7eef",
-      "source": "ticketmaster",
-      "lat": 41.479599,
-      "lon": -71.520699,
-      "neighborhood": "Kingston"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1A4ZtFS",
-      "title": "Distant - Into Despair Tour",
-      "category": "music",
-      "city": "Rochester",
-      "state": "NY",
-      "venue": "The Montage Music Hall",
-      "start": "2026-12-07T19:00:00",
-      "isFree": false,
-      "priceMin": 27.63,
-      "priceMax": 27.63,
-      "url": "https://www.ticketweb.com/event/distant-into-despair-the-montage-music-hall-tickets/15029233",
-      "source": "ticketmaster",
-      "lat": 43.15602,
-      "lon": -77.60218,
-      "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:vv1AeZk4aGkder5Eb",
-      "title": "Seton Hall Pirates Men's Basketball vs. NJIT Men's Basketball",
-      "category": "sports",
-      "city": "Newark",
-      "state": "NJ",
-      "venue": "Prudential Center",
-      "start": "2026-12-07T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/seton-hall-pirates-mens-basketball-vs-newark-new-jersey-12-07-2026/event/02006549C278B9D8",
-      "source": "ticketmaster",
-      "lat": 40.73340555,
-      "lon": -74.17121214,
-      "neighborhood": "Central Ward"
-    },
-    {
-      "id": "ticketmaster:vv17FZ_oGkYypmmN",
-      "title": "Punch Line Philly Open Mic Night",
-      "category": "comedy",
-      "city": "Philadelphia",
-      "state": "PA",
-      "venue": "Punch Line Philly Callback Bar",
-      "start": "2026-12-07T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/punch-line-philly-open-mic-night-philadelphia-pennsylvania-12-07-2026/event/0200651C395AEBA3",
-      "source": "ticketmaster",
-      "lat": 39.96545508,
-      "lon": -75.1352,
-      "neighborhood": "North Philadelphia"
-    },
-    {
-      "id": "ticketmaster:LvZ18Qmti-EBT0tmmIgRO",
-      "title": "Our Moment Montgomery Inaugural Gala",
-      "category": "other",
-      "city": "Silver Spring",
-      "state": "MD",
-      "venue": "The Fillmore Silver Spring",
-      "start": "2026-12-07T19:00:00",
-      "isFree": false,
-      "url": "https://www.universe.com/events/our-moment-montgomery-inaugural-gala-tickets-67NXPS?ref=ticketmaster",
-      "source": "ticketmaster",
-      "lat": 38.99734055,
-      "lon": -77.02746183,
-      "neighborhood": "Downtown Silver Spring"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAvdff",
-      "title": "Maryland Terrapins Womens Basketball vs. Lehigh Mountain Hawks Womens Basketball",
-      "category": "sports",
-      "city": "College Park",
-      "state": "MD",
-      "venue": "Xfinity Center - MD",
-      "start": "2026-12-07T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvdff",
-      "source": "ticketmaster",
-      "lat": 38.992001,
-      "lon": -76.952797
-    },
-    {
-      "id": "ticketmaster:1AvfZ_8GkU_qIXn",
-      "title": "Montell Fish - The Nest Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2026-12-07T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/montell-fish-the-nest-tour-washington-district-of-columbia-12-07-2026/event/1500650D99768FAA",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7P0Fv",
-      "title": "Drunk Shakespeare: A Drunk Christmas Carol (21+ Event)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Sage",
-      "start": "2026-12-07T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0Fv",
-      "source": "ticketmaster",
-      "lat": 38.904202,
-      "lon": -77.031502,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:vv177Z_pGknOWtC4",
-      "title": "Local Artist Series: Danny Bedrosian and Secret Army",
-      "category": "music",
-      "city": "Portsmouth",
-      "state": "NH",
-      "venue": "Jimmy's Jazz and Blues Club",
-      "start": "2026-12-07T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/local-artist-series-danny-bedrosian-and-portsmouth-new-hampshire-12-07-2026/event/0100656AA0F69395",
-      "source": "ticketmaster",
-      "lat": 43.07634404,
-      "lon": -70.76009881
-    },
     {
       "id": "jambase:14972189",
       "title": "LeAnn Rimes",
@@ -302,6 +16,22 @@
       "image": "https://www.jambase.com/wp-content/uploads/2017/04/leann-rimes-leann-rimes-8ec3faab-280e-4466-a554-04b1b8abfb8f_170241_TABLET_LANDSCAPE_LARGE_16_9-1480x832.jpg",
       "lat": 40.9155,
       "lon": -73.1228
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1Afofr7",
+      "title": "Punch Drunk Love (2002)",
+      "category": "other",
+      "city": "Rutherford",
+      "state": "NJ",
+      "venue": "Williams Center - Cinema Underground - Rutherford",
+      "start": "2026-12-07T19:15:00",
+      "isFree": false,
+      "priceMin": 13.63,
+      "priceMax": 15.69,
+      "url": "https://www.ticketweb.com/event/punch-drunk-love-2002-williams-center-cinema-tickets/14454784",
+      "source": "ticketmaster",
+      "lat": 40.82711,
+      "lon": -74.10333
     },
     {
       "id": "ticketmaster:rZ7HnEZ1Af8aZ0",
@@ -362,6 +92,22 @@
       "source": "ticketmaster",
       "lat": 42.123001,
       "lon": -80.085503
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1AfofbV",
+      "title": "The Shining (1980)",
+      "category": "other",
+      "city": "Rutherford",
+      "state": "NJ",
+      "venue": "Williams Center - Cinema Underground - Rutherford",
+      "start": "2026-12-07T19:45:00",
+      "isFree": false,
+      "priceMin": 13.63,
+      "priceMax": 15.69,
+      "url": "https://www.ticketweb.com/event/the-shining-1980-williams-center-cinema-tickets/14454634",
+      "source": "ticketmaster",
+      "lat": 40.82711,
+      "lon": -74.10333
     },
     {
       "id": "ticketmaster:k7vGF_2eD4As3",
@@ -969,6 +715,21 @@
       "lat": 41.8088,
       "lon": -72.248703,
       "neighborhood": "Storrs"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAvoe9",
+      "title": "Providence College Friars Mens Basketball vs. Fairfield University Stags Mens Basketball",
+      "category": "sports",
+      "city": "Providence",
+      "state": "RI",
+      "venue": "Amica Mutual Pavilion",
+      "start": "2026-12-08T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvoe9",
+      "source": "ticketmaster",
+      "lat": 41.8204,
+      "lon": -71.412804,
+      "neighborhood": "Downtown Providence"
     },
     {
       "id": "ticketmaster:vv1AvZk44GkecniK2",
@@ -4136,21 +3897,6 @@
       "neighborhood": "Hamilton District"
     },
     {
-      "id": "ticketmaster:1AdZZ_8GkUGYsXu",
-      "title": "76ers V Pistons - Parking Event",
-      "category": "other",
-      "city": "Philadelphia",
-      "state": "PA",
-      "venue": "Xfinity Mobile Arena",
-      "start": "2026-12-10T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/76ers-v-pistons-parking-event-philadelphia-pennsylvania-12-10-2026/event/3000650D8CC31F8D",
-      "source": "ticketmaster",
-      "lat": 39.904551,
-      "lon": -75.1736273,
-      "neighborhood": "South Philadelphia East"
-    },
-    {
       "id": "ticketmaster:1AdZZ_8GkwE20by",
       "title": "Philadelphia 76ers vs. Detroit Pistons",
       "category": "sports",
@@ -5126,14 +4872,14 @@
       "category": "music",
       "city": "Boston",
       "state": "MA",
-      "venue": "Roadrunner-Boston",
+      "venue": "Royale Boston",
       "start": "2026-12-10T20:00:00",
       "isFree": false,
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70w7P",
       "source": "ticketmaster",
-      "lat": 42.3489,
-      "lon": -71.156502,
-      "neighborhood": "Brighton"
+      "lat": 42.349602,
+      "lon": -71.075302,
+      "neighborhood": "Prudential / St. Botolph"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvAGJ",
@@ -5710,6 +5456,36 @@
       "neighborhood": "Bethel"
     },
     {
+      "id": "ticketmaster:k7vGF_fhVehYA",
+      "title": "Peace, Love & Lights",
+      "category": "other",
+      "city": "Bethel",
+      "state": "NY",
+      "venue": "Bethel Woods Center for the Arts",
+      "start": "2026-12-11T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/peace-love-lights-bethel-new-york-12-11-2026/event/00006546F409BC05",
+      "source": "ticketmaster",
+      "lat": 41.69688884,
+      "lon": -74.8779738,
+      "neighborhood": "Bethel"
+    },
+    {
+      "id": "ticketmaster:k7vGF_pUmCjhI",
+      "title": "Treat Box at Peace, Love & Lights",
+      "category": "other",
+      "city": "Bethel",
+      "state": "NY",
+      "venue": "Bethel Woods Center for the Arts",
+      "start": "2026-12-11T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/treat-box-at-peace-love-lights-bethel-new-york-12-11-2026/event/0000656DAE39C6E8",
+      "source": "ticketmaster",
+      "lat": 41.69688884,
+      "lon": -74.8779738,
+      "neighborhood": "Bethel"
+    },
+    {
       "id": "ticketmaster:rZ7HnEZ1AfGIfV",
       "title": "Bingo Loco presents Name That Song (Early Show)",
       "category": "other",
@@ -5798,6 +5574,35 @@
       "source": "ticketmaster",
       "lat": 38.798398,
       "lon": -77.178967
+    },
+    {
+      "id": "ticketmaster:k7vGF_phY86Qa",
+      "title": "Frank Torchio Sings Sinatra",
+      "category": "music",
+      "city": "Nichols",
+      "state": "NY",
+      "venue": "Tioga Downs",
+      "start": "2026-12-11T18:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/frank-torchio-sings-sinatra-nichols-new-york-12-11-2026/event/00006566F0407689",
+      "source": "ticketmaster",
+      "lat": 42.025497,
+      "lon": -76.415274
+    },
+    {
+      "id": "ticketmaster:k7vGF_pnsRVLu",
+      "title": "Feast of The 7 Fishes",
+      "category": "other",
+      "city": "Bethel",
+      "state": "NY",
+      "venue": "Bethel Woods Center for the Arts",
+      "start": "2026-12-11T18:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/feast-of-the-7-fishes-bethel-new-york-12-11-2026/event/0000656AB1BF47CD",
+      "source": "ticketmaster",
+      "lat": 41.69688884,
+      "lon": -74.8779738,
+      "neighborhood": "Bethel"
     },
     {
       "id": "ticketmaster:rZ7HnEZ1AfFAef",
@@ -5931,6 +5736,126 @@
       "lat": 40.26183,
       "lon": -76.88517,
       "neighborhood": "Downtown Harrisburg"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAv018",
+      "title": "A Christmas Carol",
+      "category": "other",
+      "city": "Port Jefferson",
+      "state": "NY",
+      "venue": "Theatre Three - NY",
+      "start": "2026-12-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv018",
+      "source": "ticketmaster",
+      "lat": 40.950298,
+      "lon": -73.061699
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAvNvN",
+      "title": "How the Grinch Stole Christmas",
+      "category": "theater",
+      "city": "Northport",
+      "state": "NY",
+      "venue": "John W Engeman Theater",
+      "start": "2026-12-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvNvN",
+      "source": "ticketmaster",
+      "lat": 40.909599,
+      "lon": -73.323097
+    },
+    {
+      "id": "ticketmaster:k7vGF_2FFB4kR",
+      "title": "The Christmas Show",
+      "category": "theater",
+      "city": "Staten Island",
+      "state": "NY",
+      "venue": "St. George Theatre",
+      "start": "2026-12-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/the-christmas-show-staten-island-new-york-12-11-2026/event/000064F208E951AF",
+      "source": "ticketmaster",
+      "lat": 40.6422839,
+      "lon": -74.077484,
+      "neighborhood": "Mid Island"
+    },
+    {
+      "id": "ticketmaster:k7vGF_KNPGi2u",
+      "title": "GC Productions presents Winter Enchanted",
+      "category": "theater",
+      "city": "Rochester",
+      "state": "NY",
+      "venue": "Kodak Center",
+      "start": "2026-12-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/gc-productions-presents-winter-enchanted-rochester-new-york-12-11-2026/event/00006538E532C3CD",
+      "source": "ticketmaster",
+      "lat": 43.201094,
+      "lon": -77.6402098,
+      "neighborhood": "Maplewood Historic District"
+    },
+    {
+      "id": "ticketmaster:k7vGF_KkP_wOs",
+      "title": "Catskill Ballet Presents The Nutcracker",
+      "category": "theater",
+      "city": "Kingston",
+      "state": "NY",
+      "venue": "Ulster Performing Arts Center",
+      "start": "2026-12-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/catskill-ballet-presents-the-nutcracker-kingston-new-york-12-11-2026/event/00006531A5672831",
+      "source": "ticketmaster",
+      "lat": 41.929119,
+      "lon": -74.004568
+    },
+    {
+      "id": "ticketmaster:k7vGF_okYEiYD",
+      "title": "Syracuse Crunch vs. Utica Comets",
+      "category": "sports",
+      "city": "Syracuse",
+      "state": "NY",
+      "venue": "Upstate Medical University Arena at The Oncenter War Memorial",
+      "start": "2026-12-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/syracuse-crunch-vs-utica-comets-syracuse-new-york-12-11-2026/event/00006511B09ECC3B",
+      "source": "ticketmaster",
+      "lat": 43.04488614,
+      "lon": -76.14804737,
+      "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1A4vdZS",
+      "title": "Cruel Summer - A Tribute to Taylor Swift",
+      "category": "music",
+      "city": "Syracuse",
+      "state": "NY",
+      "venue": "Middle Ages Music Hall",
+      "start": "2026-12-11T19:00:00",
+      "isFree": false,
+      "priceMin": 30.86,
+      "priceMax": 30.86,
+      "url": "https://www.ticketweb.com/event/cruel-summer-a-middle-ages-music-hall-tickets/15043033",
+      "source": "ticketmaster",
+      "lat": 43.051315720388,
+      "lon": -76.16164963558,
+      "neighborhood": "Westside"
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1AfuAQ7",
+      "title": "George Wallace",
+      "category": "comedy",
+      "city": "West Nyack",
+      "state": "NY",
+      "venue": "West Nyack Levity Live",
+      "start": "2026-12-11T19:00:00",
+      "isFree": false,
+      "priceMin": 37.17,
+      "priceMax": 107.72,
+      "url": "https://www.ticketweb.com/event/george-wallace-west-nyack-levity-live-tickets/14345684",
+      "source": "ticketmaster",
+      "lat": 41.098096,
+      "lon": -73.957775
     },
     {
       "id": "ticketmaster:1Ae0Z_KGkg6XZxH",
@@ -8463,6 +8388,21 @@
       "lon": -71.26837
     },
     {
+      "id": "ticketmaster:LvZ18QsbveznAG1HVjRYy",
+      "title": "Favela Encantada WORCESTER | Dec 11 @ 158 Garage",
+      "category": "music",
+      "city": "Worcester",
+      "state": "MA",
+      "venue": "158 Sports Grill Garage",
+      "start": "2026-12-11T21:00:00",
+      "isFree": false,
+      "url": "https://www.universe.com/events/favela-encantada-worcester-dec-11-158-garage-tickets-3G9KHZ?ref=ticketmaster",
+      "source": "ticketmaster",
+      "lat": 42.26501,
+      "lon": -71.79983,
+      "neighborhood": "Central Business District"
+    },
+    {
       "id": "ticketmaster:rZ7HnEZ1AfAO40",
       "title": "Xmortis Lounge",
       "category": "music",
@@ -8685,6 +8625,21 @@
       "source": "ticketmaster",
       "lat": 42.395651,
       "lon": -71.069057
+    },
+    {
+      "id": "ticketmaster:vv1AvZkp6Gkdndqgp",
+      "title": "Costa",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "The Grand (Boston)",
+      "start": "2026-12-11T22:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/costa-boston-massachusetts-12-11-2026/event/01006587EA0DDD56",
+      "source": "ticketmaster",
+      "lat": 42.35330048,
+      "lon": -71.04747991,
+      "neighborhood": "D Street / West Broadway"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAA-bU",
@@ -9308,6 +9263,21 @@
       "source": "ticketmaster",
       "lat": 41.466,
       "lon": -72.386497
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAvz3b",
+      "title": "Providence College Friars Mens Basketball vs. Butler University Bulldogs Mens Basketball",
+      "category": "sports",
+      "city": "Providence",
+      "state": "RI",
+      "venue": "Amica Mutual Pavilion",
+      "start": "2026-12-12T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvz3b",
+      "source": "ticketmaster",
+      "lat": 41.8204,
+      "lon": -71.412804,
+      "neighborhood": "Downtown Providence"
     },
     {
       "id": "ticketmaster:vv1AvZk44GkecliKr",
@@ -11389,14 +11359,14 @@
     },
     {
       "id": "ticketmaster:1AvbZ_pGkikm3Dt",
-      "title": "Soulja Boy",
+      "title": "RMU Winterfest featuring Soulja Boy",
       "category": "music",
       "city": "Moon Township",
       "state": "PA",
       "venue": "UPMC Events Center",
       "start": "2026-12-12T20:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/soulja-boy-moon-township-pennsylvania-12-12-2026/event/1600656B06B92EE9",
+      "url": "https://www.ticketmaster.com/rmu-winterfest-featuring-soulja-boy-moon-township-pennsylvania-12-12-2026/event/1600656B06B92EE9",
       "source": "ticketmaster",
       "lat": 40.520236,
       "lon": -80.214785
@@ -13245,6 +13215,21 @@
       "neighborhood": "Fenway–Kenmore"
     },
     {
+      "id": "ticketmaster:1kAOvP-yGAGwdYm",
+      "title": "2026 University Of Pittsburgh Winter Commencement Ceremony ",
+      "category": "other",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "venue": "Petersen Events Center",
+      "start": "2026-12-13T15:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/2026-university-of-pittsburgh-winter-commencement-pittsburgh-pennsylvania-12-13-2026/event/160065879CC83C2E",
+      "source": "ticketmaster",
+      "lat": 40.443061,
+      "lon": -79.962273,
+      "neighborhood": "North Oakland"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A70bF0",
       "title": "Sisters Christmas Catechism",
       "category": "theater",
@@ -14203,21 +14188,6 @@
       "lat": 42.380199,
       "lon": -71.134697,
       "neighborhood": "West Cambridge"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1Af7O77",
-      "title": "HellBound",
-      "category": "music",
-      "city": "Cambridge",
-      "state": "MA",
-      "venue": "Middle East - Upstairs",
-      "start": "2026-12-13T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketweb.com/event/hellbound-middle-east-upstairs-tickets/14120104",
-      "source": "ticketmaster",
-      "lat": 42.36422,
-      "lon": -71.10133,
-      "neighborhood": "Central Square"
     },
     {
       "id": "ticketmaster:rZ7HnEZ1AfZJpf",
@@ -15829,7 +15799,7 @@
     },
     {
       "id": "ticketmaster:rZ7HnEZ1A4vwjN",
-      "title": "James Bruner with special Dippy The Lad",
+      "title": "James Bruner with special guests Malibu and Dippy The Lad",
       "category": "music",
       "city": "Rutherford",
       "state": "NJ",
@@ -15838,7 +15808,7 @@
       "isFree": false,
       "priceMin": 15.69,
       "priceMax": 15.69,
-      "url": "https://www.ticketweb.com/event/james-bruner-with-special-dippy-williams-center-williams-tickets/15072723",
+      "url": "https://www.ticketweb.com/event/james-bruner-with-special-guests-williams-center-williams-tickets/15072723",
       "source": "ticketmaster",
       "lat": 40.82711,
       "lon": -74.10333
@@ -17275,8 +17245,8 @@
       "venue": "Nikki Lopez Philly",
       "start": "2026-12-17T19:00:00",
       "isFree": false,
-      "priceMin": 19.49,
-      "priceMax": 19.49,
+      "priceMin": 28.31,
+      "priceMax": 28.31,
       "url": "https://www.ticketweb.com/event/the-ritualists-jesse-jordan-flock-nikki-lopez-philly-tickets/14451604",
       "source": "ticketmaster",
       "lat": 39.941327,
@@ -23482,22 +23452,6 @@
       "lon": -74.414296
     },
     {
-      "id": "ticketmaster:rZ7HnEZ1AfoobV",
-      "title": "Silent Night, Deadly Night (1984) *Midnight Screening*",
-      "category": "other",
-      "city": "Rutherford",
-      "state": "NJ",
-      "venue": "Williams Center - Cinema Underground - Rutherford",
-      "start": "2026-12-19T23:55:00",
-      "isFree": false,
-      "priceMin": 13.63,
-      "priceMax": 15.69,
-      "url": "https://www.ticketweb.com/event/silent-night-deadly-night-1984-williams-center-cinema-tickets/14451634",
-      "source": "ticketmaster",
-      "lat": 40.82711,
-      "lon": -74.10333
-    },
-    {
       "id": "ticketmaster:vv1AeZk40Gkd8UQ4G",
       "title": "District XII Competitive Spirit Championships ",
       "category": "sports",
@@ -24629,6 +24583,20 @@
       "neighborhood": "College Hill"
     },
     {
+      "id": "ticketmaster:vv1AOvPO_GAubAmL",
+      "title": "A Very Asbury Park Christmas",
+      "category": "music",
+      "city": "Wilmington",
+      "state": "DE",
+      "venue": "The Queen",
+      "start": "2026-12-20T16:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/a-very-asbury-park-christmas-wilmington-delaware-12-20-2026/event/020065819D605B9F",
+      "source": "ticketmaster",
+      "lat": 39.741126,
+      "lon": -75.550253
+    },
+    {
       "id": "ticketmaster:17A8v0G6ui6-Qie",
       "title": "The VCO Presents: Seasonal Serenade",
       "category": "theater",
@@ -24956,6 +24924,21 @@
       "neighborhood": "Central Square"
     },
     {
+      "id": "ticketmaster:vv1avZkp6qUZIZeG8",
+      "title": "Chuckyy, M Row & Pop Kreep at Studio B",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "Big Night Live",
+      "start": "2026-12-20T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/chuckyy-m-row-pop-kreep-at-boston-massachusetts-12-20-2026/event/01006587776028BF",
+      "source": "ticketmaster",
+      "lat": 42.365977,
+      "lon": -71.0617,
+      "neighborhood": "West End"
+    },
+    {
       "id": "ticketmaster:rZ7HnEZ1A4vzoN",
       "title": "Gang Green",
       "category": "music",
@@ -25092,6 +25075,21 @@
       "neighborhood": "Downtown Mall"
     },
     {
+      "id": "ticketmaster:rZ7HnEZ1Af7O77",
+      "title": "HellBound",
+      "category": "music",
+      "city": "Cambridge",
+      "state": "MA",
+      "venue": "Sonia",
+      "start": "2026-12-20T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/hellbound-sonia-tickets/14120104",
+      "source": "ticketmaster",
+      "lat": 42.363501,
+      "lon": -71.10162,
+      "neighborhood": "Cambridgeport"
+    },
+    {
       "id": "ticketmaster:vv177Z_8GkwKg_ki",
       "title": "Boston Celtics vs. Detroit Pistons",
       "category": "sports",
@@ -25162,20 +25160,6 @@
       "source": "ticketmaster",
       "lat": 38.991501,
       "lon": -76.532501
-    },
-    {
-      "id": "ticketmaster:vv1AOvPO_GAubAmL",
-      "title": "A Very Asbury Park Christmas",
-      "category": "music",
-      "city": "Wilmington",
-      "state": "DE",
-      "venue": "The Queen",
-      "start": "2026-12-20T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/a-very-asbury-park-christmas-wilmington-delaware-12-20-2026/event/020065819D605B9F",
-      "source": "ticketmaster",
-      "lat": 39.741126,
-      "lon": -75.550253
     },
     {
       "id": "ticketmaster:1kA8vP8JGA5VKF-",
@@ -26388,14 +26372,14 @@
     },
     {
       "id": "ticketmaster:vv1AvZkfbGkd3-bVm",
-      "title": "SOLD OUT: Stella Cole",
+      "title": "Stella Cole",
       "category": "music",
       "city": "Portsmouth",
       "state": "NH",
       "venue": "Jimmy's Jazz and Blues Club",
       "start": "2026-12-22T19:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/sold-out-stella-cole-portsmouth-new-hampshire-12-22-2026/event/01006518D2858D2E",
+      "url": "https://www.ticketmaster.com/stella-cole-portsmouth-new-hampshire-12-22-2026/event/01006518D2858D2E",
       "source": "ticketmaster",
       "lat": 43.07634404,
       "lon": -70.76009881
@@ -26638,20 +26622,6 @@
       "lat": 42.363809,
       "lon": -71.101423,
       "neighborhood": "Cambridgeport"
-    },
-    {
-      "id": "ticketmaster:vv1AvZkfbGkdKLt9r",
-      "title": "Stella Cole",
-      "category": "music",
-      "city": "Portsmouth",
-      "state": "NH",
-      "venue": "Jimmy's Jazz and Blues Club",
-      "start": "2026-12-22T21:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/stella-cole-portsmouth-new-hampshire-12-22-2026/event/01006518D37E95DE",
-      "source": "ticketmaster",
-      "lat": 43.07634404,
-      "lon": -70.76009881
     },
     {
       "id": "ticketmaster:LvZ18QlT2_nUFcSRWrBKm",
@@ -28798,6 +28768,21 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAAMZb",
+      "title": "JI the Prince of NY",
+      "category": "other",
+      "city": "Hartford",
+      "state": "CT",
+      "venue": "Webster Underground",
+      "start": "2026-12-26T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMZb",
+      "source": "ticketmaster",
+      "lat": 41.739101,
+      "lon": -72.670303,
+      "neighborhood": "South End"
+    },
+    {
       "id": "ticketmaster:vv177Z_4GkljQVIy",
       "title": "ROAR! Comedy: Christine Hurley",
       "category": "comedy",
@@ -28988,6 +28973,21 @@
       "source": "ticketmaster",
       "lat": 42.09535,
       "lon": -71.26837
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAAUo4",
+      "title": "Santo Perreo - Ages 18+",
+      "category": "other",
+      "city": "Worcester",
+      "state": "MA",
+      "venue": "Palladium-MA",
+      "start": "2026-12-26T21:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUo4",
+      "source": "ticketmaster",
+      "lat": 42.2617,
+      "lon": -71.801498,
+      "neighborhood": "Central Business District"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAA-e3",
@@ -32350,6 +32350,21 @@
       "lat": 36.8493416,
       "lon": -76.0194075,
       "neighborhood": "North Virginia Beach"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAAUop",
+      "title": "Broadway Rave - The Musical Theatre Dance Party: Ages 18+",
+      "category": "music",
+      "city": "Worcester",
+      "state": "MA",
+      "venue": "Palladium-MA",
+      "start": "2026-12-30T20:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUop",
+      "source": "ticketmaster",
+      "lat": 42.2617,
+      "lon": -71.801498,
+      "neighborhood": "Central Business District"
     },
     {
       "id": "ticketmaster:1kA8vPuzGA2VV3q",
@@ -38080,6 +38095,21 @@
       "neighborhood": "South Philadelphia East"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAAtoO",
+      "title": "Zoso",
+      "category": "music",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "venue": "Stage AE",
+      "start": "2027-01-08T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtoO",
+      "source": "ticketmaster",
+      "lat": 40.448101,
+      "lon": -79.990898,
+      "neighborhood": "Strip District"
+    },
+    {
       "id": "ticketmaster:rZ7HnEZ1A4vf0S",
       "title": "Tammy Pescatelli",
       "category": "comedy",
@@ -38138,6 +38168,22 @@
       "lat": 39.28763705,
       "lon": -76.60719037,
       "neighborhood": "Inner Harbor"
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1A4efAd",
+      "title": "2027 ONEWE WORLD TOUR 'O! NEW E!volution VI' IN USA Live in Washington, D.C.!",
+      "category": "music",
+      "city": "Bethesda",
+      "state": "MD",
+      "venue": "Bethesda Theater",
+      "start": "2027-01-08T19:00:00",
+      "isFree": false,
+      "priceMin": 25.23,
+      "priceMax": 535.33,
+      "url": "https://www.ticketweb.com/event/2027-onewe-world-tour-o-bethesda-theater-tickets/15094143",
+      "source": "ticketmaster",
+      "lat": 38.98739,
+      "lon": -77.09464
     },
     {
       "id": "ticketmaster:16e0Z_9jeG7cvIL",
@@ -38969,6 +39015,22 @@
       "lat": 38.897412,
       "lon": -77.020029,
       "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1A4e9kK",
+      "title": "The Living Room Presents: The Winter Clothing Swap",
+      "category": "other",
+      "city": "Rutherford",
+      "state": "NJ",
+      "venue": "Williams Center - Williams Center Lounge",
+      "start": "2027-01-09T13:00:00",
+      "isFree": false,
+      "priceMin": 13.63,
+      "priceMax": 13.63,
+      "url": "https://www.ticketweb.com/event/the-living-room-presents-the-williams-center-williams-tickets/15097193",
+      "source": "ticketmaster",
+      "lat": 40.82711,
+      "lon": -74.10333
     },
     {
       "id": "ticketmaster:vv17FZ_oGkl-GclV",
@@ -40059,6 +40121,23 @@
       "lon": -79.972264
     },
     {
+      "id": "ticketmaster:rZ7HnEZ1A4e97S",
+      "title": "Evie Sanguine \"Carnal Mythos\"",
+      "category": "other",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "venue": "Club Cafe",
+      "start": "2027-01-09T20:00:00",
+      "isFree": false,
+      "priceMin": 24.13,
+      "priceMax": 24.13,
+      "url": "https://www.ticketweb.com/event/evie-sanguine-carnal-mythos-club-cafe-tickets/15097133",
+      "source": "ticketmaster",
+      "lat": 40.428909,
+      "lon": -79.986635,
+      "neighborhood": "South Side Flats"
+    },
+    {
       "id": "ticketmaster:vv11FZ_fx_e6P4",
       "title": "Obey Your Master - Metallica Tribute w/ Fatal Aggression",
       "category": "music",
@@ -40883,6 +40962,23 @@
       "source": "ticketmaster",
       "lat": 40.464828,
       "lon": -80.058873
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1A4efAK",
+      "title": "2027 ONEWE WORLD TOUR 'O! NEW E!volution VI' IN USA Live in Philadelphia, PA!",
+      "category": "music",
+      "city": "Philadelphia",
+      "state": "PA",
+      "venue": "Temple Performing Arts Center",
+      "start": "2027-01-10T19:00:00",
+      "isFree": false,
+      "priceMin": 25.23,
+      "priceMax": 535.33,
+      "url": "https://www.ticketweb.com/event/2027-onewe-world-tour-o-temple-performing-arts-center-tickets/15094153",
+      "source": "ticketmaster",
+      "lat": 39.981464,
+      "lon": -75.156792,
+      "neighborhood": "North Philadelphia"
     },
     {
       "id": "ticketmaster:rZ7HnEZ1Af8AvV",
@@ -42562,8 +42658,8 @@
       "venue": "Nikki Lopez Philly",
       "start": "2027-01-15T18:00:00",
       "isFree": false,
-      "priceMin": 21.65,
-      "priceMax": 21.65,
+      "priceMin": 19.49,
+      "priceMax": 19.49,
       "url": "https://www.ticketweb.com/event/goings-lofting-cheer-up-nikki-lopez-philly-tickets/15092923",
       "source": "ticketmaster",
       "lat": 39.941327,
@@ -46900,6 +46996,21 @@
       "lon": -75.554397
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAAtox",
+      "title": "Grits and Eggs Podcast",
+      "category": "other",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "venue": "Stage AE",
+      "start": "2027-01-18T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtox",
+      "source": "ticketmaster",
+      "lat": 40.448101,
+      "lon": -79.990898,
+      "neighborhood": "Strip District"
+    },
+    {
       "id": "ticketmaster:vv1AeZk4kGkdDBTau",
       "title": "Punch Line Philly Open Mic Night",
       "category": "comedy",
@@ -49212,6 +49323,20 @@
       "neighborhood": "Bromo Arts District"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAAs-k",
+      "title": "Lone Star Rodeo",
+      "category": "sports",
+      "city": "Salisbury",
+      "state": "MD",
+      "venue": "Wicomico Civic Center",
+      "start": "2027-01-22T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAs-k",
+      "source": "ticketmaster",
+      "lat": 38.3596,
+      "lon": -75.570503
+    },
+    {
       "id": "ticketmaster:1A4Zk4vGkeOs9MK",
       "title": "Dar Williams",
       "category": "music",
@@ -50085,35 +50210,6 @@
       "neighborhood": "West End"
     },
     {
-      "id": "ticketmaster:16vbZ_3J9G7I4Gq",
-      "title": "Robert Morris University Colonials Womens Hockey vs. Delaware",
-      "category": "sports",
-      "city": "Pittsburgh",
-      "state": "PA",
-      "venue": "Clearview Arena",
-      "start": "2027-01-23T12:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/robert-morris-university-colonials-womens-hockey-pittsburgh-pennsylvania-01-23-2027/event/1600652997A1531D",
-      "source": "ticketmaster",
-      "lat": 40.518858,
-      "lon": -80.150278
-    },
-    {
-      "id": "ticketmaster:vv17FZ_pGkVbsAeQ",
-      "title": "Big Wig That's So Brunch: The Ultimate Drag Experience",
-      "category": "theater",
-      "city": "Philadelphia",
-      "state": "PA",
-      "venue": "Punch Line Philly",
-      "start": "2027-01-23T12:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/big-wig-thats-so-brunch-the-philadelphia-pennsylvania-01-23-2027/event/0200656D18C4509A",
-      "source": "ticketmaster",
-      "lat": 39.965819,
-      "lon": -75.134752,
-      "neighborhood": "North Philadelphia"
-    },
-    {
       "id": "ticketmaster:1AvfZ_oGkTZRF1x",
       "title": "Hot Wheels Monster Trucks Live Color Bash",
       "category": "sports",
@@ -50185,20 +50281,6 @@
       "source": "ticketmaster",
       "lat": 42.177898,
       "lon": -73.333199
-    },
-    {
-      "id": "ticketmaster:1AvbZ_KGkBiq9ws",
-      "title": "Robert Morris University Colonials Mens Basketball vs. IU Indy",
-      "category": "sports",
-      "city": "Moon Township",
-      "state": "PA",
-      "venue": "UPMC Events Center",
-      "start": "2027-01-23T13:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/robert-morris-university-colonials-mens-basketball-moon-township-pennsylvania-01-23-2027/event/1600653EAC757CB1",
-      "source": "ticketmaster",
-      "lat": 40.520236,
-      "lon": -80.214785
     },
     {
       "id": "ticketmaster:Z1r9uZrrZCuZ1AvPMvV",
@@ -50570,6 +50652,21 @@
       "neighborhood": "Lamberts Point"
     },
     {
+      "id": "ticketmaster:G5vVZ_9YRrF_x",
+      "title": "Bob Marley Comedian",
+      "category": "comedy",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Great Cedar Showroom at Foxwoods Resort Casino",
+      "start": "2027-01-23T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/bob-marley-comedian-mashantucket-connecticut-01-23-2027/event/1D00657C2F788662",
+      "source": "ticketmaster",
+      "lat": 41.4489233,
+      "lon": -71.975699,
+      "neighborhood": "Gales Ferry"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAvtPP",
       "title": "Brown University Bears Hockey vs. Princeton Tigers Hockey",
       "category": "sports",
@@ -50702,6 +50799,21 @@
       "source": "ticketmaster",
       "lat": 38.897412,
       "lon": -77.020029,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:1AvfZ_4GkM54Dw8",
+      "title": "THE 30+ PARTY - Millennial Dance Night",
+      "category": "music",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "9:30 CLUB",
+      "start": "2027-01-23T18:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/the-30-party-millennial-dance-night-washington-district-of-columbia-01-23-2027/event/1500655DCB57BC90",
+      "source": "ticketmaster",
+      "lat": 38.91795,
+      "lon": -77.02373,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -51150,6 +51262,20 @@
       "lon": -77.72091
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAAs-6",
+      "title": "Lone Star Rodeo",
+      "category": "sports",
+      "city": "Salisbury",
+      "state": "MD",
+      "venue": "Wicomico Civic Center",
+      "start": "2027-01-23T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAs-6",
+      "source": "ticketmaster",
+      "lat": 38.3596,
+      "lon": -75.570503
+    },
+    {
       "id": "ticketmaster:1A4Zk4vGke-79ya",
       "title": "Dar Williams",
       "category": "music",
@@ -51348,21 +51474,6 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:G5vVZ_38EPLo6",
-      "title": "Bob Marley Comedian",
-      "category": "comedy",
-      "city": "Mashantucket",
-      "state": "CT",
-      "venue": "Great Cedar Showroom at Foxwoods Resort Casino",
-      "start": "2027-01-23T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/bob-marley-comedian-mashantucket-connecticut-01-23-2027/event/1D0065242795F447",
-      "source": "ticketmaster",
-      "lat": 41.4489233,
-      "lon": -71.975699,
-      "neighborhood": "Gales Ferry"
-    },
-    {
       "id": "ticketmaster:G5vVZ_o5Iapug",
       "title": "Celebrity Chef Dine Around",
       "category": "other",
@@ -51527,6 +51638,21 @@
       "neighborhood": "North Virginia Beach"
     },
     {
+      "id": "ticketmaster:vv1AvZkpdGkdL1SD7",
+      "title": "Cosmic Charlie",
+      "category": "music",
+      "city": "Charlottesville",
+      "state": "VA",
+      "venue": "Jefferson Theater",
+      "start": "2027-01-23T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/cosmic-charlie-charlottesville-virginia-01-23-2027/event/01006583DF2B3EC4",
+      "source": "ticketmaster",
+      "lat": 38.03066678,
+      "lon": -78.48125473,
+      "neighborhood": "Downtown Mall"
+    },
+    {
       "id": "jambase:16339605",
       "title": "1964 The Tribute",
       "category": "music",
@@ -51602,21 +51728,6 @@
       "lat": 37.5411,
       "lon": -77.434601,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A70P-t",
-      "title": "Vic DiBitetto",
-      "category": "theater",
-      "city": "Bridgeport",
-      "state": "CT",
-      "venue": "Stress Factory Comedy Club - Bridgeport",
-      "start": "2027-01-23T21:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70P-t",
-      "source": "ticketmaster",
-      "lat": 41.176601,
-      "lon": -73.199997,
-      "neighborhood": "West End/West Side"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA78Zs",
@@ -58541,6 +58652,21 @@
       "lon": -71.086601
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAvt8k",
+      "title": "Bentley Falcons Hockey vs. Holy Cross Crusaders Hockey",
+      "category": "sports",
+      "city": "Waltham",
+      "state": "MA",
+      "venue": "Bentley Arena",
+      "start": "2027-02-05T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvt8k",
+      "source": "ticketmaster",
+      "lat": 42.394402,
+      "lon": -71.216904,
+      "neighborhood": "North Waltham"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AA7kC_",
       "title": "Ben Bankas",
       "category": "other",
@@ -59598,6 +59724,20 @@
       "lon": -73.25247127
     },
     {
+      "id": "ticketmaster:G5vVZ_9Lxcd_9",
+      "title": "PAW Patrol Live! \"A Mighty Adventure\"",
+      "category": "theater",
+      "city": "Wallingford",
+      "state": "CT",
+      "venue": "Toyota Oakdale Theatre",
+      "start": "2027-02-06T18:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/paw-patrol-live-a-mighty-adventure-wallingford-connecticut-02-06-2027/event/1D006577E2B43657",
+      "source": "ticketmaster",
+      "lat": 41.4486599,
+      "lon": -72.846188
+    },
+    {
       "id": "ticketmaster:1A4Zk4FGkdRCcjm",
       "title": "Toby's Dinner Theatre Presents: Grease",
       "category": "theater",
@@ -60061,6 +60201,21 @@
       "lon": -74.444893
     },
     {
+      "id": "ticketmaster:G5vVZ_9YwjbjX",
+      "title": "Aaron Lewis: All Politics Aside Acoustic Tour",
+      "category": "music",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Premier Theater at Foxwoods Resort Casino",
+      "start": "2027-02-06T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/aaron-lewis-all-politics-aside-acoustic-mashantucket-connecticut-02-06-2027/event/1D00657C3271873E",
+      "source": "ticketmaster",
+      "lat": 41.4783608,
+      "lon": -71.9630872,
+      "neighborhood": "Mashantucket"
+    },
+    {
       "id": "ticketmaster:G5vVZ_pKYg7hG",
       "title": "Piff the Magic Dragon",
       "category": "theater",
@@ -60421,6 +60576,20 @@
       "lat": 40.739502,
       "lon": -74.16809,
       "neighborhood": "Central Ward"
+    },
+    {
+      "id": "ticketmaster:G5vVZ_9LxmK_L",
+      "title": "PAW Patrol Live! \"A Mighty Adventure\"",
+      "category": "theater",
+      "city": "Wallingford",
+      "state": "CT",
+      "venue": "Toyota Oakdale Theatre",
+      "start": "2027-02-07T11:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/paw-patrol-live-a-mighty-adventure-wallingford-connecticut-02-07-2027/event/1D006577E2B9365F",
+      "source": "ticketmaster",
+      "lat": 41.4486599,
+      "lon": -72.846188
     },
     {
       "id": "ticketmaster:vv177Z_fGkTlIyup",
@@ -68408,6 +68577,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAAMZ_",
+      "title": "Mya",
+      "category": "music",
+      "city": "Hartford",
+      "state": "CT",
+      "venue": "Webster Theatre",
+      "start": "2027-02-23T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMZ_",
+      "source": "ticketmaster",
+      "lat": 41.739101,
+      "lon": -72.670303,
+      "neighborhood": "South End"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAvwq4",
       "title": "You've Still Got A Friend",
       "category": "other",
@@ -69923,6 +70107,21 @@
       "lon": -74.07022
     },
     {
+      "id": "ticketmaster:G5vVZ_9YYfFQz",
+      "title": "Desi Banks: Yeen Need Nothing Else Tour",
+      "category": "comedy",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Great Cedar Showroom at Foxwoods Resort Casino",
+      "start": "2027-02-26T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/desi-banks-yeen-need-nothing-else-mashantucket-connecticut-02-26-2027/event/1D00657C305086B8",
+      "source": "ticketmaster",
+      "lat": 41.4489233,
+      "lon": -71.975699,
+      "neighborhood": "Gales Ferry"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAZY8S",
       "title": "Cyrano - Musical",
       "category": "theater",
@@ -69994,6 +70193,21 @@
       "source": "ticketmaster",
       "lat": 40.125702,
       "lon": -74.075897
+    },
+    {
+      "id": "ticketmaster:k7vGF_b5atR6S",
+      "title": "Aaron Branch",
+      "category": "comedy",
+      "city": "Newark",
+      "state": "NJ",
+      "venue": "New Jersey Performing Arts Center",
+      "start": "2027-02-26T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/aaron-branch-newark-new-jersey-02-26-2027/event/00006582C9A6F1F3",
+      "source": "ticketmaster",
+      "lat": 40.739502,
+      "lon": -74.16809,
+      "neighborhood": "Central Ward"
     },
     {
       "id": "ticketmaster:G5vVZ_dhlJfEw",
@@ -71010,6 +71224,21 @@
       "lon": -74.41345315
     },
     {
+      "id": "ticketmaster:G5vVZ_9YsJFjf",
+      "title": "24K Magic - The #1 Tribute to Bruno Mars",
+      "category": "music",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Great Cedar Showroom at Foxwoods Resort Casino",
+      "start": "2027-02-27T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/24k-magic-the-1-tribute-to-mashantucket-connecticut-02-27-2027/event/1D00657C31988714",
+      "source": "ticketmaster",
+      "lat": 41.4489233,
+      "lon": -71.975699,
+      "neighborhood": "Gales Ferry"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAvsf-",
       "title": "UConn Huskies Mens Basketball vs. Providence College Friars Mens Basketball",
       "category": "sports",
@@ -71735,6 +71964,21 @@
       "neighborhood": "Central Ward"
     },
     {
+      "id": "ticketmaster:16vfZ_9fJG7XyK2",
+      "title": "KATT WILLIAMS LIVE",
+      "category": "comedy",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "Capital One Arena",
+      "start": "2027-02-28T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/katt-williams-live-washington-district-of-columbia-02-28-2027/event/1500657526FB94CF",
+      "source": "ticketmaster",
+      "lat": 38.897412,
+      "lon": -77.020029,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:17A8v0G61Q3cFPq",
       "title": "Amber Autry: Happy Holler Tour",
       "category": "comedy",
@@ -71941,6 +72185,21 @@
       "neighborhood": "Greenfield"
     },
     {
+      "id": "ticketmaster:1A4Zkp7Gkd9NtUs",
+      "title": "WWE Monday Night RAW",
+      "category": "sports",
+      "city": "Baltimore",
+      "state": "MD",
+      "venue": "CFG Bank Arena",
+      "start": "2027-03-01T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/wwe-monday-night-raw-baltimore-maryland-03-01-2027/event/15006584D78E9DB1",
+      "source": "ticketmaster",
+      "lat": 39.288494,
+      "lon": -76.6187,
+      "neighborhood": "Bromo Arts District"
+    },
+    {
       "id": "ticketmaster:vv1AvZkfzGkeym1AR",
       "title": "Cory Wong featuring dodie with special guest PREP",
       "category": "music",
@@ -72101,6 +72360,21 @@
       "lat": 41.768353,
       "lon": -72.676384,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7k",
+      "title": "A Beautiful Noise",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-03-02T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/a-beautiful-noise-washington-district-of-columbia-03-02-2027/event/Z1r9uZrrZCuZ1AvJv7k",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7x4O4",
@@ -72366,6 +72640,21 @@
       "lat": 41.0507831,
       "lon": -73.5395426,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7F",
+      "title": "A Beautiful Noise",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-03-03T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/a-beautiful-noise-washington-district-of-columbia-03-03-2027/event/Z1r9uZrrZCuZ1AvJv7F",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7x4Of",
@@ -72718,6 +73007,21 @@
       "source": "ticketmaster",
       "lat": 39.162399,
       "lon": -75.519897
+    },
+    {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7a",
+      "title": "A Beautiful Noise",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-03-04T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/a-beautiful-noise-washington-district-of-columbia-03-04-2027/event/Z1r9uZrrZCuZ1AvJv7a",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7x4O_",
@@ -73324,6 +73628,21 @@
       "lon": -77.72091
     },
     {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv78",
+      "title": "A Beautiful Noise",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-03-05T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/a-beautiful-noise-washington-district-of-columbia-03-05-2027/event/Z1r9uZrrZCuZ1AvJv78",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1AvfZ_oGkTegbpD",
       "title": "The High Kings - The Power Of The People 2027 Tour",
       "category": "music",
@@ -73889,6 +74208,21 @@
       "neighborhood": "Downtown Providence"
     },
     {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7K",
+      "title": "A Beautiful Noise",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-03-06T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/a-beautiful-noise-washington-district-of-columbia-03-06-2027/event/Z1r9uZrrZCuZ1AvJv7K",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7x4OK",
       "title": "A Beautiful Noise (Touring)",
       "category": "theater",
@@ -74350,6 +74684,20 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "ticketmaster:1A4Zk4zGkeJC06m",
+      "title": "Beginnings: A Celebration Of The Music Of Chicago",
+      "category": "music",
+      "city": "Hagerstown",
+      "state": "MD",
+      "venue": "The Maryland Theatre",
+      "start": "2027-03-06T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/beginnings-a-celebration-of-the-music-hagerstown-maryland-03-06-2027/event/15006578A63A41EE",
+      "source": "ticketmaster",
+      "lat": 39.641428,
+      "lon": -77.72091
+    },
+    {
       "id": "ticketmaster:1AvfZ_oGkTd4I_0",
       "title": "The High Kings - The Power Of The People 2027 Tour",
       "category": "music",
@@ -74800,6 +75148,21 @@
       "lat": 41.766499,
       "lon": -72.673103,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7f",
+      "title": "A Beautiful Noise",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-03-07T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/a-beautiful-noise-washington-district-of-columbia-03-07-2027/event/Z1r9uZrrZCuZ1AvJv7f",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7x4O9",
@@ -76337,6 +76700,21 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAAMZ6",
+      "title": "Ottawa Charge vs. New York Sirens",
+      "category": "sports",
+      "city": "Hartford",
+      "state": "CT",
+      "venue": "PeoplesBank Arena",
+      "start": "2027-03-12T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMZ6",
+      "source": "ticketmaster",
+      "lat": 41.768353,
+      "lon": -72.676384,
+      "neighborhood": "Downtown"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAebf7",
       "title": "From Ashes To New",
       "category": "music",
@@ -77825,6 +78203,21 @@
       "neighborhood": "Fairview"
     },
     {
+      "id": "ticketmaster:k7vGF_2rjwmKd",
+      "title": "New Jersey Symphony: Joshua Bell leads Beethoven",
+      "category": "theater",
+      "city": "Newark",
+      "state": "NJ",
+      "venue": "New Jersey Performing Arts Center",
+      "start": "2027-03-14T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/new-jersey-symphony-joshua-bell-leads-newark-new-jersey-03-14-2027/event/000064F79CCAE4C3",
+      "source": "ticketmaster",
+      "lat": 40.739502,
+      "lon": -74.16809,
+      "neighborhood": "Central Ward"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAZ_PY",
       "title": "Dead Girls Quinceanera",
       "category": "other",
@@ -77868,6 +78261,20 @@
       "lat": 37.5411,
       "lon": -77.434601,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:G5vVZ_fUypkpi",
+      "title": "Irish-American Comedy & Film Fleadh",
+      "category": "theater",
+      "city": "Red Bank",
+      "state": "NJ",
+      "venue": "The Vogel at Count Basie Center for the Arts",
+      "start": "2027-03-14T15:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/irishamerican-comedy-film-fleadh-red-bank-new-jersey-03-14-2027/event/1D00654DB95865AC",
+      "source": "ticketmaster",
+      "lat": 40.349071,
+      "lon": -74.07022
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7JFbe",
@@ -80238,6 +80645,21 @@
       "lat": 43.6539716,
       "lon": -70.2632924,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:1A4ZkpdGkdQ4aMB",
+      "title": "Offset - The Gmfu Tour",
+      "category": "music",
+      "city": "Silver Spring",
+      "state": "MD",
+      "venue": "The Fillmore Silver Spring",
+      "start": "2027-03-21T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/offset-the-gmfu-tour-silver-spring-maryland-03-21-2027/event/15006583DA549DFA",
+      "source": "ticketmaster",
+      "lat": 38.99734055,
+      "lon": -77.02746183,
+      "neighborhood": "Downtown Silver Spring"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvP_J",
@@ -83195,6 +83617,18 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "todaytix:48621",
+      "title": "I Got 13 Lobotomies & I Feel Fine",
+      "category": "theater",
+      "borough": "Manhattan",
+      "venue": "East Village Basement",
+      "start": "2027-04-08T19:30:00",
+      "isFree": false,
+      "priceMin": 32,
+      "url": "https://www.todaytix.com/nyc/shows/i-got-13-lobotomies-and-i-feel-fine",
+      "source": "todaytix"
+    },
+    {
       "id": "todaytix:48292",
       "title": "What We Talk About When We Talk About Anne Frank",
       "category": "theater",
@@ -84898,6 +85332,21 @@
       "lon": -77.469299
     },
     {
+      "id": "ticketmaster:1AvfZ_9GkBRfJ97",
+      "title": "David Kushner World Tour",
+      "category": "music",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "9:30 CLUB",
+      "start": "2027-04-15T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/david-kushner-world-tour-washington-district-of-columbia-04-15-2027/event/1500657EAF5265C4",
+      "source": "ticketmaster",
+      "lat": 38.91795,
+      "lon": -77.02373,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7JeOe",
       "title": "The 25th Annual Putnam County Spelling Bee",
       "category": "theater",
@@ -85232,6 +85681,21 @@
       "lat": 38.99734055,
       "lon": -77.02746183,
       "neighborhood": "Downtown Silver Spring"
+    },
+    {
+      "id": "ticketmaster:1A4ZkpvGkd5IESL",
+      "title": "Colbie Caillat: Coco 20th Anniversary tour",
+      "category": "music",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "Lincoln Theatre",
+      "start": "2027-04-16T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/colbie-caillat-coco-20th-anniversary-tour-washington-district-of-columbia-04-16-2027/event/15006581CBA27CDF",
+      "source": "ticketmaster",
+      "lat": 38.9174,
+      "lon": -77.028992,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv1a8vP_oqKAzvC",
@@ -86044,6 +86508,21 @@
       "neighborhood": "Bromo Arts District"
     },
     {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7x",
+      "title": "The Who's Tommy",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-04-20T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-20-2027/event/Z1r9uZrrZCuZ1AvJv7x",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7x40I",
       "title": "The Who's Tommy (Touring)",
       "category": "theater",
@@ -86237,6 +86716,21 @@
       "neighborhood": "Bromo Arts District"
     },
     {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7N",
+      "title": "The Who's Tommy",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-04-21T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-21-2027/event/Z1r9uZrrZCuZ1AvJv7N",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7x40J",
       "title": "The Who's Tommy (Touring)",
       "category": "theater",
@@ -86411,6 +86905,21 @@
       "source": "ticketmaster",
       "lat": 39.4029686,
       "lon": -76.5622415
+    },
+    {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv70",
+      "title": "The Who's Tommy",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-04-22T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-22-2027/event/Z1r9uZrrZCuZ1AvJv70",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7x40E",
@@ -86602,6 +87111,21 @@
       "neighborhood": "Downtown Providence"
     },
     {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7P",
+      "title": "The Who's Tommy",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-04-23T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-23-2027/event/Z1r9uZrrZCuZ1AvJv7P",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7x40t",
       "title": "The Who's Tommy (Touring)",
       "category": "theater",
@@ -86645,6 +87169,20 @@
       "lat": 42.987801,
       "lon": -71.465103,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:G5vVZ_93TeKHv",
+      "title": "Scotty McCreery",
+      "category": "music",
+      "city": "Wallingford",
+      "state": "CT",
+      "venue": "Toyota Oakdale Theatre",
+      "start": "2027-04-23T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/scotty-mccreery-wallingford-connecticut-04-23-2027/event/1D006574BF093F01",
+      "source": "ticketmaster",
+      "lat": 41.4486599,
+      "lon": -72.846188
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAA67A",
@@ -86841,6 +87379,21 @@
       "neighborhood": "Bromo Arts District"
     },
     {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7I",
+      "title": "The Who's Tommy",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-04-24T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-24-2027/event/Z1r9uZrrZCuZ1AvJv7I",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7x40s",
       "title": "The Who's Tommy (Touring)",
       "category": "theater",
@@ -86987,6 +87540,21 @@
       "lat": 41.4489233,
       "lon": -71.975699,
       "neighborhood": "Gales Ferry"
+    },
+    {
+      "id": "ticketmaster:G5vVZ_9YSyIro",
+      "title": "Jewel - An Evening with Jewel",
+      "category": "music",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Premier Theater at Foxwoods Resort Casino",
+      "start": "2027-04-24T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/jewel-an-evening-with-jewel-mashantucket-connecticut-04-24-2027/event/1D00657C33E68791",
+      "source": "ticketmaster",
+      "lat": 41.4783608,
+      "lon": -71.9630872,
+      "neighborhood": "Mashantucket"
     },
     {
       "id": "ticketmaster:1AvfZ_fGkVDL-pk",
@@ -87314,6 +87882,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7t",
+      "title": "The Who's Tommy",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The National Theatre",
+      "start": "2027-04-25T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-25-2027/event/Z1r9uZrrZCuZ1AvJv7t",
+      "source": "ticketmaster",
+      "lat": 38.89626652,
+      "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7x40P",
       "title": "The Who's Tommy (Touring)",
       "category": "theater",
@@ -87416,51 +87999,6 @@
       "neighborhood": "Northwest Washington"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A7JbP6",
-      "title": "Washington Nationals vs. Texas Rangers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-26T18:45:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbP6",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
-      "id": "ticketmaster:1A4Zk4eGkdk4KWV",
-      "title": "STRANGERS, FRIENDS, AND LOVERS: A NIGHT OUT WITH ESTHER PEREL",
-      "category": "other",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "DAR Constitution Hall",
-      "start": "2027-04-26T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/strangers-friends-and-lovers-a-night-washington-district-of-columbia-04-26-2027/event/15006542C6553F74",
-      "source": "ticketmaster",
-      "lat": 38.89423638,
-      "lon": -77.04092216,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jerd",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-26T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jerd",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AA7s83",
       "title": "Mat Kearney",
       "category": "music",
@@ -87474,36 +88012,6 @@
       "lat": 43.0695,
       "lon": -70.800797,
       "neighborhood": "Pease"
-    },
-    {
-      "id": "ticketmaster:1A4Zk48GkdtDT8h",
-      "title": "TINASHE - THE SHOW MUST GO ON",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Anthem",
-      "start": "2027-04-26T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-washington-district-of-columbia-04-26-2027/event/15006550E9EFF41B",
-      "source": "ticketmaster",
-      "lat": 38.880099,
-      "lon": -77.026165,
-      "neighborhood": "Southwest Waterfront"
-    },
-    {
-      "id": "ticketmaster:1a4Zk4s0a-kZeud",
-      "title": "Revival: The CCR Story",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Warner Theatre",
-      "start": "2027-04-26T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/revival-the-ccr-story-washington-district-of-columbia-04-26-2027/event/15006571909846C2",
-      "source": "ticketmaster",
-      "lat": 38.8961209,
-      "lon": -77.0296101,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAAIQ6",
@@ -87579,81 +88087,6 @@
       "lon": -75.538597
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A7JbPa",
-      "title": "Washington Nationals vs. Texas Rangers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-27T18:45:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPa",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
-      "id": "ticketmaster:1A4Zk4zGkdJ-b8R",
-      "title": "Elbow - Asleep In The Back 25th Anniversary Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-04-27T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/elbow-asleep-in-the-back-25th-washington-district-of-columbia-04-27-2027/event/15006578E685842F",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOob",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-27T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOob",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:1A4Zk4VGke0za6V",
-      "title": "ADÉLA",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Anthem",
-      "start": "2027-04-27T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/adela-washington-district-of-columbia-04-27-2027/event/15006574A4E091F4",
-      "source": "ticketmaster",
-      "lat": 38.880099,
-      "lon": -77.026165,
-      "neighborhood": "Southwest Waterfront"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4JA",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-27T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4JA",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:G5vVZ_9LHfSVD",
       "title": "Bôa",
       "category": "music",
@@ -87714,51 +88147,6 @@
       "neighborhood": "University Of Maryland"
     },
     {
-      "id": "ticketmaster:1A4Zk4wGkdpBm-p",
-      "title": "Taste of the Draft",
-      "category": "other",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Building Museum",
-      "start": "2027-04-28T16:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/taste-of-the-draft-washington-district-of-columbia-04-28-2027/event/15006572D6EAE856",
-      "source": "ticketmaster",
-      "lat": 38.897296,
-      "lon": -77.017658,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7JbPo",
-      "title": "Washington Nationals vs. Texas Rangers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-28T16:05:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPo",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_pGknJubkc",
-      "title": "Friendly Fires",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-28T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/friendly-fires-washington-district-of-columbia-04-28-2027/event/1500656AA63581AD",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AA7tFe",
       "title": "Wilmington Blue Rocks vs. Brooklyn Cyclones",
       "category": "sports",
@@ -87771,21 +88159,6 @@
       "source": "ticketmaster",
       "lat": 39.722,
       "lon": -75.538597
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOo_",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-28T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOo_",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "todaytix:46911",
@@ -87828,21 +88201,6 @@
       "lat": 41.766499,
       "lon": -72.673103,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4JF",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-28T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4JF",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:1kA8vP38GA2yNZs",
@@ -87890,21 +88248,6 @@
       "neighborhood": "Town Center"
     },
     {
-      "id": "ticketmaster:1A4Zk4VGkdqyxvf",
-      "title": "Beach Weather",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-29T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/beach-weather-washington-district-of-columbia-04-29-2027/event/15006574DDE62054",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AA7tFd",
       "title": "Wilmington Blue Rocks vs. Brooklyn Cyclones",
       "category": "sports",
@@ -87934,34 +88277,19 @@
       "neighborhood": "Ednor Gardens-Lakeside"
     },
     {
-      "id": "ticketmaster:1A4Zk4wGkd6CjBM",
-      "title": "Michelle Zauner | Thank You for Your Suffering",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Lincoln Theatre",
+      "id": "ticketmaster:vv1AvZkpvGkdK_ulU",
+      "title": "Jon Pardi: Gamblin' Man Tour 2027",
+      "category": "music",
+      "city": "Portland",
+      "state": "ME",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-04-29T19:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/michelle-zauner-thank-you-for-your-washington-district-of-columbia-04-29-2027/event/15006572C739CEB7",
+      "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-portland-maine-04-29-2027/event/01006581D364DAF6",
       "source": "ticketmaster",
-      "lat": 38.9174,
-      "lon": -77.028992,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOoO",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-29T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoO",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAZOZp",
@@ -88465,6 +88793,21 @@
       "lon": -76.779404
     },
     {
+      "id": "ticketmaster:16vfZ_b7fG7Ijsw",
+      "title": "Circa Survive",
+      "category": "music",
+      "city": "Baltimore",
+      "state": "MD",
+      "venue": "Nevermore Hall",
+      "start": "2027-05-04T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/circa-survive-baltimore-maryland-05-04-2027/event/1500658114A1CC72",
+      "source": "ticketmaster",
+      "lat": 39.290443,
+      "lon": -76.612333,
+      "neighborhood": "Downtown"
+    },
+    {
       "id": "todaytix:48287",
       "title": "Meet Me at the End of the World",
       "category": "theater",
@@ -88727,6 +89070,17 @@
       "source": "ticketmaster",
       "lat": 39.375599,
       "lon": -77.469299
+    },
+    {
+      "id": "todaytix:48622",
+      "title": "Cuete",
+      "category": "theater",
+      "borough": "Manhattan",
+      "venue": "TBA",
+      "start": "2027-05-06T19:30:00",
+      "isFree": false,
+      "url": "https://www.todaytix.com/nyc",
+      "source": "todaytix"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7P_Pa",
@@ -88992,6 +89346,21 @@
       "source": "ticketmaster",
       "lat": 42.987801,
       "lon": -71.465103,
+      "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAAU3k",
+      "title": "DJ Trixie Mattel's Super Disco North America - Ages 18+",
+      "category": "theater",
+      "city": "New Haven",
+      "state": "CT",
+      "venue": "College Street Music Hall",
+      "start": "2027-05-07T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAU3k",
+      "source": "ticketmaster",
+      "lat": 41.306801,
+      "lon": -72.925201,
       "neighborhood": "Downtown"
     },
     {
@@ -90699,6 +91068,21 @@
       "lat": 41.8204,
       "lon": -71.412804,
       "neighborhood": "Downtown Providence"
+    },
+    {
+      "id": "ticketmaster:G5vVZ_9YVqFrg",
+      "title": "Masters of the Mic featuring Doug E. Fresh",
+      "category": "music",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Premier Theater at Foxwoods Resort Casino",
+      "start": "2027-05-22T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/masters-of-the-mic-featuring-doug-mashantucket-connecticut-05-22-2027/event/1D00657C347487B5",
+      "source": "ticketmaster",
+      "lat": 41.4783608,
+      "lon": -71.9630872,
+      "neighborhood": "Mashantucket"
     },
     {
       "id": "ticketmaster:1A4Zk4PGkdb-yv-",
@@ -94365,6 +94749,20 @@
       "lon": -75.538597
     },
     {
+      "id": "ticketmaster:vv1AvZkpeGkdrVqTi",
+      "title": "Third Eye Blind & 311",
+      "category": "music",
+      "city": "Gilford",
+      "state": "NH",
+      "venue": "BankNH Pavilion",
+      "start": "2027-07-10T18:15:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/third-eye-blind-311-gilford-new-hampshire-07-10-2027/event/01006582DED1DFEC",
+      "source": "ticketmaster",
+      "lat": 43.580124,
+      "lon": -71.412946
+    },
+    {
       "id": "ticketmaster:vv177Z_9GksMgKNi",
       "title": "Little River Band",
       "category": "music",
@@ -94408,6 +94806,20 @@
       "lon": -71.412946
     },
     {
+      "id": "ticketmaster:vv1AvZkpvGkeSi1GY",
+      "title": "Styx & Chicago: The Windy Cities Tour ",
+      "category": "music",
+      "city": "Bangor",
+      "state": "ME",
+      "venue": "Maine Savings Amphitheater",
+      "start": "2027-07-13T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/styx-chicago-the-windy-cities-tour-bangor-maine-07-13-2027/event/01006581B3B0A330",
+      "source": "ticketmaster",
+      "lat": 44.79504302,
+      "lon": -68.77376966
+    },
+    {
       "id": "ticketmaster:G5vVZ_frZVo-C",
       "title": "Matchbox Twenty - 30",
       "category": "music",
@@ -94436,6 +94848,21 @@
       "lat": 42.987801,
       "lon": -71.465103,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:G5vVZ_9S1mSUA",
+      "title": "Chicago & Styx: The Windy Cities Tour",
+      "category": "music",
+      "city": "Uncasville",
+      "state": "CT",
+      "venue": "Mohegan Sun Arena",
+      "start": "2027-07-16T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/chicago-styx-the-windy-cities-tour-uncasville-connecticut-07-16-2027/event/1D00657CCABB3D85",
+      "source": "ticketmaster",
+      "lat": 41.4915974,
+      "lon": -72.0914563,
+      "neighborhood": "Uncasville"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvMQv",
@@ -94537,6 +94964,21 @@
       "lat": 42.987801,
       "lon": -71.465103,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:1A4ZkpeGkdqdlUu",
+      "title": "Third Eye Blind & 311",
+      "category": "music",
+      "city": "Columbia",
+      "state": "MD",
+      "venue": "Merriweather Post Pavilion",
+      "start": "2027-07-17T18:15:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/third-eye-blind-311-columbia-maryland-07-17-2027/event/15006582DD0EBD8D",
+      "source": "ticketmaster",
+      "lat": 39.209019,
+      "lon": -76.862583,
+      "neighborhood": "Town Center"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7Jpbf",
@@ -95033,6 +95475,21 @@
       "lon": -76.779404
     },
     {
+      "id": "ticketmaster:G5vVZ_b24NAoZ",
+      "title": "Creed - the ONE tour",
+      "category": "music",
+      "city": "Hartford",
+      "state": "CT",
+      "venue": "The Meadows Music Theatre",
+      "start": "2027-07-27T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/creed-the-one-tour-hartford-connecticut-07-27-2027/event/1D006583D58C5440",
+      "source": "ticketmaster",
+      "lat": 41.7801718,
+      "lon": -72.6693191,
+      "neighborhood": "North Meadows"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AA7tFM",
       "title": "Wilmington Blue Rocks vs. Jersey Shore BlueClaws",
       "category": "sports",
@@ -95422,6 +95879,17 @@
       "lat": 39.293999,
       "lon": -76.622597,
       "neighborhood": "University Of Maryland"
+    },
+    {
+      "id": "todaytix:48623",
+      "title": "Prophets & Harbingers",
+      "category": "theater",
+      "borough": "Manhattan",
+      "venue": "TBA",
+      "start": "2027-08-06T19:30:00",
+      "isFree": false,
+      "url": "https://www.todaytix.com/nyc",
+      "source": "todaytix"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvM_3",
@@ -96163,8 +96631,8 @@
       "lon": -76.779404
     },
     {
-      "id": "serpapi:saz-n-latin-food-festival-taste-of-latin-american-food-greenwood-park-2027-08-22",
-      "title": "Sazón Latin Food Festival: Taste of Latin American Food",
+      "id": "serpapi:saz-n-latin-food-festival-greenwood-park-2027-08-22",
+      "title": "Sazón Latin Food Festival",
       "category": "food",
       "borough": "Manhattan",
       "venue": "Greenwood Park",
@@ -96729,96 +97197,6 @@
       "start": "2027-09-12T13:35:00",
       "isFree": false,
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jp_Z",
-      "source": "ticketmaster",
-      "lat": 39.293999,
-      "lon": -76.622597,
-      "neighborhood": "University Of Maryland"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jp_v",
-      "title": "Baltimore Orioles vs. Cincinnati Reds",
-      "category": "sports",
-      "city": "Baltimore",
-      "state": "MD",
-      "venue": "Camden Yards",
-      "start": "2027-09-21T18:35:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jp_v",
-      "source": "ticketmaster",
-      "lat": 39.293999,
-      "lon": -76.622597,
-      "neighborhood": "University Of Maryland"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jp_e",
-      "title": "Baltimore Orioles vs. Cincinnati Reds",
-      "category": "sports",
-      "city": "Baltimore",
-      "state": "MD",
-      "venue": "Camden Yards",
-      "start": "2027-09-22T18:35:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jp_e",
-      "source": "ticketmaster",
-      "lat": 39.293999,
-      "lon": -76.622597,
-      "neighborhood": "University Of Maryland"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jp_d",
-      "title": "Baltimore Orioles vs. Cincinnati Reds",
-      "category": "sports",
-      "city": "Baltimore",
-      "state": "MD",
-      "venue": "Camden Yards",
-      "start": "2027-09-23T13:35:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jp_d",
-      "source": "ticketmaster",
-      "lat": 39.293999,
-      "lon": -76.622597,
-      "neighborhood": "University Of Maryland"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jp_7",
-      "title": "Baltimore Orioles vs. New York Yankees",
-      "category": "sports",
-      "city": "Baltimore",
-      "state": "MD",
-      "venue": "Camden Yards",
-      "start": "2027-09-24T19:05:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jp_7",
-      "source": "ticketmaster",
-      "lat": 39.293999,
-      "lon": -76.622597,
-      "neighborhood": "University Of Maryland"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jp_A",
-      "title": "Baltimore Orioles vs. New York Yankees",
-      "category": "sports",
-      "city": "Baltimore",
-      "state": "MD",
-      "venue": "Camden Yards",
-      "start": "2027-09-25T18:35:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jp_A",
-      "source": "ticketmaster",
-      "lat": 39.293999,
-      "lon": -76.622597,
-      "neighborhood": "University Of Maryland"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jp_k",
-      "title": "Baltimore Orioles vs. New York Yankees",
-      "category": "sports",
-      "city": "Baltimore",
-      "state": "MD",
-      "venue": "Camden Yards",
-      "start": "2027-09-26T15:05:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jp_k",
       "source": "ticketmaster",
       "lat": 39.293999,
       "lon": -76.622597,
