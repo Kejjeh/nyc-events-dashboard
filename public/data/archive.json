@@ -1,273 +1,7 @@
 {
-  "generatedAt": "2026-12-16T04:53:33.311Z",
-  "count": 6590,
+  "generatedAt": "2026-12-16T20:05:04.118Z",
+  "count": 6578,
   "events": [
-    {
-      "id": "jambase:15840640",
-      "title": "Mufasa Verde",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Pocket",
-      "start": "2026-12-15T19:30:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/mufasa-verde-the-pocket-20261215",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
-      "lat": 38.91,
-      "lon": -77.0095,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "jambase:16344385",
-      "title": "The Rock Orchestra",
-      "category": "music",
-      "city": "Concord",
-      "state": "NH",
-      "venue": "Capitol Center for the Arts",
-      "start": "2026-12-15T19:30:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/the-rock-orchestra-capitol-center-for-the-arts-20261215",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
-      "lat": 43.2014,
-      "lon": -71.5344
-    },
-    {
-      "id": "jambase:16325674",
-      "title": "King Buffalo",
-      "category": "music",
-      "city": "Richmond",
-      "state": "VA",
-      "venue": "The Broadberry",
-      "start": "2026-12-15T20:00:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/king-buffalo-the-broadberry-20261215",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2023/01/king-buffalo-1480x832.png",
-      "lat": 37.5617,
-      "lon": -77.4716,
-      "neighborhood": "Museum District"
-    },
-    {
-      "id": "ticketmaster:k7vGF_A1t_BB5",
-      "title": "The Museum At Bethel Woods: Story of 60s & Woodstock",
-      "category": "theater",
-      "city": "Bethel",
-      "state": "NY",
-      "venue": "The Museum at Bethel Woods",
-      "start": "2026-12-16T10:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-museum-at-bethel-woods-story-bethel-new-york-12-16-2026/event/00006452A967AE8B",
-      "source": "ticketmaster",
-      "lat": 41.69631204,
-      "lon": -74.87754464,
-      "neighborhood": "Bethel"
-    },
-    {
-      "id": "ticketmaster:LvZ18QlT2_nUFcSRWrBK8",
-      "title": "The Sports Museum Tour",
-      "category": "sports",
-      "city": "Boston",
-      "state": "MA",
-      "venue": "The Sports Museum",
-      "start": "2026-12-16T10:00:00",
-      "isFree": false,
-      "url": "https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=ticketmaster",
-      "source": "ticketmaster",
-      "lat": 42.36606,
-      "lon": -71.060956,
-      "neighborhood": "West End"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7P0uV",
-      "title": "The 2026 Christmas Show: Winter Wonderland",
-      "category": "theater",
-      "city": "Lancaster",
-      "state": "PA",
-      "venue": "American Music Theatre",
-      "start": "2026-12-16T10:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0uV",
-      "source": "ticketmaster",
-      "lat": 40.0158,
-      "lon": -76.245201
-    },
-    {
-      "id": "ticketmaster:vv17FZ_8GkRkRwlw",
-      "title": "Walnut Street Theatre's A Christmas Carol",
-      "category": "theater",
-      "city": "Philadelphia",
-      "state": "PA",
-      "venue": "Walnut Street Theatre",
-      "start": "2026-12-16T10:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/walnut-street-theatres-a-christmas-carol-philadelphia-pennsylvania-12-16-2026/event/0200650BC6BF2AF2",
-      "source": "ticketmaster",
-      "lat": 39.9482621,
-      "lon": -75.1555148,
-      "neighborhood": "Center City East"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_3GkT42iGz",
-      "title": "Toby's Dinner Theatre Presents: White Christmas",
-      "category": "theater",
-      "city": "Columbia",
-      "state": "MD",
-      "venue": "Toby's Dinner Theatre Columbia",
-      "start": "2026-12-16T10:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/tobys-dinner-theatre-presents-white-christmas-columbia-maryland-12-16-2026/event/1500652FD53EC338",
-      "source": "ticketmaster",
-      "lat": 39.2095143,
-      "lon": -76.8582823,
-      "neighborhood": "Town Center"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7-pvz",
-      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
-      "category": "other",
-      "city": "Philadelphia",
-      "state": "PA",
-      "venue": "Academy of Music - PA",
-      "start": "2026-12-16T11:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-pvz",
-      "source": "ticketmaster",
-      "lat": 39.953098,
-      "lon": -75.1651,
-      "neighborhood": "Center City West"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AA7o8Y",
-      "title": "Joshua Live On Stage",
-      "category": "other",
-      "city": "Ronks",
-      "state": "PA",
-      "venue": "Sight and Sound Theatres - PA",
-      "start": "2026-12-16T11:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7o8Y",
-      "source": "ticketmaster",
-      "lat": 40.012299,
-      "lon": -76.1511
-    },
-    {
-      "id": "ticketmaster:1AYZk4yGkd8KjgM",
-      "title": "November 1963 (Open Caption Showing)",
-      "category": "film",
-      "city": "Middletown",
-      "state": "NY",
-      "venue": "The Paramount Theatre (Middletown, NY)",
-      "start": "2026-12-16T13:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/november-1963-open-caption-showing-middletown-new-york-12-16-2026/event/30006579D04DCD77",
-      "source": "ticketmaster",
-      "lat": 41.44454,
-      "lon": -74.42094
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAvAFb",
-      "title": "Annie (Touring)",
-      "category": "theater",
-      "city": "East Haddam",
-      "state": "CT",
-      "venue": "Goodspeed Opera House",
-      "start": "2026-12-16T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvAFb",
-      "source": "ticketmaster",
-      "lat": 41.466,
-      "lon": -72.386497
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAvbZb",
-      "title": "A Christmas Carol",
-      "category": "other",
-      "city": "Providence",
-      "state": "RI",
-      "venue": "Lederer Theater Center -  Dowling Theater",
-      "start": "2026-12-16T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvbZb",
-      "source": "ticketmaster",
-      "lat": 41.8204,
-      "lon": -71.412804,
-      "neighborhood": "Downtown Providence"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAveF3",
-      "title": "Annie",
-      "category": "theater",
-      "city": "Lancaster",
-      "state": "PA",
-      "venue": "Fulton Opera House",
-      "start": "2026-12-16T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAveF3",
-      "source": "ticketmaster",
-      "lat": 40.011501,
-      "lon": -76.355301
-    },
-    {
-      "id": "ticketmaster:vvG1FZ_G2JTt1u",
-      "title": "Walnut Street Theatre's Disney's FROZEN The Broadway Musical",
-      "category": "theater",
-      "city": "Philadelphia",
-      "state": "PA",
-      "venue": "Walnut Street Theatre",
-      "start": "2026-12-16T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/walnut-street-theatres-disneys-frozen-the-philadelphia-pennsylvania-12-16-2026/event/020064C3E6FE928D",
-      "source": "ticketmaster",
-      "lat": 39.9482621,
-      "lon": -75.1555148,
-      "neighborhood": "Center City East"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOC3",
-      "title": "A Christmas Carol",
-      "category": "other",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2026-12-16T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOC3",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A70U_f",
-      "title": "Elf the Musical",
-      "category": "theater",
-      "city": "Abingdon",
-      "state": "VA",
-      "venue": "Barter Theatre",
-      "start": "2026-12-16T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70U_f",
-      "source": "ticketmaster",
-      "lat": 36.7393,
-      "lon": -82.009201
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAvIpZ",
-      "title": "Holiday Pops",
-      "category": "music",
-      "city": "Boston",
-      "state": "MA",
-      "venue": "Boston Symphony Hall",
-      "start": "2026-12-16T15:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvIpZ",
-      "source": "ticketmaster",
-      "lat": 42.341,
-      "lon": -71.094803,
-      "neighborhood": "Fenway–Kenmore"
-    },
     {
       "id": "ticketmaster:k7vGF_fhVdlYn",
       "title": "Peace, Love & Lights",
@@ -346,6 +80,21 @@
       "lat": 42.36422,
       "lon": -71.10133,
       "neighborhood": "Central Square"
+    },
+    {
+      "id": "ticketmaster:1AvfZ_3GkToXDY9",
+      "title": "Toby's Dinner Theatre Presents: White Christmas",
+      "category": "theater",
+      "city": "Columbia",
+      "state": "MD",
+      "venue": "Toby's Dinner Theatre Columbia",
+      "start": "2026-12-16T18:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/tobys-dinner-theatre-presents-white-christmas-columbia-maryland-12-16-2026/event/1500652FD1FBBC17",
+      "source": "ticketmaster",
+      "lat": 39.2095143,
+      "lon": -76.8582823,
+      "neighborhood": "Town Center"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7fu8",
@@ -617,6 +366,21 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1A7-pvy",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "category": "other",
+      "city": "Philadelphia",
+      "state": "PA",
+      "venue": "Academy of Music - PA",
+      "start": "2026-12-16T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-pvy",
+      "source": "ticketmaster",
+      "lat": 39.953098,
+      "lon": -75.1651,
+      "neighborhood": "Center City West"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7J3bI",
       "title": "Pittsburgh Symphony Orchestra presents It's a Wonderful Life in Concert",
       "category": "music",
@@ -765,6 +529,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAZOCK",
+      "title": "A Christmas Carol",
+      "category": "other",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "Ford's Theatre",
+      "start": "2026-12-16T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOCK",
+      "source": "ticketmaster",
+      "lat": 38.892101,
+      "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vv177Z_oGkmlwsT3",
       "title": "Maine Celtics vs. Raptors 905",
       "category": "sports",
@@ -828,7 +607,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAA8-P",
       "title": "The Magi",
-      "category": "other",
+      "category": "music",
       "city": "Albany",
       "state": "NY",
       "venue": "Capital Repertory Theatre",
@@ -913,6 +692,35 @@
       "lon": -74.447304
     },
     {
+      "id": "ticketmaster:Z7r9jZ1A7-_jg",
+      "title": "Annie (Touring)",
+      "category": "theater",
+      "city": "East Haddam",
+      "state": "CT",
+      "venue": "Goodspeed Opera House",
+      "start": "2026-12-16T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-_jg",
+      "source": "ticketmaster",
+      "lat": 41.466,
+      "lon": -72.386497
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAvbZ9",
+      "title": "A Christmas Carol",
+      "category": "other",
+      "city": "Providence",
+      "state": "RI",
+      "venue": "Lederer Theater Center -  Dowling Theater",
+      "start": "2026-12-16T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvbZ9",
+      "source": "ticketmaster",
+      "lat": 41.8204,
+      "lon": -71.412804,
+      "neighborhood": "Downtown Providence"
+    },
+    {
       "id": "ticketmaster:1AtZkCeGkdUkOJ7",
       "title": "Line Dancing, Btches 'n Boots",
       "category": "theater",
@@ -925,6 +733,21 @@
       "source": "ticketmaster",
       "lat": 42.09535,
       "lon": -71.26837
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAvIpv",
+      "title": "Holiday Pops",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "Boston Symphony Hall",
+      "start": "2026-12-16T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvIpv",
+      "source": "ticketmaster",
+      "lat": 42.341,
+      "lon": -71.094803,
+      "neighborhood": "Fenway–Kenmore"
     },
     {
       "id": "ticketmaster:17GZv0G6CDmMm68",
@@ -1059,6 +882,20 @@
       "source": "ticketmaster",
       "lat": 40.115601,
       "lon": -74.8582
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAZ3ep",
+      "title": "Annie",
+      "category": "theater",
+      "city": "Lancaster",
+      "state": "PA",
+      "venue": "Fulton Opera House",
+      "start": "2026-12-16T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ3ep",
+      "source": "ticketmaster",
+      "lat": 40.011501,
+      "lon": -76.355301
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAZI_Z",
@@ -2426,7 +2263,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAA8-J",
       "title": "The Magi",
-      "category": "other",
+      "category": "music",
       "city": "Albany",
       "state": "NY",
       "venue": "Capital Repertory Theatre",
@@ -5234,7 +5071,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAA8-E",
       "title": "The Magi",
-      "category": "other",
+      "category": "music",
       "city": "Albany",
       "state": "NY",
       "venue": "Capital Repertory Theatre",
@@ -6626,7 +6463,7 @@
     },
     {
       "id": "ticketmaster:vv17FZ_4GkBQ7EVZ",
-      "title": "Santa?s Holiday Party",
+      "title": "Santa's Holiday Party",
       "category": "other",
       "city": "Wilmington",
       "state": "DE",
@@ -7129,7 +6966,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAA8-I",
       "title": "The Magi",
-      "category": "other",
+      "category": "music",
       "city": "Albany",
       "state": "NY",
       "venue": "Capital Repertory Theatre",
@@ -7774,6 +7611,20 @@
       "lon": -77.886803
     },
     {
+      "id": "ticketmaster:Z7r9jZ1A70KqN",
+      "title": "A Christmas Carol",
+      "category": "other",
+      "city": "Port Jefferson",
+      "state": "NY",
+      "venue": "Theatre Three - NY",
+      "start": "2026-12-19T15:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70KqN",
+      "source": "ticketmaster",
+      "lat": 40.950298,
+      "lon": -73.061699
+    },
+    {
       "id": "ticketmaster:vv17FZ_4GkRsKGKg",
       "title": "A Christmas Story",
       "category": "theater",
@@ -7878,9 +7729,53 @@
       "lon": -76.1210594
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAZxr3",
+      "title": "Rochester Americans vs. Hamilton Hammers",
+      "category": "sports",
+      "city": "Rochester",
+      "state": "NY",
+      "venue": "Blue Cross Arena",
+      "start": "2026-12-19T15:05:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZxr3",
+      "source": "ticketmaster",
+      "lat": 43.157101,
+      "lon": -77.615303,
+      "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1A7PVp_",
+      "title": "Buffalo Bills VIP Tailgate",
+      "category": "other",
+      "city": "Orchard Park",
+      "state": "NY",
+      "venue": "Buffalo Tailgate",
+      "start": "2026-12-19T16:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PVp_",
+      "source": "ticketmaster",
+      "lat": 42.7477,
+      "lon": -78.741302
+    },
+    {
+      "id": "ticketmaster:k7vGF_4wBACtI",
+      "title": "Dinner With Santa",
+      "category": "other",
+      "city": "Bethel",
+      "state": "NY",
+      "venue": "Bethel Woods Center for the Arts",
+      "start": "2026-12-19T16:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/dinner-with-santa-bethel-new-york-12-19-2026/event/0000655CBA14EA68",
+      "source": "ticketmaster",
+      "lat": 41.69688884,
+      "lon": -74.8779738,
+      "neighborhood": "Bethel"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAANqv",
       "title": "Dice Raw: Live Performance + Q&A - Ages 21+",
-      "category": "other",
+      "category": "music",
       "city": "Philadelphia",
       "state": "PA",
       "venue": "Underground Arts",
@@ -7905,6 +7800,51 @@
       "source": "ticketmaster",
       "lat": 37.2279279,
       "lon": -77.4019267
+    },
+    {
+      "id": "ticketmaster:k7vGF_bAT5dC3",
+      "title": "Dasher Pass",
+      "category": "other",
+      "city": "Bethel",
+      "state": "NY",
+      "venue": "Bethel Woods Center for the Arts",
+      "start": "2026-12-19T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/dasher-pass-bethel-new-york-12-19-2026/event/000065817F2C3392",
+      "source": "ticketmaster",
+      "lat": 41.69688884,
+      "lon": -74.8779738,
+      "neighborhood": "Bethel"
+    },
+    {
+      "id": "ticketmaster:k7vGF_fhV7lYD",
+      "title": "Peace, Love & Lights",
+      "category": "other",
+      "city": "Bethel",
+      "state": "NY",
+      "venue": "Bethel Woods Center for the Arts",
+      "start": "2026-12-19T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/peace-love-lights-bethel-new-york-12-19-2026/event/00006546F412BC3B",
+      "source": "ticketmaster",
+      "lat": 41.69688884,
+      "lon": -74.8779738,
+      "neighborhood": "Bethel"
+    },
+    {
+      "id": "ticketmaster:k7vGF_pUm9jjM",
+      "title": "Treat Box at Peace, Love & Lights",
+      "category": "other",
+      "city": "Bethel",
+      "state": "NY",
+      "venue": "Bethel Woods Center for the Arts",
+      "start": "2026-12-19T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/treat-box-at-peace-love-lights-bethel-new-york-12-19-2026/event/0000656DAE5DC737",
+      "source": "ticketmaster",
+      "lat": 41.69688884,
+      "lon": -74.8779738,
+      "neighborhood": "Bethel"
     },
     {
       "id": "ticketmaster:rZ7HnEZ1AfuOAf",
@@ -8069,19 +8009,19 @@
       "lon": -79.158302
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700Os",
-      "title": "Maine Mariners vs. Reading Royals",
+      "id": "ticketmaster:vv1AvZkf-Gkdtgcip",
+      "title": "Maine Mariners vs Reading Royals",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2026-12-19T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700Os",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-reading-royals-portland-maine-12-19-2026/event/01006521E9D6DB16",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:vvG17Z_2ki8Sp0",
@@ -8111,6 +8051,51 @@
       "source": "ticketmaster",
       "lat": 39.3932725,
       "lon": -76.605821
+    },
+    {
+      "id": "ticketmaster:1AdZZ_fGkywV-J0",
+      "title": "Anthem For Tomorrow",
+      "category": "music",
+      "city": "Albany",
+      "state": "NY",
+      "venue": "Empire Underground",
+      "start": "2026-12-19T18:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/anthem-for-tomorrow-albany-new-york-12-19-2026/event/3000654E72D219A4",
+      "source": "ticketmaster",
+      "lat": 42.65288,
+      "lon": -73.75036,
+      "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAZvC8",
+      "title": "Annie Lederman",
+      "category": "theater",
+      "city": "Albany",
+      "state": "NY",
+      "venue": "Funny Bone Comedy Club - Albany",
+      "start": "2026-12-19T18:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZvC8",
+      "source": "ticketmaster",
+      "lat": 42.683399,
+      "lon": -73.851898
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1A4ZabK",
+      "title": "DC Youngfly",
+      "category": "other",
+      "city": "West Nyack",
+      "state": "NY",
+      "venue": "West Nyack Levity Live",
+      "start": "2026-12-19T18:30:00",
+      "isFree": false,
+      "priceMin": 49.22,
+      "priceMax": 119.88,
+      "url": "https://www.ticketweb.com/event/dc-youngfly-west-nyack-levity-live-tickets/15009613",
+      "source": "ticketmaster",
+      "lat": 41.098096,
+      "lon": -73.957775
     },
     {
       "id": "ticketmaster:k7v1Ak4AZzZA57v86",
@@ -8171,6 +8156,21 @@
       "lat": 36.837601,
       "lon": -76.151001,
       "neighborhood": "Northwest"
+    },
+    {
+      "id": "ticketmaster:1Ae0Z_4Gklrv-iK",
+      "title": "Stars Over Everest",
+      "category": "music",
+      "city": "Syracuse",
+      "state": "NY",
+      "venue": "Funk N' Waffles",
+      "start": "2026-12-19T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/stars-over-everest-funk-n-waffles-tickets/14402044?REFERRAL_ID=tmfeed",
+      "source": "ticketmaster",
+      "lat": 43.041979,
+      "lon": -76.1366199,
+      "neighborhood": "Eastside"
     },
     {
       "id": "ticketmaster:16tZk4xFFZA8ekku",
@@ -8260,6 +8260,21 @@
       "lat": 42.36422,
       "lon": -71.10133,
       "neighborhood": "Central Square"
+    },
+    {
+      "id": "ticketmaster:rZ7HnEZ1AfGs_V",
+      "title": "A SOULFUL CHRISTMAS-MOTOWN AND MORE",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "Scullers Jazz Club",
+      "start": "2026-12-19T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/a-soulful-christmas-motown-and-scullers-jazz-club-tickets/14331674",
+      "source": "ticketmaster",
+      "lat": 42.362857,
+      "lon": -71.118134,
+      "neighborhood": "Lower Allston"
     },
     {
       "id": "ticketmaster:vv177Z_eGkBxAyH3",
@@ -9136,7 +9151,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAA-jg",
       "title": "New Vision - Ages 21+",
-      "category": "other",
+      "category": "music",
       "city": "Philadelphia",
       "state": "PA",
       "venue": "MilkBoy Philadelphia",
@@ -9147,23 +9162,6 @@
       "lat": 39.951599,
       "lon": -75.158096,
       "neighborhood": "Center City East"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1AfGsQ7",
-      "title": "A SOULFUL CHRISTMAS-MOTOWN AND MORE",
-      "category": "music",
-      "city": "Boston",
-      "state": "MA",
-      "venue": "Scullers Jazz Club",
-      "start": "2026-12-19T21:00:00",
-      "isFree": false,
-      "priceMin": 59.75,
-      "priceMax": 59.75,
-      "url": "https://www.ticketweb.com/event/a-soulful-christmas-motown-and-scullers-jazz-club-tickets/14331684",
-      "source": "ticketmaster",
-      "lat": 42.362857,
-      "lon": -71.118134,
-      "neighborhood": "Lower Allston"
     },
     {
       "id": "ticketmaster:1AtZk4wGkdmCYRK",
@@ -10419,19 +10417,19 @@
       "lon": -71.5112
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700Ow",
-      "title": "Maine Mariners vs. Reading Royals",
+      "id": "ticketmaster:vv1AvZkf-Gkdh_BCp",
+      "title": "Maine Mariners vs Reading Royals",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2026-12-20T15:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700Ow",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-reading-royals-portland-maine-12-20-2026/event/01006521DB67A396",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:16YZk4vJFZA2Aaaa",
@@ -14820,7 +14818,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AA7gPS",
       "title": "The Boy Band Project",
-      "category": "other",
+      "category": "music",
       "city": "Milton",
       "state": "DE",
       "venue": "Milton Theatre",
@@ -14940,7 +14938,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AA7Vj-",
       "title": "Molly Martin",
-      "category": "other",
+      "category": "music",
       "city": "Wayne",
       "state": "PA",
       "venue": "118 North",
@@ -15029,7 +15027,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAA-_7",
       "title": "Stargazer Lily (21 and Over with Valid Photo ID required for entry)",
-      "category": "other",
+      "category": "music",
       "city": "Philadelphia",
       "state": "PA",
       "venue": "MilkBoy Philadelphia",
@@ -15915,19 +15913,19 @@
       "lon": -82.009201
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700OV",
-      "title": "Maine Mariners vs. Adirondack Thunder",
+      "id": "ticketmaster:vv1AvZkf-Gkdr9BBj",
+      "title": "Maine Mariners vs Adirondack Thunder",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2026-12-27T15:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700OV",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-adirondack-thunder-portland-maine-12-27-2026/event/01006521DE5FAE9C",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7JFaw",
@@ -18014,6 +18012,23 @@
       "lon": -76.245201
     },
     {
+      "id": "ticketmaster:rZ7HnEZ1A47bpd",
+      "title": "A Ray Charles Review performed by Clinton Clegg w/ backing band Check Your Bucket",
+      "category": "music",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "venue": "Club Cafe",
+      "start": "2026-12-30T16:00:00",
+      "isFree": false,
+      "priceMin": 29.28,
+      "priceMax": 29.28,
+      "url": "https://www.ticketweb.com/event/a-ray-charles-review-performed-club-cafe-tickets/15118583",
+      "source": "ticketmaster",
+      "lat": 40.428909,
+      "lon": -79.986635,
+      "neighborhood": "South Side Flats"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AA7v-6",
       "title": "Maryland Terrapins Womens Basketball vs. Minnesota Gophers Womens Basketball",
       "category": "sports",
@@ -18221,23 +18236,6 @@
       "lat": 39.989201,
       "lon": -75.219704,
       "neighborhood": "Wynnefield"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1A4vJ_d",
-      "title": "A Ray Charles Review performed by Clinton Clegg w/ backing band Check Your Bucket",
-      "category": "music",
-      "city": "Pittsburgh",
-      "state": "PA",
-      "venue": "Club Cafe",
-      "start": "2026-12-30T19:00:00",
-      "isFree": true,
-      "priceMin": 0,
-      "priceMax": 0,
-      "url": "https://www.ticketweb.com/event/a-ray-charles-review-performed-club-cafe-tickets/15066643",
-      "source": "ticketmaster",
-      "lat": 40.428909,
-      "lon": -79.986635,
-      "neighborhood": "South Side Flats"
     },
     {
       "id": "ticketmaster:vv1AeZkfyGkeNZnsY",
@@ -19151,7 +19149,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAAAbP",
       "title": "Submersion NYE 2026 - Ages 21+",
-      "category": "other",
+      "category": "music",
       "city": "Philadelphia",
       "state": "PA",
       "venue": "Union Transfer",
@@ -19994,7 +19992,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAA-_A",
       "title": "The Sloppy Boys (21 and Over with Valid Photo ID required for entry)",
-      "category": "other",
+      "category": "theater",
       "city": "Philadelphia",
       "state": "PA",
       "venue": "MilkBoy Philadelphia",
@@ -20070,14 +20068,14 @@
     },
     {
       "id": "ticketmaster:vv177Z_4GkS2qhho",
-      "title": "Gimme Gimme Disco (21+)",
+      "title": "Gimme Gimme Disco: New Year's Eve Celebration! (21+)",
       "category": "music",
       "city": "Boston",
       "state": "MA",
       "venue": "Brighton Music Hall presented by Citizens",
       "start": "2026-12-31T22:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/gimme-gimme-disco-21-boston-massachusetts-12-31-2026/event/0100655CCF75B6D1",
+      "url": "https://www.ticketmaster.com/gimme-gimme-disco-new-years-eve-boston-massachusetts-12-31-2026/event/0100655CCF75B6D1",
       "source": "ticketmaster",
       "lat": 42.3528999,
       "lon": -71.1326128,
@@ -21459,19 +21457,19 @@
       "lon": -78.512497
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700OM",
-      "title": "Maine Mariners vs. Worcester Railers",
+      "id": "ticketmaster:vv16vZkfx0bZAGa8eA",
+      "title": "Maine Mariners vs Worcester Railers",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-01-02T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700OM",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-worcester-railers-portland-maine-01-02-2027/event/01006522918B8F14",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7JFat",
@@ -21865,7 +21863,7 @@
     {
       "id": "ticketmaster:Z7r9jZ1AAA-_k",
       "title": "House of Heavy (21 and Over with Valid Photo ID required for entry)",
-      "category": "other",
+      "category": "music",
       "city": "Philadelphia",
       "state": "PA",
       "venue": "MilkBoy Philadelphia",
@@ -22513,19 +22511,19 @@
       "lon": -76.6758748
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700Oz",
-      "title": "Maine Mariners vs. Worcester Railers",
+      "id": "ticketmaster:vv16vZkfx0tZA81dvA",
+      "title": "Maine Mariners vs Worcester Railers",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-01-03T15:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700Oz",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-worcester-railers-portland-maine-01-03-2027/event/01006522929F9204",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7JFa0",
@@ -23929,6 +23927,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6e4",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-07T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6e4",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vvG17Z_26n8zhl",
       "title": "Disney On Ice presents Find Your Hero",
       "category": "other",
@@ -24640,6 +24653,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6ep",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-08T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6ep",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -25990,6 +26018,21 @@
       "lat": 42.1011863,
       "lon": -72.5893003,
       "neighborhood": "Metro Center"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6eb",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-09T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6eb",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7d_U",
@@ -27469,6 +27512,21 @@
       "lon": -74.147614
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67v",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-10T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67v",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAAfve",
       "title": "Zedek Mouloud - All Ages (under 16 with adult)",
       "category": "other",
@@ -28059,6 +28117,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67e",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-12T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67e",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vvG17Z_2Gt8y63",
       "title": "Hold On To Your Butts",
       "category": "theater",
@@ -28465,6 +28538,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67d",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-13T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67d",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1AvfZ_fGkUOkUQk",
       "title": "MBB v. St. Bonaventure",
       "category": "sports",
@@ -28860,6 +28948,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk677",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-14T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk677",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -29686,6 +29789,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67A",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-15T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67A",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -31275,6 +31393,21 @@
       "neighborhood": "West End"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk676",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-16T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk676",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vv1AvZk4yGkd0wWWZ",
       "title": "Bob Marley Comedian",
       "category": "comedy",
@@ -31409,19 +31542,19 @@
       "neighborhood": "Town Center"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-Z",
-      "title": "Maine Mariners vs. Norfolk Admirals",
+      "id": "ticketmaster:vv16vZkfxPxZAG1uvC",
+      "title": "Maine Mariners vs Norfolk Admirals",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-01-16T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-Z",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-norfolk-admirals-portland-maine-01-16-2027/event/01006522962B9C0D",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAZOOS",
@@ -32773,6 +32906,21 @@
       "neighborhood": "West End"
     },
     {
+      "id": "ticketmaster:1AtZkp8GkdyloZi",
+      "title": "James Hype",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "Royale Boston",
+      "start": "2027-01-16T22:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/james-hype-royale-boston-tickets/15120553?REFERRAL_ID=tmfeed",
+      "source": "ticketmaster",
+      "lat": 42.3497559,
+      "lon": -71.0653165,
+      "neighborhood": "Downtown"
+    },
+    {
       "id": "ticketmaster:vv177Z_bGkX_oUQl",
       "title": "DJ Pauly D",
       "category": "music",
@@ -33173,19 +33321,19 @@
       "neighborhood": "Mashantucket"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-v",
-      "title": "Maine Mariners vs. Norfolk Admirals",
+      "id": "ticketmaster:vv1k7Z_31pG7ytUA",
+      "title": "Maine Mariners vs Norfolk Admirals",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-01-17T15:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-v",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-norfolk-admirals-portland-maine-01-17-2027/event/0100652296E69D85",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:vvG17Z_CByHEk1",
@@ -33274,6 +33422,21 @@
       "source": "ticketmaster",
       "lat": 40.857882,
       "lon": -74.147614
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk678",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-17T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk678",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:rZ7HnEZ1AfuJ70",
@@ -34074,6 +34237,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67o",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-19T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67o",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7-fZO",
       "title": "Glengarry Glen Ross",
       "category": "theater",
@@ -34443,6 +34621,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk673",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-20T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk673",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -35006,6 +35199,21 @@
       "source": "ticketmaster",
       "lat": 38.89626652,
       "lon": -77.03053035,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67f",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-21T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67f",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -35961,6 +36169,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk674",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-22T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk674",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAZgAZ",
       "title": "Liberty University Flames Hockey vs. Niagara Purple Eagles Hockey",
       "category": "other",
@@ -36767,6 +36990,21 @@
       "lat": 38.89940401,
       "lon": -77.04714194,
       "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:1AvfZ_bGkmHva4I",
+      "title": "Matt McCusker: Healing Frequency Tour",
+      "category": "comedy",
+      "city": "Tysons",
+      "state": "VA",
+      "venue": "Capital One Hall",
+      "start": "2027-01-22T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/matt-mccusker-healing-frequency-tour-tysons-virginia-01-22-2027/event/1500658BBC049568",
+      "source": "ticketmaster",
+      "lat": 38.925348,
+      "lon": -77.212058,
+      "neighborhood": "West McLean"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAAKJZ",
@@ -37865,6 +38103,21 @@
       "lon": -75.519897
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk679",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-23T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk679",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:k7vGF_3BCrVH8",
       "title": "Trenton Ironhawks vs. Maine Mariners",
       "category": "sports",
@@ -38372,6 +38625,20 @@
       "source": "ticketmaster",
       "lat": 39.115604,
       "lon": -77.5678328
+    },
+    {
+      "id": "ticketmaster:vv177Z_bGkR4LtxF",
+      "title": "Matt McCusker: Healing Frequency Tour",
+      "category": "comedy",
+      "city": "Norfolk",
+      "state": "VA",
+      "venue": "Attucks Theatre",
+      "start": "2027-01-23T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/matt-mccusker-healing-frequency-tour-norfolk-virginia-01-23-2027/event/0100658BD57E9888",
+      "source": "ticketmaster",
+      "lat": 36.8565876,
+      "lon": -76.2790052
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7w40",
@@ -39328,9 +39595,24 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "ticketmaster:1AtZkp8GkdHvvvL",
+      "title": "Ayybo",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "Royale Boston",
+      "start": "2027-01-23T22:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/ayybo-royale-boston-tickets/15120593?REFERRAL_ID=tmfeed",
+      "source": "ticketmaster",
+      "lat": 42.3497559,
+      "lon": -71.0653165,
+      "neighborhood": "Downtown"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AA78Zs",
       "title": "AYYBO - Ages 21+",
-      "category": "other",
+      "category": "music",
       "city": "Boston",
       "state": "MA",
       "venue": "Royale Boston",
@@ -40078,6 +40360,21 @@
       "neighborhood": "Jewelry District"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67O",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-24T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67O",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vvG17Z_CByXM69",
       "title": "Providence Bruins vs. Lehigh Valley Phantoms",
       "category": "sports",
@@ -40776,6 +41073,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67-",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-26T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67-",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:G5vVZ_8pmkEwc",
       "title": "Cirque Alice",
       "category": "theater",
@@ -41238,6 +41550,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67x",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-27T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67x",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -41991,6 +42318,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67N",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-28T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67N",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -43008,6 +43350,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk670",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-29T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk670",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -44790,6 +45147,21 @@
       "neighborhood": "West Fens"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67J",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-30T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67J",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAvg_J",
       "title": "Princeton Tigers Mens Basketball vs. Cornell Big Red Mens Basketball",
       "category": "sports",
@@ -44990,19 +45362,19 @@
       "lon": -72.236801
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-d",
-      "title": "Maine Mariners vs. Bloomington Bison",
+      "id": "ticketmaster:vv1A8vPFtGA1mQqS",
+      "title": "Maine Mariners vs Bloomington Bison",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-01-30T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-d",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-bloomington-bison-portland-maine-01-30-2027/event/010065229AB9A773",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAZOOU",
@@ -46894,19 +47266,19 @@
       "neighborhood": "Northwest Washington"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-7",
-      "title": "Maine Mariners vs. Bloomington Bison",
+      "id": "ticketmaster:vv1A8vPFtGACdBHc",
+      "title": "Maine Mariners vs Bloomington Bison",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-01-31T15:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-7",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-bloomington-bison-portland-maine-01-31-2027/event/010065229E0FAF2D",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "jambase:16345702",
@@ -46967,6 +47339,21 @@
       "lat": 40.60220987,
       "lon": -75.47167003,
       "neighborhood": "Hamilton District"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67t",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-01-31T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67t",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv1AvZk4MGkdHBNxM",
@@ -47614,6 +48001,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67Y",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-02T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67Y",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vv177Z_oGknCtF3w",
       "title": "You've Still Got a Friend",
       "category": "theater",
@@ -47909,6 +48311,36 @@
       "neighborhood": "Center City East"
     },
     {
+      "id": "ticketmaster:vvG1FZ_G20LFIv",
+      "title": "Walnut Street Theatre's David Mamet's GLENGARRY GLEN ROSS",
+      "category": "theater",
+      "city": "Philadelphia",
+      "state": "PA",
+      "venue": "Walnut Street Theatre",
+      "start": "2027-02-03T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/walnut-street-theatres-david-mamets-glengarry-philadelphia-pennsylvania-02-03-2027/event/020064C3E47C8A01",
+      "source": "ticketmaster",
+      "lat": 39.9482621,
+      "lon": -75.1555148,
+      "neighborhood": "Center City East"
+    },
+    {
+      "id": "ticketmaster:vv17FZ_8Gkgu3Rru",
+      "title": "Walnut Street Theatre's Hexen: An Ancestral Witch Play",
+      "category": "theater",
+      "city": "Philadelphia",
+      "state": "PA",
+      "venue": "Walnut Street Theatre",
+      "start": "2027-02-03T14:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/walnut-street-theatres-hexen-an-ancestral-philadelphia-pennsylvania-02-03-2027/event/0200650D4D4AF78D",
+      "source": "ticketmaster",
+      "lat": 39.9482621,
+      "lon": -75.1555148,
+      "neighborhood": "Center City East"
+    },
+    {
       "id": "ticketmaster:vv1AvZk46GkdE71Ki",
       "title": "Boston University Mens Basketball vs. Lehigh Mens Basketball",
       "category": "sports",
@@ -47982,6 +48414,20 @@
       "lat": 38.8961209,
       "lon": -77.0296101,
       "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:vv1AeZkf3Gkd8TBJ1",
+      "title": "Wilkes-Barre/Scranton Penguins vs. Springfield Thunderbirds",
+      "category": "sports",
+      "city": "Wilkes Barre",
+      "state": "PA",
+      "venue": "Mohegan Arena at Casey Plaza",
+      "start": "2027-02-03T18:35:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/wilkesbarrescranton-penguins-vs-springfield-thunderbirds-wilkes-barre-pennsylvania-02-03-2027/event/02006512D0FFA98A",
+      "source": "ticketmaster",
+      "lat": 41.24022051,
+      "lon": -75.8485956
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvsfb",
@@ -48058,6 +48504,20 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "ticketmaster:vvG1FZ_CXUvmIf",
+      "title": "Hershey Bears vs. Lehigh Valley Phantoms",
+      "category": "sports",
+      "city": "Hershey",
+      "state": "PA",
+      "venue": "GIANT Center",
+      "start": "2027-02-03T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/hershey-bears-vs-lehigh-valley-phantoms-hershey-pennsylvania-02-03-2027/event/020064EFB606EA14",
+      "source": "ticketmaster",
+      "lat": 40.285717,
+      "lon": -76.6758748
+    },
+    {
       "id": "ticketmaster:16vfZ_3C8G7mANb",
       "title": "La Roux - The Old Flames Tour",
       "category": "music",
@@ -48115,6 +48575,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67s",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-03T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67s",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -48261,6 +48736,36 @@
       "lat": 42.3504843,
       "lon": -71.065086,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:17GZv0G6CDmCXeA",
+      "title": "Philadelphia Flyers vs. Tampa Bay Lightning",
+      "category": "sports",
+      "city": "Philadelphia",
+      "state": "PA",
+      "venue": "Xfinity Mobile Arena",
+      "start": "2027-02-03T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/philadelphia-flyers-vs-tampa-bay-lightning-philadelphia-pennsylvania-02-03-2027/event/300064EEEE3BE085",
+      "source": "ticketmaster",
+      "lat": 39.904551,
+      "lon": -75.1736273,
+      "neighborhood": "South Philadelphia East"
+    },
+    {
+      "id": "ticketmaster:1AYZkf3GkdQDMuw",
+      "title": "Primepoint Social Pass - MUST HAVE TICKET TO GAME",
+      "category": "other",
+      "city": "Philadelphia",
+      "state": "PA",
+      "venue": "Xfinity Mobile Arena",
+      "start": "2027-02-03T19:30:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/primepoint-social-pass-must-have-ticket-philadelphia-pennsylvania-02-03-2027/event/30006512DAEF7372",
+      "source": "ticketmaster",
+      "lat": 39.904551,
+      "lon": -75.1736273,
+      "neighborhood": "South Philadelphia East"
     },
     {
       "id": "ticketmaster:1A4Zkf-GkdQguIk",
@@ -48692,6 +49197,21 @@
       "source": "ticketmaster",
       "lat": 38.897412,
       "lon": -77.020029,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67w",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-04T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67w",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -49376,6 +49896,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67S",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-05T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67S",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -50710,6 +51245,21 @@
       "lon": -73.25247127
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk67g",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-06T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67g",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:G5vVZ_9Lxcd_9",
       "title": "PAW Patrol Live! \"A Mighty Adventure\"",
       "category": "theater",
@@ -50754,19 +51304,19 @@
       "neighborhood": "West McLean"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-k",
-      "title": "Maine Mariners vs. Adirondack Thunder",
+      "id": "ticketmaster:vv1AvZkfxGkeOcljr",
+      "title": "Maine Mariners vs Adirondack Thunder",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-02-06T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-k",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-adirondack-thunder-portland-maine-02-06-2027/event/01006522A0B6B71E",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:vvG17Z_2kiqdhL",
@@ -51592,6 +52142,21 @@
       "lon": -70.95121002
     },
     {
+      "id": "ticketmaster:1AvfZ_bGkTL0EVC",
+      "title": "NüMB - The Nu Metal Band",
+      "category": "music",
+      "city": "Baltimore",
+      "state": "MD",
+      "venue": "Baltimore Soundstage",
+      "start": "2027-02-06T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/numb-the-nu-metal-band-baltimore-maryland-02-06-2027/event/1500658FDF927D0E",
+      "source": "ticketmaster",
+      "lat": 39.28763705,
+      "lon": -76.60719037,
+      "neighborhood": "Inner Harbor"
+    },
+    {
       "id": "ticketmaster:1A4ZkftGkdaT1lK",
       "title": "Alan Walker",
       "category": "music",
@@ -51935,6 +52500,20 @@
       "lat": 38.91984858,
       "lon": -76.97281793,
       "neighborhood": "Northeast Washington"
+    },
+    {
+      "id": "ticketmaster:1Ae0Z_bGkHSIOIQ",
+      "title": "Marten Horger",
+      "category": "music",
+      "city": "Atlantic City",
+      "state": "NJ",
+      "venue": "Ocean Resort Casino, HQ2 Nightclub and HQ2 Dayclub/Beachclub",
+      "start": "2027-02-06T23:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/marten-horger-ocean-casino-resort-tickets/15118843?REFERRAL_ID=tmfeed",
+      "source": "ticketmaster",
+      "lat": 39.362536,
+      "lon": -74.413699
     },
     {
       "id": "ticketmaster:1A4Zk4FGkdR2ujY",
@@ -52336,19 +52915,19 @@
       "neighborhood": "Southeast Washington"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-6",
-      "title": "Maine Mariners vs. Trois-Rivieres Lions",
+      "id": "ticketmaster:vv1AvZkfxGke-ihJg",
+      "title": "Maine Mariners vs Trois-Rivieres Lions",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-02-07T15:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-6",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-troisrivieres-lions-portland-maine-02-07-2027/event/01006522A1B1B9B5",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvsf_",
@@ -52378,6 +52957,21 @@
       "source": "ticketmaster",
       "lat": 38.91819,
       "lon": -77.02241,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67z",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-07T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67z",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -52661,6 +53255,23 @@
       "neighborhood": "West End"
     },
     {
+      "id": "ticketmaster:rZ7HnEZ1A479OK",
+      "title": "Speed Rack Season 15 Mid-Atlantic Regionals",
+      "category": "other",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "Howard Theatre",
+      "start": "2027-02-08T17:00:00",
+      "isFree": false,
+      "priceMin": 33.28,
+      "priceMax": 33.28,
+      "url": "https://www.ticketweb.com/event/speed-rack-season-15-mid-howard-theatre-tickets/15117813",
+      "source": "ticketmaster",
+      "lat": 38.9153136,
+      "lon": -77.0210937,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1AvfZ_4GkUj2MC4",
       "title": "Jake Minch - Getting Big Tour",
       "category": "music",
@@ -52876,6 +53487,21 @@
       "lat": 42.3537865,
       "lon": -71.0622801,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk67y",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-09T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk67y",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv177Z_8GkmR8X76",
@@ -53442,6 +54068,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6AZ",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-10T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AZ",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1AvfZ_fGkUJ3JTI",
       "title": "WBB v. Fordham",
       "category": "sports",
@@ -54000,6 +54641,21 @@
       "neighborhood": "Bromo Arts District"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Av",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Av",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A70846",
       "title": "Rocky Dale Davis",
       "category": "theater",
@@ -54410,6 +55066,21 @@
       "lat": 42.36606,
       "lon": -71.060956,
       "neighborhood": "West End"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6Ae",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-12T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Ae",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7PUqx",
@@ -55712,6 +56383,21 @@
       "neighborhood": "East Bayside"
     },
     {
+      "id": "ticketmaster:1AtZkp8GkdHvvvz",
+      "title": "Liquid Stranger",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "Royale Boston",
+      "start": "2027-02-12T22:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/liquid-stranger-royale-boston-tickets/15120613?REFERRAL_ID=tmfeed",
+      "source": "ticketmaster",
+      "lat": 42.3497559,
+      "lon": -71.0653165,
+      "neighborhood": "Downtown"
+    },
+    {
       "id": "ticketmaster:1A4Zk44GkdqouP7",
       "title": "Dogpark",
       "category": "music",
@@ -56299,6 +56985,21 @@
       "lon": -72.913803
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6AA",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-13T15:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AA",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAe4j7",
       "title": "UConn Huskies Hockey vs. Boston College Eagles Hockey",
       "category": "sports",
@@ -56551,14 +57252,14 @@
     },
     {
       "id": "ticketmaster:k7v1AkpaApZAGCGee",
-      "title": "Eastern Parkway",
+      "title": "Eastern Parkway (@epjams)",
       "category": "music",
       "city": "Asbury Park",
       "state": "NJ",
       "venue": "The Wonder Bar",
       "start": "2027-02-13T19:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/eastern-parkway-asbury-park-new-jersey-02-13-2027/event/00006589156BDB11",
+      "url": "https://www.ticketmaster.com/eastern-parkway-epjams-asbury-park-new-jersey-02-13-2027/event/00006589156BDB11",
       "source": "ticketmaster",
       "lat": 40.22328639,
       "lon": -73.99950139
@@ -56952,7 +57653,7 @@
     {
       "id": "ticketmaster:1AvfZ_9GkB427eL",
       "title": "Pan American Symphony Orchestra presents:  Alma Flamenca",
-      "category": "theater",
+      "category": "music",
       "city": "Washington",
       "state": "DC",
       "venue": "Lisner Auditorium",
@@ -57838,6 +58539,21 @@
       "neighborhood": "Behind the Rocks"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Aa",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-14T15:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Aa",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:17A8v0G6ui6Nnii",
       "title": "The VCO Presents: Love Takes Flight",
       "category": "theater",
@@ -57959,21 +58675,6 @@
       "neighborhood": "Bromo Arts District"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-F",
-      "title": "Maine Mariners vs. Worcester Railers",
-      "category": "sports",
-      "city": "Portland",
-      "state": "ME",
-      "venue": "Cross Insurance Arena",
-      "start": "2027-02-15T13:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-F",
-      "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
-    },
-    {
       "id": "ticketmaster:vv1AeZkfzGkdGG4ZK",
       "title": "New York Sirens vs. Toronto Sceptres",
       "category": "sports",
@@ -58004,6 +58705,36 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "ticketmaster:vvG17Z_CM7t9Ov",
+      "title": "Boston Bruins vs. Anaheim Ducks",
+      "category": "sports",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "TD Garden",
+      "start": "2027-02-15T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/boston-bruins-vs-anaheim-ducks-boston-massachusetts-02-15-2027/event/010064EDC4A57801",
+      "source": "ticketmaster",
+      "lat": 42.365841,
+      "lon": -71.060724,
+      "neighborhood": "West End"
+    },
+    {
+      "id": "ticketmaster:vv1AvZkfxGkexIDY6",
+      "title": "Maine Mariners vs Worcester Railers",
+      "category": "sports",
+      "city": "Portland",
+      "state": "ME",
+      "venue": "Cross Insurance Arena ",
+      "start": "2027-02-15T15:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-worcester-railers-portland-maine-02-15-2027/event/01006522A2A3BC07",
+      "source": "ticketmaster",
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
+    },
+    {
       "id": "ticketmaster:1AvfZ_4GkUrUELk",
       "title": "Man/Woman/Chainsaw",
       "category": "music",
@@ -58017,6 +58748,21 @@
       "lat": 38.91819,
       "lon": -77.02241,
       "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:vv1AvZk4tGkdwqSaR",
+      "title": "Asaf Avidan (18+)",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "Brighton Music Hall presented by Citizens",
+      "start": "2027-02-15T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/asaf-avidan-18-boston-massachusetts-02-15-2027/event/01006569F277326F",
+      "source": "ticketmaster",
+      "lat": 42.3528999,
+      "lon": -71.1326128,
+      "neighborhood": "Commonwealth"
     },
     {
       "id": "ticketmaster:1AvfZ_fGkD25nFV",
@@ -58078,6 +58824,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6A3",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-15T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6A3",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAAFvk",
       "title": "Norfolk State Spartans Mens Basketball vs. Maryland Eastern Shore Hawks Mens Basketball",
       "category": "sports",
@@ -58134,6 +58895,21 @@
       "lat": 38.9221,
       "lon": -77.019997,
       "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:vv1A8vPfaGA11aU1",
+      "title": "2hollis: The Pirouette Tour",
+      "category": "music",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "MGM Music Hall at Fenway",
+      "start": "2027-02-15T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/2hollis-the-pirouette-tour-boston-massachusetts-02-15-2027/event/010065509A289D8A",
+      "source": "ticketmaster",
+      "lat": 42.346806,
+      "lon": -71.097272,
+      "neighborhood": "West Fens"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA73kZ",
@@ -58208,6 +58984,21 @@
       "source": "ticketmaster",
       "lat": 38.897857,
       "lon": -77.049347,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6AK",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-16T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AK",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -58575,6 +59366,21 @@
       "source": "ticketmaster",
       "lat": 38.897412,
       "lon": -77.020029,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6Af",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-17T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Af",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -59020,6 +59826,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6A4",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-18T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6A4",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:rZ7HnEZ1A4vx4d",
       "title": "Christian Lopez Band",
       "category": "music",
@@ -59314,6 +60135,21 @@
       "source": "ticketmaster",
       "lat": 44.78812225,
       "lon": -68.77827846
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6Ap",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-19T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Ap",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:G5vVZ_f9n27Xb",
@@ -60353,6 +61189,21 @@
       "source": "ticketmaster",
       "lat": 38.8961209,
       "lon": -77.0296101,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6A_",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-20T15:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6A_",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -61528,19 +62379,19 @@
       ]
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-8",
-      "title": "Maine Mariners vs. Trois-Rivieres Lions",
+      "id": "ticketmaster:vv1AvZkfxGkeEEHtK",
+      "title": "Maine Mariners vs Trois-Rivieres Lions",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-02-21T15:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-8",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-troisrivieres-lions-portland-maine-02-21-2027/event/01006522A79FCA53",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:vvG17Z_CBBe6FK",
@@ -61612,6 +62463,21 @@
       "source": "ticketmaster",
       "lat": 44.78812225,
       "lon": -68.77827846
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6AN",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-21T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AN",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:17A8v0G62ZMICOT",
@@ -62032,6 +62898,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6AP",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-23T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AP",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAAaFa",
       "title": "Boundaries w/ Spite",
       "category": "music",
@@ -62371,6 +63252,21 @@
       "lat": 39.28763705,
       "lon": -76.60719037,
       "neighborhood": "Inner Harbor"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6AJ",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-24T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AJ",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAAZoA",
@@ -62771,6 +63667,21 @@
       "lon": -77.72091
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6AE",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-25T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AE",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vv1AvZk46GkezXT47",
       "title": "BYE BYE BIRDIE - 7PM - CLASSIC MOVIE NIGHTS!",
       "category": "film",
@@ -63022,19 +63933,19 @@
       "neighborhood": "Bromo Arts District"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-o",
-      "title": "Maine Mariners vs. Adirondack Thunder",
+      "id": "ticketmaster:vv1AvZkfxGkeIsHgo",
+      "title": "Maine Mariners vs Adirondack Thunder",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
-      "start": "2027-02-26T18:00:00",
+      "venue": "Cross Insurance Arena ",
+      "start": "2027-02-26T18:30:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-o",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-adirondack-thunder-portland-maine-02-26-2027/event/01006522A8C7CD51",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:1Ae0Z_9GkcdDokF",
@@ -63284,6 +64195,21 @@
       "source": "ticketmaster",
       "lat": 38.91819,
       "lon": -77.02241,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6AI",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-26T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AI",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -64239,6 +65165,21 @@
       "source": "ticketmaster",
       "lat": 40.82711,
       "lon": -74.10333
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6AY",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-27T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AY",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7YkZ",
@@ -65402,6 +66343,21 @@
       "neighborhood": "Society Hill"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6AS",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-02-28T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AS",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1kA8vPCFGA2v0_J",
       "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document",
       "category": "music",
@@ -65519,6 +66475,21 @@
       "lat": 38.880099,
       "lon": -77.026165,
       "neighborhood": "Southwest Waterfront"
+    },
+    {
+      "id": "ticketmaster:vv177Z_bGkiKubjt",
+      "title": "Bayonne - The 'Filters' Tour",
+      "category": "music",
+      "city": "Charlottesville",
+      "state": "VA",
+      "venue": "The Southern Café & Music Hall",
+      "start": "2027-02-28T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/bayonne-the-filters-tour-charlottesville-virginia-02-28-2027/event/0100658B13358729",
+      "source": "ticketmaster",
+      "lat": 38.0304746,
+      "lon": -78.48181653,
+      "neighborhood": "Downtown Mall"
     },
     {
       "id": "ticketmaster:1AvfZ_4GklP_yD7",
@@ -65876,6 +66847,21 @@
       "neighborhood": "Southwest Waterfront"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6AV",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-02T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AV",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vv177Z_4GknIfbiK",
       "title": "Gaelic Storm",
       "category": "music",
@@ -66201,6 +67187,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Ag",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-03T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Ag",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1AvfZ_fGkUOupha",
       "title": "MBB v. Rhode Island",
       "category": "sports",
@@ -66523,6 +67524,36 @@
       "source": "ticketmaster",
       "lat": 41.3064,
       "lon": -73.502403
+    },
+    {
+      "id": "ticketmaster:1AvfZ_bGkDI4BG5",
+      "title": "Lettuce - Fresh Produce Tour",
+      "category": "music",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "9:30 CLUB",
+      "start": "2027-03-04T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/lettuce-fresh-produce-tour-washington-district-of-columbia-03-04-2027/event/1500658EE857A30B",
+      "source": "ticketmaster",
+      "lat": 38.91795,
+      "lon": -77.02373,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6AU",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-04T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AU",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7w4w",
@@ -67008,6 +68039,20 @@
       "lon": -74.00071097
     },
     {
+      "id": "ticketmaster:k7vGF_bD6AETU",
+      "title": "bergenPAC Idol",
+      "category": "theater",
+      "city": "Englewood",
+      "state": "NJ",
+      "venue": "Bergen Performing Arts Center",
+      "start": "2027-03-05T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/bergenpac-idol-englewood-new-jersey-03-05-2027/event/0000658EC7167FF6",
+      "source": "ticketmaster",
+      "lat": 40.895358,
+      "lon": -73.97511
+    },
+    {
       "id": "ticketmaster:rZ7HnEZ1A4vI8N",
       "title": "Dead Letter Office - A Tribute To R.E.M.",
       "category": "music",
@@ -67096,6 +68141,21 @@
       "source": "ticketmaster",
       "lat": 38.91819,
       "lon": -77.02241,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6AM",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-05T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6AM",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -67563,6 +68623,21 @@
       "lon": -71.534542
     },
     {
+      "id": "ticketmaster:vv177Z_bGkD5biI7",
+      "title": "Spafford",
+      "category": "music",
+      "city": "Portland",
+      "state": "ME",
+      "venue": "Aura",
+      "start": "2027-03-05T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/spafford-portland-maine-03-05-2027/event/0100658ECB62CA04",
+      "source": "ticketmaster",
+      "lat": 43.656551,
+      "lon": -70.258943,
+      "neighborhood": "Downtown"
+    },
+    {
       "id": "jambase:16403884",
       "title": "Gracie Abrams",
       "category": "music",
@@ -67972,6 +69047,21 @@
       "source": "ticketmaster",
       "lat": 38.897857,
       "lon": -77.049347,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6Ay",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-06T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Ay",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -69060,6 +70150,21 @@
       "lon": -77.45112
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6ke",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-07T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6ke",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:16tZkp6vYZAueuA1",
       "title": "Still Broke In Amerika Anniversary Tour 2027",
       "category": "music",
@@ -69447,6 +70552,21 @@
       "neighborhood": "Downtown"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6k7",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-09T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6k7",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:G5vVZ_pEBFPxX",
       "title": "The Funeral Portrait - A Hex On The Nation",
       "category": "music",
@@ -69802,6 +70922,21 @@
       "source": "ticketmaster",
       "lat": 38.897412,
       "lon": -77.020029,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6kA",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-10T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6kA",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -70173,6 +71308,21 @@
       "source": "ticketmaster",
       "lat": 39.641428,
       "lon": -77.72091
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6kk",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6kk",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv168vPaFPaZ7G51a",
@@ -70625,6 +71775,21 @@
       "source": "ticketmaster",
       "lat": 39.72778,
       "lon": -75.554397
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6k6",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-12T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6k6",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7-8p",
@@ -71466,6 +72631,21 @@
       "lat": 42.987801,
       "lon": -71.465103,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6ka",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-13T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6ka",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:G5vVZ_KvyD-ji",
@@ -72426,6 +73606,21 @@
       "lon": -76.1210594
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6k3",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-14T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6k3",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1k18vPxKGAuUo-r",
       "title": "Enuff Z'nuff, Share the Burden",
       "category": "music",
@@ -72814,6 +74009,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6kK",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-16T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6kK",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:G5vVZ_u1_H6ry",
       "title": "Sonic Live in Concert",
       "category": "theater",
@@ -73108,6 +74318,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6kf",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-17T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6kf",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -73503,6 +74728,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6k4",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-18T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6k4",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -73965,6 +75205,21 @@
       "lat": 41.768353,
       "lon": -72.676384,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6kp",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-19T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6kp",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:rZ7HnEZ1Afo6Z7",
@@ -74808,6 +76063,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6kb",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-20T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6kb",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1A7JFbp",
       "title": "Hartford Wolfpack vs. Utica Comets",
       "category": "sports",
@@ -74823,19 +76093,19 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-f",
-      "title": "Maine Mariners vs. Adirondack Thunder",
+      "id": "ticketmaster:vv1AvZkfxGkeiuqOz",
+      "title": "Maine Mariners vs Adirondack Thunder",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-03-20T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-f",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-adirondack-thunder-portland-maine-03-20-2027/event/01006522AC35D838",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:1A4Zk4kGkdMv5X-",
@@ -75718,6 +76988,21 @@
       "neighborhood": "Central Ward"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Fv",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-21T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Fv",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1ae0Z_bjFCoZduAu",
       "title": "Versus Me, Twist It, Alyxx, the Pharaoh, the Bear",
       "category": "music",
@@ -76193,6 +77478,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Fe",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-23T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Fe",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAZ_PU",
       "title": "Dead Girls Quinceanera",
       "category": "other",
@@ -76369,6 +77669,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6Fd",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-24T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Fd",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -76665,6 +77980,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6F7",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-25T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6F7",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vv1AvZk46GkddCePn",
       "title": "EASTER PARADE - 7PM - CLASSIC MOVIE NIGHTS!",
       "category": "film",
@@ -76928,6 +78258,21 @@
       "source": "ticketmaster",
       "lat": 38.8961209,
       "lon": -77.0296101,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6FA",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-26T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6FA",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -77507,6 +78852,21 @@
       "neighborhood": "Capitol Hill"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6F6",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-27T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6F6",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1AvfZ_fGkXihzXw",
       "title": "Caroline Rose - Uncle Carol's World of Fun Tour",
       "category": "music",
@@ -77522,19 +78882,19 @@
       "neighborhood": "Northwest Washington"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-p",
-      "title": "Maine Mariners vs. Worcester Railers",
+      "id": "ticketmaster:vv1AvZkfxGkectcg6",
+      "title": "Maine Mariners vs Worcester Railers",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-03-27T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-p",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-worcester-railers-portland-maine-03-27-2027/event/01006522ADA6DD47",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:vv177Z_fGkX7fMaX",
@@ -78092,6 +79452,21 @@
       "neighborhood": "Central Ward"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6F8",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-28T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6F8",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1A4Zk4FGkd5tQpI",
       "title": "Haken - In A Fever Dream Tour",
       "category": "music",
@@ -78375,6 +79750,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Fo",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-30T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Fo",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vv177Z_oGkzMlMsH",
       "title": "Harlem Globetrotters: Rivalry Tour Presented By Sprite",
       "category": "other",
@@ -78608,6 +79998,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6F3",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-03-31T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6F3",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -78989,6 +80394,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6FK",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-01T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6FK",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -79490,6 +80910,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Ff",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-02T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Ff",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAA4oS",
       "title": "MercyMe w/ Ben Fuller",
       "category": "music",
@@ -79503,6 +80938,21 @@
       "lat": 36.887299,
       "lon": -76.303001,
       "neighborhood": "Lamberts Point"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAkkq6",
+      "title": "August Burns Red w/ Currents",
+      "category": "music",
+      "city": "Norfolk",
+      "state": "VA",
+      "venue": "The Norva",
+      "start": "2027-04-02T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkq6",
+      "source": "ticketmaster",
+      "lat": 36.8517,
+      "lon": -76.2873,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:vv1AvZk4YGkdFzn-T",
@@ -79647,21 +81097,6 @@
       "source": "ticketmaster",
       "lat": 40.7229,
       "lon": -74.300598
-    },
-    {
-      "id": "ticketmaster:vv17FZ_pGkSJk0Ub",
-      "title": "Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Experience",
-      "category": "music",
-      "city": "Newark",
-      "state": "NJ",
-      "venue": "Prudential Center",
-      "start": "2027-04-02T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-newark-new-jersey-04-02-2027/event/0200656CE61A4D98",
-      "source": "ticketmaster",
-      "lat": 40.73340555,
-      "lon": -74.17121214,
-      "neighborhood": "Central Ward"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7POZ4",
@@ -80078,6 +81513,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Fp",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-03T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Fp",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:1A4Zk4PGkdOutri",
       "title": "Toby's Dinner Theatre Presents: Crazy For You",
       "category": "theater",
@@ -80120,19 +81570,19 @@
       "neighborhood": "Northwest Washington"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-b",
-      "title": "Maine Mariners vs. Greensboro Gargoyles",
+      "id": "ticketmaster:vv1AvZkfxGkeYCXKc",
+      "title": "Maine Mariners vs Greensboro Gargoyles",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-04-03T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-b",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-greensboro-gargoyles-portland-maine-04-03-2027/event/01006522B03BE4ED",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:1A4Zk4kGkdMe5XU",
@@ -80253,20 +81703,6 @@
       "neighborhood": "The Fan District"
     },
     {
-      "id": "ticketmaster:vv1AvZk4NGkdE3rwt",
-      "title": "Cody Johnson and Friends Tour",
-      "category": "music",
-      "city": "Charlottesville",
-      "state": "VA",
-      "venue": "John Paul Jones Arena",
-      "start": "2027-04-03T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/cody-johnson-and-friends-tour-charlottesville-virginia-04-03-2027/event/01006563E749ECA9",
-      "source": "ticketmaster",
-      "lat": 38.0458774,
-      "lon": -78.5066485
-    },
-    {
       "id": "ticketmaster:vvG17Z_CBBC6Gh",
       "title": "Providence Bruins vs. Hershey Bears",
       "category": "sports",
@@ -80280,20 +81716,6 @@
       "lat": 41.82367038,
       "lon": -71.41781855,
       "neighborhood": "Downtown Providence"
-    },
-    {
-      "id": "ticketmaster:vv177Z_3GklRl11P",
-      "title": "540 Night vs. Quad City Storm",
-      "category": "sports",
-      "city": "Roanoke",
-      "state": "VA",
-      "venue": "Berglund Coliseum",
-      "start": "2027-04-03T19:05:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/540-night-vs-quad-city-storm-roanoke-virginia-04-03-2027/event/0100652AEFACA2A5",
-      "source": "ticketmaster",
-      "lat": 37.279913,
-      "lon": -79.936475
     },
     {
       "id": "ticketmaster:vv1AvZkpaGkdht1ah",
@@ -80471,19 +81893,19 @@
       "lon": -77.72091
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700-_",
-      "title": "Maine Mariners vs. Adirondack Thunder",
+      "id": "ticketmaster:vv1AvZkfxGkegjTok",
+      "title": "Maine Mariners vs Adirondack Thunder",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-04-04T15:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700-_",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-adirondack-thunder-portland-maine-04-04-2027/event/01006522B573F446",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvEa8",
@@ -80498,6 +81920,21 @@
       "source": "ticketmaster",
       "lat": 41.3064,
       "lon": -73.502403
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6F_",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-04T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6F_",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:17A8v0G62ZMYXxk",
@@ -80751,6 +82188,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6FO",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-06T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6FO",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vv177Z_9GkDdRn4z",
       "title": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
       "category": "music",
@@ -80911,6 +82363,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6F-",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-07T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6F-",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -81221,6 +82688,21 @@
       "source": "ticketmaster",
       "lat": 38.892101,
       "lon": -77.022301,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6Fx",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-08T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Fx",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -81578,6 +83060,21 @@
       "source": "ticketmaster",
       "lat": 38.91819,
       "lon": -77.02241,
+      "neighborhood": "Northwest Washington"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6FN",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-09T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6FN",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
       "neighborhood": "Northwest Washington"
     },
     {
@@ -81952,6 +83449,21 @@
       "neighborhood": "Capitol Hill"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6FP",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-10T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6FP",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:vvG17Z_CBB26GE",
       "title": "Providence Bruins vs. Springfield Thunderbirds",
       "category": "sports",
@@ -81982,19 +83494,19 @@
       "neighborhood": "Town Center"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A700--",
-      "title": "Maine Mariners vs. Adirondack Thunder",
+      "id": "ticketmaster:vv1AvZkfxGkeUwTqE",
+      "title": "Maine Mariners vs Adirondack Thunder",
       "category": "sports",
       "city": "Portland",
       "state": "ME",
-      "venue": "Cross Insurance Arena",
+      "venue": "Cross Insurance Arena ",
       "start": "2027-04-10T18:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700--",
+      "url": "https://www.ticketmaster.com/maine-mariners-vs-adirondack-thunder-portland-maine-04-10-2027/event/01006522B6CBF767",
       "source": "ticketmaster",
-      "lat": 43.661598,
-      "lon": -70.259201,
-      "neighborhood": "Bayside"
+      "lat": 43.6555,
+      "lon": -70.2591,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:1AvfZ_3GkTDpxvH",
@@ -82246,9 +83758,9 @@
       "state": "ME",
       "venue": "Live at Madrid's",
       "start": "2027-04-10T20:00:00",
-      "isFree": false,
-      "priceMin": 22.35,
-      "priceMax": 22.35,
+      "isFree": true,
+      "priceMin": 0,
+      "priceMax": 0,
       "url": "https://www.ticketweb.com/event/lespecial-live-at-madrids-tickets/15112373",
       "source": "ticketmaster",
       "lat": 43.66136,
@@ -82431,6 +83943,21 @@
       "lat": 39.293999,
       "lon": -76.622597,
       "neighborhood": "University Of Maryland"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAk6FI",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-11T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6FI",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:1AvfZ_KGkSs6wOX",
@@ -82733,6 +84260,21 @@
       "neighborhood": "Northwest Washington"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAk6Ft",
+      "title": "Drunk Shakespeare: Drunk Romeo & Juliet (21+ Event)",
+      "category": "theater",
+      "city": "Washington",
+      "state": "DC",
+      "venue": "The Sage",
+      "start": "2027-04-13T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk6Ft",
+      "source": "ticketmaster",
+      "lat": 38.904202,
+      "lon": -77.031502,
+      "neighborhood": "Northwest Washington"
+    },
+    {
       "id": "ticketmaster:G5vVZ_1imWZln",
       "title": "Niall Horan: Dinner Party Live On Tour",
       "category": "music",
@@ -82925,21 +84467,6 @@
       "neighborhood": "Downtown Providence"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A7JeZv",
-      "title": "Romeo And Juliet",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Michael R. Klein Theatre",
-      "start": "2027-04-14T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JeZv",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:vv177Z_pGkS6trYm",
       "title": "MST3K LIVE: THE RETURNEN-ING TOUR",
       "category": "theater",
@@ -82985,21 +84512,6 @@
       "neighborhood": "Inner Harbor"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A7Jb0y",
-      "title": "Washington Nationals vs. Atlanta Braves",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-15T13:05:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jb0y",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
       "id": "ticketmaster:1A4Zk4PGkd8kIpn",
       "title": "Toby's Dinner Theatre Presents: Crazy For You",
       "category": "theater",
@@ -83013,21 +84525,6 @@
       "lat": 39.2095143,
       "lon": -76.8582823,
       "neighborhood": "Town Center"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_pGkloWHOC",
-      "title": "Rio Romeo - Personal Slot Machine Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-15T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/rio-romeo-personal-slot-machine-tour-washington-district-of-columbia-04-15-2027/event/1500656AD1F7C80E",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvM_P",
@@ -83044,36 +84541,6 @@
       "lon": -77.469299
     },
     {
-      "id": "ticketmaster:1AvfZ_9GkBRfJ97",
-      "title": "David Kushner World Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-04-15T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/david-kushner-world-tour-washington-district-of-columbia-04-15-2027/event/1500657EAF5265C4",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7JeOe",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-15T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JeOe",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AAZYow",
       "title": "Ma Rainey's Black Bottom",
       "category": "theater",
@@ -83087,36 +84554,6 @@
       "lat": 41.8204,
       "lon": -71.412804,
       "neighborhood": "Downtown Providence"
-    },
-    {
-      "id": "ticketmaster:1A4ZkpvGkdAf675",
-      "title": "Annie 45th Anniversary Screening with Aileen Quinn",
-      "category": "film",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Lincoln Theatre",
-      "start": "2027-04-15T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/annie-45th-anniversary-screening-with-aileen-washington-district-of-columbia-04-15-2027/event/15006581C550710B",
-      "source": "ticketmaster",
-      "lat": 38.9174,
-      "lon": -77.028992,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_4GkwUJknY",
-      "title": "Anthony Jeselnik: Wrath of Man",
-      "category": "comedy",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Warner Theatre",
-      "start": "2027-04-15T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-washington-district-of-columbia-04-15-2027/event/1500655CB6986AB0",
-      "source": "ticketmaster",
-      "lat": 38.8961209,
-      "lon": -77.0296101,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv17FZ_fGkXgAQS7",
@@ -83162,21 +84599,6 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1AAZOoF",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-16T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoF",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:1A4Zk4PGkd86zps",
       "title": "Toby's Dinner Theatre Presents: Crazy For You",
       "category": "theater",
@@ -83192,21 +84614,6 @@
       "neighborhood": "Town Center"
     },
     {
-      "id": "ticketmaster:1AvfZ_bGkcNXvgm",
-      "title": "UpDating",
-      "category": "comedy",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-04-16T18:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/updating-washington-district-of-columbia-04-16-2027/event/1500658B63F81D6E",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AAvM_8",
       "title": "Frederick Keys vs. Hub City Spartanburgers",
       "category": "sports",
@@ -83219,21 +84626,6 @@
       "source": "ticketmaster",
       "lat": 39.375599,
       "lon": -77.469299
-    },
-    {
-      "id": "ticketmaster:1A4Zk4pGkei_QA7",
-      "title": "Susannah Joffe",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-16T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/susannah-joffe-washington-district-of-columbia-04-16-2027/event/15006556AC65A144",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv168vP_ovyZ78eAF",
@@ -83294,21 +84686,6 @@
       "lat": 39.288399,
       "lon": -76.592201,
       "neighborhood": "Upper Fells Point"
-    },
-    {
-      "id": "ticketmaster:1A4Zk48GkdrWXki",
-      "title": "Anthony Jeselnik: Wrath of Man",
-      "category": "comedy",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Warner Theatre",
-      "start": "2027-04-16T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-washington-district-of-columbia-04-16-2027/event/15006550DEF7E1AC",
-      "source": "ticketmaster",
-      "lat": 38.8961209,
-      "lon": -77.0296101,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7PgaF",
@@ -83401,21 +84778,6 @@
       "neighborhood": "Downtown Silver Spring"
     },
     {
-      "id": "ticketmaster:1A4ZkpvGkd5IESL",
-      "title": "Colbie Caillat: Coco 20th Anniversary tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Lincoln Theatre",
-      "start": "2027-04-16T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/colbie-caillat-coco-20th-anniversary-tour-washington-district-of-columbia-04-16-2027/event/15006581CBA27CDF",
-      "source": "ticketmaster",
-      "lat": 38.9174,
-      "lon": -77.028992,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:vv1a8vP_oqKAzvC",
       "title": "One Night of Queen",
       "category": "music",
@@ -83503,36 +84865,6 @@
       "source": "ticketmaster",
       "lat": 39.375599,
       "lon": -77.469299
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7JeZe",
-      "title": "Romeo And Juliet",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Michael R. Klein Theatre",
-      "start": "2027-04-17T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JeZe",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOoa",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-17T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoa",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7Pgae",
@@ -83683,36 +85015,6 @@
       "neighborhood": "Downtown Silver Spring"
     },
     {
-      "id": "ticketmaster:1AvfZ_4GkRCeG1t",
-      "title": "D.C. United vs Toronto FC",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Audi Field",
-      "start": "2027-04-17T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/dc-united-vs-toronto-fc-washington-district-of-columbia-04-17-2027/event/1500655BCE08C2A9",
-      "source": "ticketmaster",
-      "lat": 38.867998,
-      "lon": -77.013642,
-      "neighborhood": "Southwest Washington"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_pGkMdaBm3",
-      "title": "TAUK",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-17T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/tauk-washington-district-of-columbia-04-17-2027/event/1500656DC327AB92",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "todaytix:48627",
       "title": "The Shaughraun",
       "category": "theater",
@@ -83769,21 +85071,6 @@
       "lon": -77.72091
     },
     {
-      "id": "ticketmaster:1A4Zk4YGkduxMW4",
-      "title": "Ben Schwartz & Friends",
-      "category": "comedy",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "DAR Constitution Hall",
-      "start": "2027-04-17T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/ben-schwartz-friends-washington-district-of-columbia-04-17-2027/event/15006570CD8B7F55",
-      "source": "ticketmaster",
-      "lat": 38.89423638,
-      "lon": -77.04092216,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:rZ7HnEZ1Afokrf",
       "title": "Ty Segall",
       "category": "music",
@@ -83827,21 +85114,6 @@
       "source": "ticketmaster",
       "lat": 39.741126,
       "lon": -75.550253
-    },
-    {
-      "id": "ticketmaster:164ZkpeJAZA2Au6C",
-      "title": "ISMO: Live!",
-      "category": "comedy",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Lincoln Theatre",
-      "start": "2027-04-17T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/ismo-live-washington-district-of-columbia-04-17-2027/event/15006582985E4C6D",
-      "source": "ticketmaster",
-      "lat": 38.9174,
-      "lon": -77.028992,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAAZ18",
@@ -83948,21 +85220,6 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A7JeZZ",
-      "title": "Romeo And Juliet",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Michael R. Klein Theatre",
-      "start": "2027-04-18T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JeZZ",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AAekjd",
       "title": "Jesus Christ Superstar",
       "category": "theater",
@@ -84035,21 +85292,6 @@
       "lon": -75.550253
     },
     {
-      "id": "ticketmaster:1A4ZkpdGkdYe50U",
-      "title": "Dropout Improv 2027 US Tour",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "DAR Constitution Hall",
-      "start": "2027-04-18T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/dropout-improv-2027-us-tour-washington-district-of-columbia-04-18-2027/event/15006583F008B936",
-      "source": "ticketmaster",
-      "lat": 38.89423638,
-      "lon": -77.04092216,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:G5vVZ_b5Qs4v1",
       "title": "BECK: RIDE LONESOME TOUR",
       "category": "music",
@@ -84077,23 +85319,6 @@
       "lat": 38.99734055,
       "lon": -77.02746183,
       "neighborhood": "Downtown Silver Spring"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1A47kkK",
-      "title": "Gianmarco",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Howard Theatre",
-      "start": "2027-04-18T20:00:00",
-      "isFree": false,
-      "priceMin": 116.71,
-      "priceMax": 157.91,
-      "url": "https://www.ticketweb.com/event/gianmarco-howard-theatre-tickets/15106193",
-      "source": "ticketmaster",
-      "lat": 38.9153136,
-      "lon": -77.0210937,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv1A8vP-yGACwJd4",
@@ -84126,21 +85351,6 @@
       "neighborhood": "East Bayside"
     },
     {
-      "id": "ticketmaster:1AvfZ_pGknOE9qi",
-      "title": "Dylan",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-19T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/dylan-washington-district-of-columbia-04-19-2027/event/1500656AA09D776C",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:1A4ZkpdGkdDyGnn",
       "title": "Flyleaf with Lacey Sturm - 20th Anniv. Tour - The Final U.S. Chapter",
       "category": "music",
@@ -84154,21 +85364,6 @@
       "lat": 39.290443,
       "lon": -76.612333,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jera",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-19T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jera",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7-47",
@@ -84244,21 +85439,6 @@
       "lon": -75.538597
     },
     {
-      "id": "ticketmaster:16vfZ_KZNG7lcZD",
-      "title": "Haiden Henderson - The Dumblond Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-20T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/haiden-henderson-the-dumblond-tour-washington-district-of-columbia-04-20-2027/event/1500653023AED03B",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1A7Jp4U",
       "title": "Baltimore Orioles vs. Kansas City Royals",
       "category": "sports",
@@ -84286,21 +85466,6 @@
       "source": "ticketmaster",
       "lat": 39.006599,
       "lon": -76.779404
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOoo",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-20T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoo",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7-4A",
@@ -84345,36 +85510,6 @@
       "lat": 39.289634,
       "lon": -76.621342,
       "neighborhood": "Bromo Arts District"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7x",
-      "title": "The Who's Tommy",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-20T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-20-2027/event/Z1r9uZrrZCuZ1AvJv7x",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x40I",
-      "title": "The Who's Tommy (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-20T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x40I",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:G5vVZ_poG2kII",
@@ -84510,21 +85645,6 @@
       "neighborhood": "University Of Maryland"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1AAZOo3",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-21T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOo3",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AAZOZv",
       "title": "Radio Golf",
       "category": "theater",
@@ -84553,36 +85673,6 @@
       "lat": 39.289634,
       "lon": -76.621342,
       "neighborhood": "Bromo Arts District"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7N",
-      "title": "The Who's Tommy",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-21T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-21-2027/event/Z1r9uZrrZCuZ1AvJv7N",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x40J",
-      "title": "The Who's Tommy (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-21T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x40J",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA79P7",
@@ -84629,21 +85719,6 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:1A4Zk4eGkdZmePm",
-      "title": "The Sheepdogs - Out All Night Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-22T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-sheepdogs-out-all-night-tour-washington-district-of-columbia-04-22-2027/event/15006542C0B8296E",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1A7Jp4z",
       "title": "Baltimore Orioles vs. Kansas City Royals",
       "category": "sports",
@@ -84671,21 +85746,6 @@
       "source": "ticketmaster",
       "lat": 39.722,
       "lon": -75.538597
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOoK",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-22T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoK",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "todaytix:47756",
@@ -84746,66 +85806,6 @@
       "lon": -76.5622415
     },
     {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv70",
-      "title": "The Who's Tommy",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-22T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-22-2027/event/Z1r9uZrrZCuZ1AvJv70",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x40E",
-      "title": "The Who's Tommy (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-22T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x40E",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:1A4Zk49Gkdhkrsu",
-      "title": "Mat Kearney - Hanging By A Heartstring Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Lincoln Theatre",
-      "start": "2027-04-22T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/mat-kearney-hanging-by-a-heartstring-washington-district-of-columbia-04-22-2027/event/15006557DB19EC4D",
-      "source": "ticketmaster",
-      "lat": 38.9174,
-      "lon": -77.028992,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOof",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-23T12:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOof",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:1A4Zk4PGkd81I9G",
       "title": "Toby's Dinner Theatre Presents: Crazy For You",
       "category": "theater",
@@ -84848,21 +85848,6 @@
       "source": "ticketmaster",
       "lat": 39.722,
       "lon": -75.538597
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7JbPv",
-      "title": "Washington Nationals vs. Los Angeles Dodgers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-23T18:45:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPv",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7gJK",
@@ -84948,51 +85933,6 @@
       "lat": 41.8204,
       "lon": -71.412804,
       "neighborhood": "Downtown Providence"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7P",
-      "title": "The Who's Tommy",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-23T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-23-2027/event/Z1r9uZrrZCuZ1AvJv7P",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x40t",
-      "title": "The Who's Tommy (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-23T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x40t",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AA790N",
-      "title": "Romeo And Juliet",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Michael R. Klein Theatre",
-      "start": "2027-04-23T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA790N",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7bve",
@@ -85096,23 +86036,6 @@
       "lat": 39.290443,
       "lon": -76.612333,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1AfuKvf",
-      "title": "Hazlett",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Howard Theatre",
-      "start": "2027-04-23T20:00:00",
-      "isFree": false,
-      "priceMin": 39.46,
-      "priceMax": 62.12,
-      "url": "https://www.ticketweb.com/event/hazlett-howard-theatre-tickets/14353054",
-      "source": "ticketmaster",
-      "lat": 38.9153136,
-      "lon": -77.0210937,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A70sa3",
@@ -85233,51 +86156,6 @@
       "neighborhood": "Bromo Arts District"
     },
     {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7I",
-      "title": "The Who's Tommy",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-24T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-24-2027/event/Z1r9uZrrZCuZ1AvJv7I",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x40s",
-      "title": "The Who's Tommy (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-24T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x40s",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOop",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-24T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOop",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AA7bvd",
       "title": "Jesus Christ Superstar",
       "category": "theater",
@@ -85322,21 +86200,6 @@
       "neighborhood": "University Of Maryland"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A7JbPd",
-      "title": "Washington Nationals vs. Los Angeles Dodgers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-24T16:05:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPd",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
       "id": "ticketmaster:1A4Zk4PGkdO2arM",
       "title": "Toby's Dinner Theatre Presents: Crazy For You",
       "category": "theater",
@@ -85350,21 +86213,6 @@
       "lat": 39.2095143,
       "lon": -76.8582823,
       "neighborhood": "Town Center"
-    },
-    {
-      "id": "ticketmaster:16vfZb0CKG7Vo4i",
-      "title": "Jacob Banks",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-04-24T18:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jacob-banks-washington-district-of-columbia-04-24-2027/event/1500624393D1156C",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvUab",
@@ -85426,38 +86274,6 @@
       "neighborhood": "Inner Harbor"
     },
     {
-      "id": "ticketmaster:1AvfZ_pGkREhrgy",
-      "title": "Racing Mount Pleasant",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-24T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/racing-mount-pleasant-washington-district-of-columbia-04-24-2027/event/1500656BE76DED79",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1AfAb_f",
-      "title": "Foy Vance World Tour | 2026 & 2027",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Howard Theatre",
-      "start": "2027-04-24T19:00:00",
-      "isFree": false,
-      "priceMin": 45.57,
-      "priceMax": 117.67,
-      "url": "https://www.ticketweb.com/event/foy-vance-world-tour-howard-theatre-tickets/14158654",
-      "source": "ticketmaster",
-      "lat": 38.9153136,
-      "lon": -77.0210937,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:1A4Zk44GkdnIXlw",
       "title": "Into the Woods presented by BISFA",
       "category": "theater",
@@ -85487,19 +86303,19 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1AA7900",
-      "title": "Romeo And Juliet",
+      "id": "ticketmaster:vv1k7Z_b0fG7VNwA",
+      "title": "Thunder From Down Under",
       "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Michael R. Klein Theatre",
+      "city": "Portland",
+      "state": "ME",
+      "venue": "State Theatre",
       "start": "2027-04-24T19:30:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7900",
+      "url": "https://www.ticketmaster.com/thunder-from-down-under-portland-maine-04-24-2027/event/0100658914D23C85",
       "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
+      "lat": 43.6539716,
+      "lon": -70.2632924,
+      "neighborhood": "Downtown"
     },
     {
       "id": "ticketmaster:G5vVZ_bN9Ukai",
@@ -85543,21 +86359,6 @@
       "source": "ticketmaster",
       "lat": 41.892518,
       "lon": -71.437762
-    },
-    {
-      "id": "ticketmaster:1AvfZ_4GkULqEN9",
-      "title": "Tove Lo - ESTRUS TOUR ",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Anthem",
-      "start": "2027-04-24T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/tove-lo-estrus-tour-washington-district-of-columbia-04-24-2027/event/1500655D9F7678D7",
-      "source": "ticketmaster",
-      "lat": 38.880099,
-      "lon": -77.026165,
-      "neighborhood": "Southwest Waterfront"
     },
     {
       "id": "ticketmaster:vv177Z_4GkRmXUqv",
@@ -85706,21 +86507,6 @@
       "neighborhood": "University Of Maryland"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A7JbPA",
-      "title": "Washington Nationals vs. Los Angeles Dodgers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-25T13:35:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPA",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1A7PspZ",
       "title": "Radio Golf",
       "category": "theater",
@@ -85734,51 +86520,6 @@
       "lat": 41.766499,
       "lon": -72.673103,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_4GkMOCcHe",
-      "title": "Gutfeld Live Featuring Greg Gutfeld, Tom Shillue & Friends",
-      "category": "comedy",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "DAR Constitution Hall",
-      "start": "2027-04-25T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/gutfeld-live-featuring-greg-gutfeld-tom-washington-district-of-columbia-04-25-2027/event/1500655DE03ADF02",
-      "source": "ticketmaster",
-      "lat": 38.89423638,
-      "lon": -77.04092216,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7t",
-      "title": "The Who's Tommy",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-25T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-whos-tommy-washington-district-of-columbia-04-25-2027/event/Z1r9uZrrZCuZ1AvJv7t",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x40P",
-      "title": "The Who's Tommy (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-25T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x40P",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1A7Pgav",
@@ -85868,21 +86609,6 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:1A4Zk4xGkdjPbOh",
-      "title": "BigXthaPlug - Better Over Time Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-04-25T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/bigxthaplug-better-over-time-tour-washington-district-of-columbia-04-25-2027/event/15006562DC95881B",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:vv177Z_bGknpOndi",
       "title": "Jay Webb",
       "category": "music",
@@ -85898,66 +86624,6 @@
       "neighborhood": "Hampton Beach"
     },
     {
-      "id": "ticketmaster:1A4Zk4eGkddfdGn",
-      "title": "Cleopatrick",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-26T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/cleopatrick-washington-district-of-columbia-04-26-2027/event/15006542C350332A",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7JbP6",
-      "title": "Washington Nationals vs. Texas Rangers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-26T18:45:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbP6",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
-      "id": "ticketmaster:1A4Zk4eGkdk4KWV",
-      "title": "STRANGERS, FRIENDS, AND LOVERS: A NIGHT OUT WITH ESTHER PEREL",
-      "category": "other",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "DAR Constitution Hall",
-      "start": "2027-04-26T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/strangers-friends-and-lovers-a-night-washington-district-of-columbia-04-26-2027/event/15006542C6553F74",
-      "source": "ticketmaster",
-      "lat": 38.89423638,
-      "lon": -77.04092216,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7Jerd",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-26T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Jerd",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AA7s83",
       "title": "Mat Kearney",
       "category": "music",
@@ -85971,36 +86637,6 @@
       "lat": 43.0695,
       "lon": -70.800797,
       "neighborhood": "Pease"
-    },
-    {
-      "id": "ticketmaster:1A4Zk48GkdtDT8h",
-      "title": "TINASHE - THE SHOW MUST GO ON",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Anthem",
-      "start": "2027-04-26T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-washington-district-of-columbia-04-26-2027/event/15006550E9EFF41B",
-      "source": "ticketmaster",
-      "lat": 38.880099,
-      "lon": -77.026165,
-      "neighborhood": "Southwest Waterfront"
-    },
-    {
-      "id": "ticketmaster:1a4Zk4s0a-kZeud",
-      "title": "Revival: The CCR Story",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Warner Theatre",
-      "start": "2027-04-26T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/revival-the-ccr-story-washington-district-of-columbia-04-26-2027/event/15006571909846C2",
-      "source": "ticketmaster",
-      "lat": 38.8961209,
-      "lon": -77.0296101,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAAIQ6",
@@ -86076,111 +86712,6 @@
       "lon": -75.538597
     },
     {
-      "id": "ticketmaster:Z7r9jZ1A7JbPa",
-      "title": "Washington Nationals vs. Texas Rangers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-27T18:45:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPa",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
-      "id": "ticketmaster:1A4Zk4zGkdJ-b8R",
-      "title": "Elbow - Asleep In The Back 25th Anniversary Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-04-27T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/elbow-asleep-in-the-back-25th-washington-district-of-columbia-04-27-2027/event/15006578E685842F",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:1kA8v0-zGAGG0LG",
-      "title": "Temples: The BLISS Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-27T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/temples-the-bliss-tour-washington-district-of-columbia-04-27-2027/event/150064878C3247CC",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOob",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-27T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOob",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:1A4Zk4VGke0za6V",
-      "title": "ADÉLA",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Anthem",
-      "start": "2027-04-27T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/adela-washington-district-of-columbia-04-27-2027/event/15006574A4E091F4",
-      "source": "ticketmaster",
-      "lat": 38.880099,
-      "lon": -77.026165,
-      "neighborhood": "Southwest Waterfront"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7Y",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-27T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-04-27-2027/event/Z1r9uZrrZCuZ1AvJv7Y",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4JA",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-27T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4JA",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:G5vVZ_9LHfSVD",
       "title": "Bôa",
       "category": "music",
@@ -86241,51 +86772,6 @@
       "neighborhood": "University Of Maryland"
     },
     {
-      "id": "ticketmaster:1A4Zk4wGkdpBm-p",
-      "title": "Taste of the Draft",
-      "category": "other",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Building Museum",
-      "start": "2027-04-28T16:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/taste-of-the-draft-washington-district-of-columbia-04-28-2027/event/15006572D6EAE856",
-      "source": "ticketmaster",
-      "lat": 38.897296,
-      "lon": -77.017658,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7JbPo",
-      "title": "Washington Nationals vs. Texas Rangers",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Nationals Park",
-      "start": "2027-04-28T16:05:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JbPo",
-      "source": "ticketmaster",
-      "lat": 38.882,
-      "lon": -76.9925,
-      "neighborhood": "Capitol Hill"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_pGknJubkc",
-      "title": "Friendly Fires",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-28T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/friendly-fires-washington-district-of-columbia-04-28-2027/event/1500656AA63581AD",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AA7tFe",
       "title": "Wilmington Blue Rocks vs. Brooklyn Cyclones",
       "category": "sports",
@@ -86298,21 +86784,6 @@
       "source": "ticketmaster",
       "lat": 39.722,
       "lon": -75.538597
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOo_",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-28T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOo_",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "todaytix:46911",
@@ -86355,36 +86826,6 @@
       "lat": 41.766499,
       "lon": -72.673103,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7w",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-28T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-04-28-2027/event/Z1r9uZrrZCuZ1AvJv7w",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4JF",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-28T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4JF",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:1kA8vP38GA2yNZs",
@@ -86432,21 +86873,6 @@
       "neighborhood": "Town Center"
     },
     {
-      "id": "ticketmaster:1A4Zk4VGkdqyxvf",
-      "title": "Beach Weather",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-29T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/beach-weather-washington-district-of-columbia-04-29-2027/event/15006574DDE62054",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AA7tFd",
       "title": "Wilmington Blue Rocks vs. Brooklyn Cyclones",
       "category": "sports",
@@ -86474,51 +86900,6 @@
       "lat": 39.3297,
       "lon": -76.601601,
       "neighborhood": "Ednor Gardens-Lakeside"
-    },
-    {
-      "id": "ticketmaster:16vfZ_b36G7HSFT",
-      "title": "The Hellp",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-04-29T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-hellp-washington-district-of-columbia-04-29-2027/event/1500658487F3323F",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:1A4Zk4wGkd6CjBM",
-      "title": "Michelle Zauner | Thank You for Your Suffering",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Lincoln Theatre",
-      "start": "2027-04-29T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/michelle-zauner-thank-you-for-your-washington-district-of-columbia-04-29-2027/event/15006572C739CEB7",
-      "source": "ticketmaster",
-      "lat": 38.9174,
-      "lon": -77.028992,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOoO",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-29T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoO",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv1AvZkpvGkdK_ulU",
@@ -86551,36 +86932,6 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7S",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-29T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-04-29-2027/event/Z1r9uZrrZCuZ1AvJv7S",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4Ja",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-29T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4Ja",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:G5vVZ_993z7jM",
       "title": "TOTO - 50th Anniversary Celebration",
       "category": "music",
@@ -86610,53 +86961,6 @@
       "lon": -75.550253
     },
     {
-      "id": "ticketmaster:Z7r9jZ1AAAvP-",
-      "title": "Midnight Generation",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Howard Theatre-DC",
-      "start": "2027-04-29T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAvP-",
-      "source": "ticketmaster",
-      "lat": 38.910198,
-      "lon": -77.017899,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1Af8O0f",
-      "title": "Midnight Generation",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Howard Theatre",
-      "start": "2027-04-29T20:00:00",
-      "isFree": true,
-      "priceMin": 0,
-      "priceMax": 0,
-      "url": "https://www.ticketweb.com/event/midnight-generation-howard-theatre-tickets/14420914",
-      "source": "ticketmaster",
-      "lat": 38.9153136,
-      "lon": -77.0210937,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOo-",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-04-30T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOo-",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:1A4Zk4PGkd8GI9-",
       "title": "Toby's Dinner Theatre Presents: Crazy For You",
       "category": "theater",
@@ -86670,21 +86974,6 @@
       "lat": 39.2095143,
       "lon": -76.8582823,
       "neighborhood": "Town Center"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_pGknhjpWo",
-      "title": "Madra Salach",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-04-30T18:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/madra-salach-washington-district-of-columbia-04-30-2027/event/1500656A9B716F51",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7tF7",
@@ -86745,36 +87034,6 @@
       "neighborhood": "Downtown Silver Spring"
     },
     {
-      "id": "ticketmaster:1AvfZ_9GkUUo0G3",
-      "title": "DJ_Dave",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-04-30T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/djdave-washington-district-of-columbia-04-30-2027/event/1500657DB6464312",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_bGkmpEA_2",
-      "title": "Lancey Foux: The Time of Our Lives Tour",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Union Stage",
-      "start": "2027-04-30T19:00:00",
-      "isFree": false,
-      "url": "https://www.unionstagepresents.com/shows/lancey-foux-the-time-of-our-lives-tour-30-apr",
-      "source": "ticketmaster",
-      "lat": 38.878689,
-      "lon": -77.024097,
-      "neighborhood": "Southwest Waterfront"
-    },
-    {
       "id": "ticketmaster:vv1AvZk4MGkdBFd7Y",
       "title": "for KING + COUNTRY's The Most Beautiful Colours Tour",
       "category": "music",
@@ -86832,51 +87091,6 @@
       "neighborhood": "Downtown Providence"
     },
     {
-      "id": "ticketmaster:1A4Zk4tGkezbbNd",
-      "title": "CREATR Concert Series with Benjamin William Hastings",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "World Stage Theater at the Museum of the Bible",
-      "start": "2027-04-30T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/creatr-concert-series-with-benjamin-william-washington-district-of-columbia-04-30-2027/event/15006569B86188C3",
-      "source": "ticketmaster",
-      "lat": 38.88461807,
-      "lon": -77.01633914,
-      "neighborhood": "Southwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7V",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-04-30T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-04-30-2027/event/Z1r9uZrrZCuZ1AvJv7V",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4JZ",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-04-30T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4JZ",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:G5vVZ_K9AP0r8",
       "title": "Tom Segura: Preposterous",
       "category": "comedy",
@@ -86919,21 +87133,6 @@
       "source": "ticketmaster",
       "lat": 39.741126,
       "lon": -75.550253
-    },
-    {
-      "id": "ticketmaster:1A4ZkpaGkdVYlIg",
-      "title": "Washington Spirit vs. Chicago Stars FC",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Audi Field",
-      "start": "2027-04-30T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/washington-spirit-vs-chicago-stars-fc-washington-district-of-columbia-04-30-2027/event/15006589F4C2BA35",
-      "source": "ticketmaster",
-      "lat": 38.867998,
-      "lon": -77.013642,
-      "neighborhood": "Southwest Washington"
     },
     {
       "id": "ticketmaster:vvG17Z_GRwZM6S",
@@ -87011,68 +87210,6 @@
       "neighborhood": "Bromo Arts District"
     },
     {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJvAk",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-05-01T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-05-01-2027/event/Z1r9uZrrZCuZ1AvJvAk",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4Jf",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-05-01T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4Jf",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOoN",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-05-01T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoN",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1A47oON",
-      "title": "Brains On Live: Your Brain is Magic",
-      "category": "other",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Howard Theatre",
-      "start": "2027-05-01T14:00:00",
-      "isFree": true,
-      "priceMin": 0,
-      "priceMax": 0,
-      "url": "https://www.ticketweb.com/event/brains-on-live-your-brain-howard-theatre-tickets/15111823",
-      "source": "ticketmaster",
-      "lat": 38.9153136,
-      "lon": -77.0210937,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1A7PgaA",
       "title": "Jesus Christ Superstar",
       "category": "theater",
@@ -87086,21 +87223,6 @@
       "lat": 42.987801,
       "lon": -71.465103,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_4GkRuBiFP",
-      "title": "D.C. United vs Atlanta United FC",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Audi Field",
-      "start": "2027-05-01T15:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/dc-united-vs-atlanta-united-fc-washington-district-of-columbia-05-01-2027/event/1500655BCDEAC225",
-      "source": "ticketmaster",
-      "lat": 38.867998,
-      "lon": -77.013642,
-      "neighborhood": "Southwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7tFA",
@@ -87147,36 +87269,6 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:1A4Zkp6GkeYwfsz",
-      "title": "Beth Hart",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Warner Theatre",
-      "start": "2027-05-01T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/beth-hart-washington-district-of-columbia-05-01-2027/event/15006587B0C94C78",
-      "source": "ticketmaster",
-      "lat": 38.8961209,
-      "lon": -77.0296101,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_bGkDAXE_v",
-      "title": "CREATR Concert Series with Benjamin William Hastings",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "World Stage Theater at the Museum of the Bible",
-      "start": "2027-05-01T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/creatr-concert-series-with-benjamin-william-washington-district-of-columbia-05-01-2027/event/1500658EC5FA7641",
-      "source": "ticketmaster",
-      "lat": 38.88461807,
-      "lon": -77.01633914,
-      "neighborhood": "Southwest Washington"
-    },
-    {
       "id": "ticketmaster:G5vVZ_pUBgAoY",
       "title": "Foreigner: Celebrating Fifty Years",
       "category": "music",
@@ -87207,21 +87299,6 @@
       "neighborhood": "Inner Harbor"
     },
     {
-      "id": "ticketmaster:1AvfZ_fGkDZlIgY",
-      "title": "The Wombats: A Guide to Love Loss And Desperation 20th Anniversary",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "9:30 CLUB",
-      "start": "2027-05-01T22:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-wombats-a-guide-to-love-washington-district-of-columbia-05-01-2027/event/1500654EC0AE8D70",
-      "source": "ticketmaster",
-      "lat": 38.91795,
-      "lon": -77.02373,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:vv1AvZk4SGkdlx2w6",
       "title": "2027 Rhode Island Breakers Season Ticket Membership",
       "category": "sports",
@@ -87234,21 +87311,6 @@
       "source": "ticketmaster",
       "lat": 41.86943698,
       "lon": -71.38290121
-    },
-    {
-      "id": "ticketmaster:164Zk4wP0ZA861k5",
-      "title": "2027 DC Defenders Season Ticket Membership",
-      "category": "sports",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Audi Field",
-      "start": "2027-05-01T23:59:00",
-      "isFree": false,
-      "url": "https://am.ticketmaster.com/defenders/buy",
-      "source": "ticketmaster",
-      "lat": 38.867998,
-      "lon": -77.013642,
-      "neighborhood": "Southwest Washington"
     },
     {
       "id": "ticketmaster:1A4Zk4PGkdbO_vQ",
@@ -87340,36 +87402,6 @@
       "neighborhood": "Bromo Arts District"
     },
     {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJvA6",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-05-02T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-05-02-2027/event/Z1r9uZrrZCuZ1AvJvA6",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4Jk",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-05-02T14:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4Jk",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1A7Pgak",
       "title": "Jesus Christ Superstar",
       "category": "theater",
@@ -87383,21 +87415,6 @@
       "lat": 42.987801,
       "lon": -71.465103,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_9GkD7AMNc",
-      "title": "Fat Dog",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-05-02T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/fat-dog-washington-district-of-columbia-05-02-2027/event/1500657EC41778ED",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:G5vVZ_bnwBP4J",
@@ -87415,53 +87432,6 @@
       "neighborhood": "Uncasville"
     },
     {
-      "id": "ticketmaster:1A4Zk4KGkdGuFEz",
-      "title": "Angine de Poitrine",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Anthem",
-      "start": "2027-05-02T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/angine-de-poitrine-washington-district-of-columbia-05-02-2027/event/15006553CC3489F8",
-      "source": "ticketmaster",
-      "lat": 38.880099,
-      "lon": -77.026165,
-      "neighborhood": "Southwest Waterfront"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AA7gC9",
-      "title": "Enjambre",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Howard Theatre-DC",
-      "start": "2027-05-02T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7gC9",
-      "source": "ticketmaster",
-      "lat": 38.910198,
-      "lon": -77.017899,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:rZ7HnEZ1Af8FZ7",
-      "title": "ENJAMBRE - 2027 US / CANADA TOUR",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Howard Theatre",
-      "start": "2027-05-02T20:00:00",
-      "isFree": false,
-      "priceMin": 49.75,
-      "priceMax": 49.75,
-      "url": "https://www.ticketweb.com/event/enjambre-2027-us-howard-theatre-tickets/14408004",
-      "source": "ticketmaster",
-      "lat": 38.9153136,
-      "lon": -77.0210937,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:1A4ZkpFGkdtxaEH",
       "title": "Circa Survive",
       "category": "music",
@@ -87475,21 +87445,6 @@
       "lat": 39.290443,
       "lon": -76.612333,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOoP",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-05-03T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoP",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:1A4Zk4PGkd8uF9I",
@@ -87536,21 +87491,6 @@
       "neighborhood": "Downtown"
     },
     {
-      "id": "ticketmaster:1kA8vP8-GAuLRsA",
-      "title": "Yendry",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The Atlantis",
-      "start": "2027-05-04T18:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/yendry-washington-district-of-columbia-05-04-2027/event/150065421D7EFC45",
-      "source": "ticketmaster",
-      "lat": 38.91819,
-      "lon": -77.02241,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:Z7r9jZ1AA7P4o",
       "title": "Chesapeake Baysox vs. Akron RubberDucks",
       "category": "sports",
@@ -87578,21 +87518,6 @@
       "lat": 39.290443,
       "lon": -76.612333,
       "neighborhood": "Downtown"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAZOoJ",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-05-04T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoJ",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:vv1AvZkp7GkddSCcj",
@@ -87666,36 +87591,6 @@
       "neighborhood": "Inner Harbor"
     },
     {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7M",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-05-04T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-05-04-2027/event/Z1r9uZrrZCuZ1AvJv7M",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4J7",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-05-04T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4J7",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:rZ7HnEZ1AfGs07",
       "title": "Zephyr Love, Grizzlies, and Jackie & The Idiots",
       "category": "music",
@@ -87711,21 +87606,6 @@
       "lat": 41.8158981,
       "lon": -71.4431044,
       "neighborhood": "Olneyville"
-    },
-    {
-      "id": "ticketmaster:1AvfZ_bGknDy6HE",
-      "title": "The Green - TITLES Tour 2027",
-      "category": "music",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Lincoln Theatre",
-      "start": "2027-05-04T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-green-titles-tour-2027-washington-district-of-columbia-05-04-2027/event/1500658ABBE47F27",
-      "source": "ticketmaster",
-      "lat": 38.9174,
-      "lon": -77.028992,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:1A4Zk4PGkdhet5n",
@@ -87831,21 +87711,6 @@
       "neighborhood": "Penn-Fallsway"
     },
     {
-      "id": "ticketmaster:Z7r9jZ1AAZOoE",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-05-05T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoE",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "ticketmaster:vv1AvZkpdGkdkpLwH",
       "title": "THE HU x Apocalyptica",
       "category": "music",
@@ -87874,36 +87739,6 @@
       "lat": 41.748402,
       "lon": -72.6959,
       "neighborhood": "Behind the Rocks"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7z",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-05-05T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-05-05-2027/event/Z1r9uZrrZCuZ1AvJv7z",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4Jd",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-05-05T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4Jd",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:1A4Zk4tGkeBpbnO",
@@ -87994,21 +87829,6 @@
       "lon": -77.469299
     },
     {
-      "id": "ticketmaster:Z7r9jZ1AAZOoI",
-      "title": "The 25th Annual Putnam County Spelling Bee",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "Ford's Theatre",
-      "start": "2027-05-06T19:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZOoI",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
-    },
-    {
       "id": "todaytix:48622",
       "title": "Cuete",
       "category": "theater",
@@ -88078,36 +87898,6 @@
       "lat": 38.99734055,
       "lon": -77.02746183,
       "neighborhood": "Downtown Silver Spring"
-    },
-    {
-      "id": "ticketmaster:Z1r9uZrrZCuZ1AvJv7y",
-      "title": "Jersey Boys",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "The National Theatre",
-      "start": "2027-05-06T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/jersey-boys-washington-district-of-columbia-05-06-2027/event/Z1r9uZrrZCuZ1AvJv7y",
-      "source": "ticketmaster",
-      "lat": 38.89626652,
-      "lon": -77.03053035,
-      "neighborhood": "Northwest Washington"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7x4J8",
-      "title": "Jersey Boys (Touring)",
-      "category": "theater",
-      "city": "Washington",
-      "state": "DC",
-      "venue": "National Theatre-DC",
-      "start": "2027-05-06T19:30:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4J8",
-      "source": "ticketmaster",
-      "lat": 38.892101,
-      "lon": -77.022301,
-      "neighborhood": "Northwest Washington"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAAeFE",
@@ -89164,14 +88954,14 @@
     },
     {
       "id": "ticketmaster:vv177Z_4GkMZsPUH",
-      "title": "Slaughter",
+      "title": "Slaughter with special guest Third Knuckle",
       "category": "music",
       "city": "Lincoln",
       "state": "RI",
       "venue": "Bally's Event Center",
       "start": "2027-05-14T20:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/slaughter-lincoln-rhode-island-05-14-2027/event/0100655DC0C65DBC",
+      "url": "https://www.ticketmaster.com/slaughter-with-special-guest-third-knuckle-lincoln-rhode-island-05-14-2027/event/0100655DC0C65DBC",
       "source": "ticketmaster",
       "lat": 41.892518,
       "lon": -71.437762
@@ -91375,6 +91165,18 @@
       "isFree": false,
       "priceMin": 53,
       "url": "https://www.todaytix.com/nyc/shows/gerry-mulligan-centennial-mulligan-and-me",
+      "source": "todaytix"
+    },
+    {
+      "id": "todaytix:48826",
+      "title": "Shucked",
+      "category": "theater",
+      "borough": "Manhattan",
+      "venue": "State Theatre New Jersey",
+      "start": "2027-06-04T19:30:00",
+      "isFree": false,
+      "priceMin": 39,
+      "url": "https://www.todaytix.com/nyc/shows/shucked",
       "source": "todaytix"
     },
     {
