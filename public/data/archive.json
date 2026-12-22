@@ -1,127 +1,7 @@
 {
-  "generatedAt": "2026-12-22T03:36:39.137Z",
-  "count": 6548,
+  "generatedAt": "2026-12-22T17:46:02.751Z",
+  "count": 6553,
   "events": [
-    {
-      "id": "jambase:16526422",
-      "title": "Low Lily",
-      "category": "music",
-      "city": "Northampton",
-      "state": "MA",
-      "venue": "Iron Horse Music Hall",
-      "start": "2026-12-21T19:00:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/low-lily-iron-horse-music-hall-20261221",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2021/08/jambase-default-band-image-bw-1480x832.png",
-      "lat": 42.3189,
-      "lon": -72.6317
-    },
-    {
-      "id": "jambase:15568565",
-      "title": "Andrea Bocelli",
-      "category": "music",
-      "city": "Pittsburgh",
-      "state": "PA",
-      "venue": "PPG Paints Arena",
-      "start": "2026-12-21T20:00:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/andrea-bocelli-ppg-paints-arena-20261221",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2026/01/andrea-bocelli-press-2026-1480x832.jpg",
-      "lat": 40.4388,
-      "lon": -79.9909,
-      "neighborhood": "Uptown"
-    },
-    {
-      "id": "jambase:16264424",
-      "title": "Steven Page",
-      "category": "music",
-      "city": "Annapolis",
-      "state": "MD",
-      "venue": "Rams Head On Stage",
-      "start": "2026-12-21T20:00:00",
-      "isFree": false,
-      "url": "https://www.jambase.com/show/steven-page-rams-head-on-stage-20261221",
-      "source": "jambase",
-      "image": "https://www.jambase.com/wp-content/uploads/2019/10/steven-page-ticketmaster-ram-1480x832.jpg",
-      "lat": 38.9784,
-      "lon": -76.4949
-    },
-    {
-      "id": "ticketmaster:k7vGF_A1tOQDm",
-      "title": "The Museum At Bethel Woods: Story of 60s & Woodstock",
-      "category": "theater",
-      "city": "Bethel",
-      "state": "NY",
-      "venue": "The Museum at Bethel Woods",
-      "start": "2026-12-22T10:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/the-museum-at-bethel-woods-story-bethel-new-york-12-22-2026/event/00006452A981AEEE",
-      "source": "ticketmaster",
-      "lat": 41.69631204,
-      "lon": -74.87754464,
-      "neighborhood": "Bethel"
-    },
-    {
-      "id": "ticketmaster:LvZ18QlT2_nUFcSRWrBKI",
-      "title": "The Sports Museum Tour",
-      "category": "sports",
-      "city": "Boston",
-      "state": "MA",
-      "venue": "The Sports Museum",
-      "start": "2026-12-22T10:00:00",
-      "isFree": false,
-      "url": "https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=ticketmaster",
-      "source": "ticketmaster",
-      "lat": 42.36606,
-      "lon": -71.060956,
-      "neighborhood": "West End"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AA7o8z",
-      "title": "Joshua Live On Stage",
-      "category": "other",
-      "city": "Ronks",
-      "state": "PA",
-      "venue": "Sight and Sound Theatres - PA",
-      "start": "2026-12-22T11:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7o8z",
-      "source": "ticketmaster",
-      "lat": 40.012299,
-      "lon": -76.1511
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1AAvgbA",
-      "title": "A Christmas Carol",
-      "category": "other",
-      "city": "Providence",
-      "state": "RI",
-      "venue": "Lederer Theater Center -  Dowling Theater",
-      "start": "2026-12-22T12:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvgbA",
-      "source": "ticketmaster",
-      "lat": 41.8204,
-      "lon": -71.412804,
-      "neighborhood": "Downtown Providence"
-    },
-    {
-      "id": "ticketmaster:Z7r9jZ1A7-pe6",
-      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
-      "category": "other",
-      "city": "Philadelphia",
-      "state": "PA",
-      "venue": "Academy of Music - PA",
-      "start": "2026-12-22T12:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-pe6",
-      "source": "ticketmaster",
-      "lat": 39.953098,
-      "lon": -75.1651,
-      "neighborhood": "Center City West"
-    },
     {
       "id": "ticketmaster:Z7r9jZ1AAA6-3",
       "title": "Saint Peters Peacocks Mens Basketball vs. Kean University Cougars Mens Basketball",
@@ -136,6 +16,21 @@
       "lat": 40.7351,
       "lon": -74.068497,
       "neighborhood": "Journal Square"
+    },
+    {
+      "id": "ticketmaster:LvZ18QlT2_nUFcSRWrBKl",
+      "title": "The Sports Museum Tour",
+      "category": "sports",
+      "city": "Boston",
+      "state": "MA",
+      "venue": "The Sports Museum",
+      "start": "2026-12-22T13:00:00",
+      "isFree": false,
+      "url": "https://www.universe.com/events/the-sports-museum-tour-tickets-9YLR74?ref=ticketmaster",
+      "source": "ticketmaster",
+      "lat": 42.36606,
+      "lon": -71.060956,
+      "neighborhood": "West End"
     },
     {
       "id": "ticketmaster:Z7r9jZ1AA7doZ",
@@ -341,6 +236,20 @@
       "lon": -76.245201
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AA7o8y",
+      "title": "Joshua Live On Stage",
+      "category": "other",
+      "city": "Ronks",
+      "state": "PA",
+      "venue": "Sight and Sound Theatres - PA",
+      "start": "2026-12-22T15:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7o8y",
+      "source": "ticketmaster",
+      "lat": 40.012299,
+      "lon": -76.1511
+    },
+    {
       "id": "ticketmaster:k7vGF_KenziUu",
       "title": "Syracuse University Men's Basketball vs. Binghamton Bearcats",
       "category": "sports",
@@ -415,6 +324,21 @@
       "neighborhood": "Bethel"
     },
     {
+      "id": "ticketmaster:Z7r9jZ1A7-peF",
+      "title": "Philadelphia Ballet w/ George Balanchine's The Nutcracker",
+      "category": "other",
+      "city": "Philadelphia",
+      "state": "PA",
+      "venue": "Academy of Music - PA",
+      "start": "2026-12-22T17:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-peF",
+      "source": "ticketmaster",
+      "lat": 39.953098,
+      "lon": -75.1651,
+      "neighborhood": "Center City West"
+    },
+    {
       "id": "ticketmaster:rZ7HnEZ1A4v9jK",
       "title": "Phantom Thread (2017)",
       "category": "other",
@@ -460,6 +384,21 @@
       "lat": 41.479599,
       "lon": -71.520699,
       "neighborhood": "Kingston"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAvbZK",
+      "title": "A Christmas Carol",
+      "category": "other",
+      "city": "Providence",
+      "state": "RI",
+      "venue": "Lederer Theater Center -  Dowling Theater",
+      "start": "2026-12-22T18:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvbZK",
+      "source": "ticketmaster",
+      "lat": 41.8204,
+      "lon": -71.412804,
+      "neighborhood": "Downtown Providence"
     },
     {
       "id": "ticketmaster:rZ7HnEZ1A4vgqd",
@@ -2084,8 +2023,8 @@
       "venue": "Williams Center - Black Box - Rutherford",
       "start": "2026-12-23T20:00:00",
       "isFree": false,
-      "priceMin": 19.28,
-      "priceMax": 26.46,
+      "priceMin": 27.79,
+      "priceMax": 27.79,
       "url": "https://www.ticketweb.com/event/santa-rave-the-williams-center-black-tickets/14375614",
       "source": "ticketmaster",
       "lat": 40.82711,
@@ -2935,6 +2874,20 @@
       "source": "ticketmaster",
       "lat": 40.7229,
       "lon": -74.300598
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AAvNvM",
+      "title": "How the Grinch Stole Christmas",
+      "category": "theater",
+      "city": "Northport",
+      "state": "NY",
+      "venue": "John W Engeman Theater",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvNvM",
+      "source": "ticketmaster",
+      "lat": 40.909599,
+      "lon": -73.323097
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAvAFY",
@@ -11595,6 +11548,20 @@
       "lon": -80.0411382
     },
     {
+      "id": "ticketmaster:vv1A8v0ObGAGGz0M",
+      "title": "New England Patriots v Denver Broncos",
+      "category": "sports",
+      "city": "Foxborough",
+      "state": "MA",
+      "venue": "Gillette Stadium",
+      "start": "2027-01-03T20:20:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/new-england-patriots-v-denver-broncos-foxborough-massachusetts-01-03-2027/event/010064818C338937",
+      "source": "ticketmaster",
+      "lat": 42.090918,
+      "lon": -71.264321
+    },
+    {
       "id": "ticketmaster:vv1AvZkpdGkd56vu6",
       "title": "GOUYAD FEST - BOSTON ( 18+ )",
       "category": "music",
@@ -14234,14 +14201,14 @@
     },
     {
       "id": "ticketmaster:1k18vP0eGAu2okH",
-      "title": "DJ Shortkitz",
+      "title": "DJ Shortkutz",
       "category": "music",
       "city": "Atlantic City",
       "state": "NJ",
       "venue": "Ocean Resort Casino, HQ2 Nightclub and HQ2 Dayclub/Beachclub",
       "start": "2027-01-08T23:00:00",
       "isFree": false,
-      "url": "https://www.ticketweb.com/event/dj-shortkitz-ocean-casino-resort-tickets/15121593?REFERRAL_ID=tmfeed",
+      "url": "https://www.ticketweb.com/event/dj-shortkutz-ocean-casino-resort-tickets/15121593?REFERRAL_ID=tmfeed",
       "source": "ticketmaster",
       "lat": 39.362536,
       "lon": -74.413699
@@ -36319,14 +36286,14 @@
     },
     {
       "id": "ticketmaster:vv17FZ_bGknjkahE",
-      "title": "Spokey Speaky",
+      "title": "Spokey Speaky - 15th Annual Bob Marley Birthday Concert",
       "category": "music",
       "city": "Wilmington",
       "state": "DE",
       "venue": "The Queen",
       "start": "2027-01-30T20:00:00",
       "isFree": false,
-      "url": "https://www.ticketmaster.com/spokey-speaky-wilmington-delaware-01-30-2027/event/0200658A9C1896E7",
+      "url": "https://www.ticketmaster.com/spokey-speaky-15th-annual-bob-marley-wilmington-delaware-01-30-2027/event/0200658A9C1896E7",
       "source": "ticketmaster",
       "lat": 39.741126,
       "lon": -75.550253
@@ -36849,6 +36816,20 @@
       "lat": 40.796046,
       "lon": -77.869234,
       "neighborhood": "University Park"
+    },
+    {
+      "id": "ticketmaster:vv1kFZ__FoG7VlMo",
+      "title": "Professional Championship Bull Riders: Boot Barn Invitational",
+      "category": "sports",
+      "city": "Wilkes Barre",
+      "state": "PA",
+      "venue": "Mohegan Arena at Casey Plaza",
+      "start": "2027-01-31T13:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/professional-championship-bull-riders-boot-barn-wilkes-barre-pennsylvania-01-31-2027/event/0200659211D2BDD1",
+      "source": "ticketmaster",
+      "lat": 41.24022051,
+      "lon": -75.8485956
     },
     {
       "id": "ticketmaster:17A8vxG6Cmr-xSt",
@@ -49142,6 +49123,20 @@
       "lon": -75.172203
     },
     {
+      "id": "ticketmaster:Z7r9jZ1AAvAeK",
+      "title": "The Marshall Tucker Band",
+      "category": "music",
+      "city": "Lansdowne",
+      "state": "PA",
+      "venue": "Lansdowne Theater",
+      "start": "2027-02-12T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvAeK",
+      "source": "ticketmaster",
+      "lat": 39.937199,
+      "lon": -75.263603
+    },
+    {
       "id": "ticketmaster:1kA8vP3aGA5iJ2M",
       "title": "Boyz II Men",
       "category": "music",
@@ -49465,6 +49460,20 @@
       "lat": 38.91984858,
       "lon": -76.97281793,
       "neighborhood": "Northeast Washington"
+    },
+    {
+      "id": "ticketmaster:1AtZkpoGkdPho1o",
+      "title": "Knolldoll",
+      "category": "music",
+      "city": "Atlantic City",
+      "state": "NJ",
+      "venue": "Ocean Resort Casino, HQ2 Nightclub and HQ2 Dayclub/Beachclub",
+      "start": "2027-02-12T23:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/knolldoll-ocean-casino-resort-tickets/15125363?REFERRAL_ID=tmfeed",
+      "source": "ticketmaster",
+      "lat": 39.362536,
+      "lon": -74.413699
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAZgA7",
@@ -51175,20 +51184,6 @@
       "lat": 38.91984858,
       "lon": -76.97281793,
       "neighborhood": "Northeast Washington"
-    },
-    {
-      "id": "ticketmaster:1AtZkpoGkdPho1o",
-      "title": "Knolldoll",
-      "category": "music",
-      "city": "Atlantic City",
-      "state": "NJ",
-      "venue": "Ocean Resort Casino, HQ2 Nightclub and HQ2 Dayclub/Beachclub",
-      "start": "2027-02-13T23:00:00",
-      "isFree": false,
-      "url": "https://www.ticketweb.com/event/knolldoll-ocean-casino-resort-tickets/15125363?REFERRAL_ID=tmfeed",
-      "source": "ticketmaster",
-      "lat": 39.362536,
-      "lon": -74.413699
     },
     {
       "id": "ticketmaster:16vfZ_fqdG7V03p",
@@ -60779,6 +60774,21 @@
       "neighborhood": "Gales Ferry"
     },
     {
+      "id": "ticketmaster:G5vVZ__6iZVW3",
+      "title": "Tim McGraw",
+      "category": "music",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Premier Theater at Foxwoods Resort Casino",
+      "start": "2027-02-27T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/tim-mcgraw-mashantucket-connecticut-02-27-2027/event/1D006591EC034F52",
+      "source": "ticketmaster",
+      "lat": 41.4783608,
+      "lon": -71.9630872,
+      "neighborhood": "Mashantucket"
+    },
+    {
       "id": "ticketmaster:Z7r9jZ1AAvsf-",
       "title": "UConn Huskies Mens Basketball vs. Providence College Friars Mens Basketball",
       "category": "sports",
@@ -60821,6 +60831,21 @@
       "lat": 42.346806,
       "lon": -71.097272,
       "neighborhood": "West Fens"
+    },
+    {
+      "id": "ticketmaster:vv1AvZk4bGkdfbs_1",
+      "title": "Frank Santos the R-Rated Hypnotist",
+      "category": "comedy",
+      "city": "Salisbury",
+      "state": "MA",
+      "venue": "Blue Ocean Music Hall",
+      "start": "2027-02-27T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/frank-santos-the-rrated-hypnotist-salisbury-massachusetts-02-27-2027/event/01006558D463164A",
+      "source": "ticketmaster",
+      "lat": 42.84356106,
+      "lon": -70.81629566,
+      "neighborhood": "Salisbury"
     },
     {
       "id": "ticketmaster:1AvfZ_fGkINZZ0O",
@@ -61060,6 +61085,20 @@
       "lat": 37.5416,
       "lon": -77.437,
       "neighborhood": "Downtown"
+    },
+    {
+      "id": "ticketmaster:1AtZkpaGkdISs5w",
+      "title": "Felix Brown Band",
+      "category": "music",
+      "city": "Foxboro",
+      "state": "MA",
+      "venue": "Six String Grill and Stage",
+      "start": "2027-02-27T21:00:00",
+      "isFree": false,
+      "url": "https://www.ticketweb.com/event/felix-brown-band-six-string-grill-stage-tickets/15102543?REFERRAL_ID=tmfeed",
+      "source": "ticketmaster",
+      "lat": 42.09535,
+      "lon": -71.26837
     },
     {
       "id": "ticketmaster:vv17FZ_bGkDNcDK6",
@@ -64841,6 +64880,21 @@
       "lon": -74.4215137
     },
     {
+      "id": "ticketmaster:G5vVZ_bES299m",
+      "title": "Chris Tucker",
+      "category": "comedy",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Premier Theater at Foxwoods Resort Casino",
+      "start": "2027-03-06T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/chris-tucker-mashantucket-connecticut-03-06-2027/event/1D006589F33D75EE",
+      "source": "ticketmaster",
+      "lat": 41.4783608,
+      "lon": -71.9630872,
+      "neighborhood": "Mashantucket"
+    },
+    {
       "id": "ticketmaster:vv1AvZk44Gkecwi4r",
       "title": "Providence College Men's Basketball vs. Creighton Bluejays Men's Basketball",
       "category": "sports",
@@ -66615,6 +66669,20 @@
       "source": "ticketmaster",
       "lat": 40.486099,
       "lon": -74.447304
+    },
+    {
+      "id": "ticketmaster:k7v17__f4G7c2dX",
+      "title": "SunSquabi",
+      "category": "music",
+      "city": "Asbury Park",
+      "state": "NJ",
+      "venue": "The Wonder Bar",
+      "start": "2027-03-11T19:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/sunsquabi-asbury-park-new-jersey-03-11-2027/event/0000659515B4F0FE",
+      "source": "ticketmaster",
+      "lat": 40.22328639,
+      "lon": -73.99950139
     },
     {
       "id": "ticketmaster:1AvfZ_4GkU9zklS",
@@ -77700,6 +77768,21 @@
       "lon": -74.420138
     },
     {
+      "id": "ticketmaster:G5vVZ__G7KMbY",
+      "title": "JABBAWOCKEEZ - Timeless",
+      "category": "music",
+      "city": "Mashantucket",
+      "state": "CT",
+      "venue": "Premier Theater at Foxwoods Resort Casino",
+      "start": "2027-04-03T20:00:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/jabbawockeez-timeless-mashantucket-connecticut-04-03-2027/event/1D006593044F7630",
+      "source": "ticketmaster",
+      "lat": 41.4783608,
+      "lon": -71.9630872,
+      "neighborhood": "Mashantucket"
+    },
+    {
       "id": "ticketmaster:G5vVZ_pRQjzt3",
       "title": "Noga Erez",
       "category": "music",
@@ -80021,20 +80104,6 @@
       "lon": -74.052101
     },
     {
-      "id": "ticketmaster:Z7r9jZ1AAAoO6",
-      "title": "An Evening with Emerson, Lake & Palmer",
-      "category": "music",
-      "city": "Carteret",
-      "state": "NJ",
-      "venue": "Carteret Performing Arts and Events Center",
-      "start": "2027-04-09T20:00:00",
-      "isFree": false,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAoO6",
-      "source": "ticketmaster",
-      "lat": 40.584999,
-      "lon": -74.229698
-    },
-    {
       "id": "ticketmaster:G5vVZ_3VQDTRT",
       "title": "Death Cab for Cutie - I Built You A Tower Tour",
       "category": "music",
@@ -81488,6 +81557,21 @@
       "lat": 36.8577,
       "lon": -76.266701,
       "neighborhood": "Bruce's Park"
+    },
+    {
+      "id": "ticketmaster:Z7r9jZ1AA7Ye7",
+      "title": "Richmond Flying Squirrels vs. Erie Sea Wolves",
+      "category": "sports",
+      "city": "Richmond",
+      "state": "VA",
+      "venue": "CarMax Park",
+      "start": "2027-04-13T11:10:00",
+      "isFree": false,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Ye7",
+      "source": "ticketmaster",
+      "lat": 37.549801,
+      "lon": -77.459801,
+      "neighborhood": "The Fan District"
     },
     {
       "id": "ticketmaster:1A4Zk4PGkd8AIp-",
@@ -87469,17 +87553,6 @@
       "lat": 38.99734055,
       "lon": -77.02746183,
       "neighborhood": "Downtown Silver Spring"
-    },
-    {
-      "id": "serpapi:9th-avenue-international-food-festival-ny-city-2027-05-15",
-      "title": "9th Avenue International Food Festival",
-      "category": "food",
-      "borough": "Manhattan",
-      "venue": "Ny City",
-      "start": "2027-05-15T00:00:00",
-      "isFree": false,
-      "url": "",
-      "source": "serpapi"
     },
     {
       "id": "ticketmaster:1A4Zk4aGkd6UByF",
