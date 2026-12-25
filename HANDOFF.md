@@ -7,7 +7,7 @@ Read `CLAUDE.md` first. This file is the current status; update it as you work.
 - Full pipeline → static JSON → React PWA → GitHub Pages flow, unattended since
   June 19. The cron is alive: `origin/main` gets a data commit twice daily
   (verified: last refresh 2026-09-18 00:52 UTC — always `git pull`).
-- `npm run check`: typecheck + 429 tests, all green. `npm run build` green.
+- `npm run check`: typecheck + 436 tests, all green. `npm run build` green.
 - Healthy sources in production (from the 2026-09-18 payload's `sources` array):
   nyc-open-data (745), nyc-greenmarket (717), smallslive (403), ticketmaster (394),
   todaytix (195), seatgeek (195), dice (165), cityparks (91),
@@ -184,6 +184,21 @@ list — the footer is correspondingly longer on a bad run.
     malformed `sources` array throws `SnapshotError` and nothing is fetched or
     written. Both snapshots are validated *before* any source is fetched, so a
     bad file also costs no API quota. `run.ts` is now only env + fetchers.
+
+15. ~~Calendar exports broken for real source data~~ **FIXED 2026-12-25**
+    (`calendar.ts`). Measured on the 2026-12-25 payload (8,517 events): 7,967
+    paid events exported as "Free event", 63 with an empty link and an empty
+    `URL:` line (62 of them serpapi), 2 NYC Open Data events with `.000` in the
+    dates (invalid in both formats; 927 live events had it on 2026-09-09), 1 NYC
+    Parks event ending before it starts. All now 0. An end that is not after the
+    start falls back to start + 2 h.
+16. **OPEN, seen 2026-12-25, not fixed:**
+    - smallslive has failed every run since 2026-12-16 ("calendar template parsed
+      to zero records", so the markup changed). 428 banked events are decaying.
+      Needs a sample of the current `/search/upcoming-ajax/` payload.
+    - serpapi: every event since at least 2026-10-18 has an empty `url`, so its
+      cards have no link. Needs a sample payload to see where the link moved.
+    - nyc-parks titles keep numeric entities ("New Year&#8217;s Eve"): 8 of 244.
 
 ## Next steps (each ≈ one Sonnet session unless marked Opus)
 
