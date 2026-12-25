@@ -13,7 +13,7 @@ main is usually behind). State of play, bugs, and next steps: see `HANDOFF.md`.
 ```bash
 npm ci               # install (Node 22)
 npm run check        # typecheck + full test suite (~10s) — THE verification command
-npm test             # tests only (438 tests, ~3s)
+npm test             # tests only (445 tests, ~3s)
 npm run dev          # dashboard at localhost:5173 (or .claude/launch.json "dashboard")
 npm run build        # production build (expect a >500kB chunk warning — known, ignore)
 npm run build:data   # data pipeline — READ THE WARNING BELOW FIRST
