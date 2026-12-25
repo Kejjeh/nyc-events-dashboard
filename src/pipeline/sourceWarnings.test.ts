@@ -29,6 +29,14 @@ describe('sourceWarnings', () => {
     ]);
   });
 
+  it('treats an unreadable last date as unknown, so a bad row cannot stop the refresh', () => {
+    const previous: SourceStatus[] = [{ source: 'bpl', count: 1, fresh: false, asOf: 'garbage' }];
+
+    expect(sourceWarnings([failed('bpl', 'HTTP 403')], previous)).toEqual([
+      '::warning title=Event source failing%3A bpl::HTTP 403. Last refresh unknown.',
+    ]);
+  });
+
   it('stays quiet for sources that fetched, were skipped, or have no key', () => {
     const outcomes: SourceOutcome[] = [
       { source: 'dice', health: 'ok', batch: { source: 'dice', records: [] } },

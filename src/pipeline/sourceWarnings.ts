@@ -20,7 +20,7 @@ export function sourceWarnings(
     .filter((o) => o.health === 'error')
     .map((o) => {
       const asOf = lastFetch.get(o.source);
-      const age = asOf ? `Last refreshed ${nycDateOf(asOf)}` : 'Last refresh unknown';
+      const age = asOf && !Number.isNaN(Date.parse(asOf)) ? `Last refreshed ${nycDateOf(asOf)}` : 'Last refresh unknown';
       const title = escapeProperty(`Event source failing: ${o.source}`);
       return `::warning title=${title}::${escapeData(`${o.detail ?? 'fetch failed'}. ${age}.`)}`;
     });
