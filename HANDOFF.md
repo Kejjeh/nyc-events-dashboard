@@ -194,7 +194,7 @@ list — the footer is correspondingly longer on a bad run.
     start falls back to start + 2 h.
 16. **OPEN, seen 2026-12-25, not fixed:**
     - smallslive has failed every run since 2026-12-16 ("calendar template parsed
-      to zero records", so the markup changed). 428 banked events are decaying.
+      to zero records", most likely a markup change). 428 banked events are decaying.
       Needs a sample of the current `/search/upcoming-ajax/` payload.
     - serpapi: every event since at least 2026-10-18 has an empty `url`, so its
       cards have no link. Needs a sample payload to see where the link moved.
