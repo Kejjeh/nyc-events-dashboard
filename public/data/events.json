@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T08:35:45.231Z",
-  "count": 1911,
+  "generatedAt": "2026-12-25T11:15:05.332Z",
+  "count": 1912,
   "archivedCount": 6573,
   "places": [
     {
@@ -8,7 +8,7 @@
       "cities": [
         {
           "name": "New York",
-          "count": 1940
+          "count": 1941
         },
         {
           "name": "Bethel",
@@ -960,42 +960,42 @@
       "count": 200,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "todaytix",
       "count": 187,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "seatgeek",
-      "count": 167,
+      "count": 166,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "dice",
       "count": 147,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "resident-advisor",
-      "count": 91,
+      "count": 93,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "village-vanguard",
       "count": 62,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "serpapi",
@@ -1009,7 +1009,7 @@
       "count": 25,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "jambase",
@@ -1029,7 +1029,7 @@
       "count": 2,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "bpl",
@@ -1043,7 +1043,7 @@
       "count": 0,
       "fresh": true,
       "status": "ok",
-      "asOf": "2026-12-25T08:35:45.231Z"
+      "asOf": "2026-12-25T11:15:05.332Z"
     },
     {
       "source": "songkick",
@@ -1054,20 +1054,6 @@
     }
   ],
   "events": [
-    {
-      "id": "seatgeek:19106486",
-      "title": "Winter Blues Festival",
-      "category": "other",
-      "borough": "Queens",
-      "neighborhood": "Long Island City",
-      "venue": "Queens Museum",
-      "start": "2026-12-25T03:30:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/winter-blues-festival-tickets/queens-new-york-queens-museum-2026-12-25-3-30-am/music-festival/19106486",
-      "source": "seatgeek",
-      "lat": 40.74451,
-      "lon": -73.93171
-    },
     {
       "id": "nyc-greenmarket:97th-street-greenmarket:2026-12-25",
       "title": "97th Street Greenmarket",
@@ -1121,13 +1107,7 @@
       "url": "http://www.nycgovparks.org/events/2026/12/25/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
       "source": "nyc-parks",
       "lat": 40.767200469971,
-      "lon": -73.971298217773,
-      "weather": {
-        "icon": "10n",
-        "temp": 47,
-        "description": "moderate rain",
-        "dt": 1798189200000
-      }
+      "lon": -73.971298217773
     },
     {
       "id": "ticketmaster:LvZ18QENF-RM_LWf4xCLb",
@@ -1158,13 +1138,7 @@
       "url": "http://www.nycgovparks.org/events/2026/12/25/open-call-to-artists-bhs-26th-annual-winter-art-show",
       "source": "nyc-parks",
       "lat": 40.792235644025,
-      "lon": -73.77775144577,
-      "weather": {
-        "icon": "10n",
-        "temp": 48,
-        "description": "moderate rain",
-        "dt": 1798189200000
-      }
+      "lon": -73.77775144577
     },
     {
       "id": "seatgeek:18130920",
@@ -1191,13 +1165,7 @@
       "end": "2026-12-25T15:00:00",
       "isFree": true,
       "url": "https://www.grownyc.org/greenmarket",
-      "source": "nyc-greenmarket",
-      "weather": {
-        "icon": "10n",
-        "temp": 47,
-        "description": "light rain",
-        "dt": 1798200000000
-      }
+      "source": "nyc-greenmarket"
     },
     {
       "id": "seatgeek:18472566",
@@ -1261,7 +1229,7 @@
       "lon": -73.984603881836,
       "weather": {
         "icon": "10n",
-        "temp": 47,
+        "temp": 43,
         "description": "light rain",
         "dt": 1798200000000
       }
@@ -1453,8 +1421,8 @@
       "lon": -73.9651413,
       "weather": {
         "icon": "04d",
-        "temp": 43,
-        "description": "broken clouds",
+        "temp": 42,
+        "description": "overcast clouds",
         "dt": 1798210800000
       }
     },
@@ -3518,20 +3486,6 @@
       "neighborhood": "East Williamsburg"
     },
     {
-      "id": "seatgeek:18187988",
-      "title": "Chicago - The Musical - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Ambassador Theatre - New York",
-      "start": "2026-12-25T20:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/chicago-the-musical-tickets/broadway/2026-12-25-8-pm/18187988",
-      "source": "seatgeek",
-      "lat": 40.7613,
-      "lon": -73.985
-    },
-    {
       "id": "seatgeek:18610342",
       "title": "Harlem Gospel Choir",
       "category": "music",
@@ -3546,6 +3500,20 @@
       "lon": -73.987,
       "image": "https://i.scdn.co/image/ab6761610000e5eb4a235f26c9d5d89446fddc0e",
       "spotifyUrl": "https://open.spotify.com/artist/5yA85b7HmQKZaLse8FqZGH"
+    },
+    {
+      "id": "seatgeek:18187988",
+      "title": "Chicago - The Musical - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Ambassador Theatre - New York",
+      "start": "2026-12-25T20:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/chicago-the-musical-tickets/broadway/2026-12-25-8-pm/18187988",
+      "source": "seatgeek",
+      "lat": 40.7613,
+      "lon": -73.985
     },
     {
       "id": "ticketmaster:Z1r9uZruZqGZ17J_Os",
@@ -5224,6 +5192,21 @@
       "lon": -73.946
     },
     {
+      "id": "ra:2572626",
+      "title": "RNBLAND NYC: THE XMAS RNB EXPERIENCE - NYC's Biggest Christmas RnB Rooftop Party",
+      "category": "music",
+      "borough": "Manhattan",
+      "neighborhood": "Lower East Side",
+      "venue": "The DL",
+      "start": "2026-12-26T11:00:00",
+      "end": "2026-12-26T17:00:00",
+      "isFree": false,
+      "url": "https://ra.co/events/2572626",
+      "source": "resident-advisor",
+      "lat": 40.718594,
+      "lon": -73.989385
+    },
+    {
       "id": "ticketmaster:1AdZZ_fGkUxAg9A",
       "title": "Nutty Natty's Magic Puppet Show",
       "category": "theater",
@@ -6150,32 +6133,60 @@
       "spotifyUrl": "https://open.spotify.com/artist/4CX46ZO686NvuigcYb3UVD"
     },
     {
-      "id": "seatgeek:17420366",
-      "title": "Little Shop of Horrors - New York",
-      "category": "theater",
+      "id": "seatgeek:18128294",
+      "title": "The Book of Mormon - New York",
+      "category": "other",
       "borough": "Manhattan",
-      "neighborhood": "Hell's Kitchen",
-      "venue": "Westside Theatre Upstairs",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Eugene O'Neill Theatre",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/little-shop-of-horrors-tickets/theater/2026-12-26-2-pm/17420366",
+      "url": "https://seatgeek.com/the-book-of-mormon-tickets/broadway/2026-12-26-2-pm/18128294",
       "source": "seatgeek",
-      "lat": 40.7593,
-      "lon": -73.9927
+      "lat": 40.7611,
+      "lon": -73.9857
     },
     {
-      "id": "seatgeek:18584631",
-      "title": "Here There Are Blueberries - New York",
+      "id": "seatgeek:18247268",
+      "title": "Much Ado About Nothing - New York",
       "category": "theater",
       "borough": "Manhattan",
       "neighborhood": "Midtown-Times Square",
-      "venue": "Barrymore Theatre - New York",
+      "venue": "Winter Garden Theatre",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/here-there-are-blueberries-tickets/theater/2026-12-26-2-pm/18584631",
+      "url": "https://seatgeek.com/much-ado-about-nothing-tickets/theater/2026-12-26-2-pm/18247268",
       "source": "seatgeek",
-      "lat": 40.7602,
-      "lon": -73.9862
+      "lat": 40.7617,
+      "lon": -73.9837
+    },
+    {
+      "id": "seatgeek:18293342",
+      "title": "Galileo - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Shubert Theatre - NY",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/galileo-tickets/broadway/2026-12-26-2-pm/18293342",
+      "source": "seatgeek",
+      "lat": 40.7579,
+      "lon": -73.9875
+    },
+    {
+      "id": "seatgeek:18229744",
+      "title": "Schmigadoon! - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Nederlander Theatre - NY",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/schmigadoon-tickets/theater/2026-12-26-2-pm/18229744",
+      "source": "seatgeek",
+      "lat": 40.7557,
+      "lon": -73.9882
     },
     {
       "id": "seatgeek:18395502",
@@ -6192,6 +6203,20 @@
       "lon": -73.9878
     },
     {
+      "id": "seatgeek:18328142",
+      "title": "Maybe Happy Ending - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Belasco Theatre - NY",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/maybe-happy-ending-tickets/broadway/2026-12-26-2-pm/18328142",
+      "source": "seatgeek",
+      "lat": 40.7563,
+      "lon": -73.9836
+    },
+    {
       "id": "seatgeek:18408407",
       "title": "Jamie Allan's Amaze - New York",
       "category": "other",
@@ -6206,18 +6231,18 @@
       "lon": -73.9874
     },
     {
-      "id": "seatgeek:18037831",
-      "title": "MJ - The Musical - New York",
-      "category": "other",
+      "id": "seatgeek:17420366",
+      "title": "Little Shop of Horrors - New York",
+      "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Neil Simon Theatre",
+      "neighborhood": "Hell's Kitchen",
+      "venue": "Westside Theatre Upstairs",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/mj-the-musical-tickets/broadway/2026-12-26-2-pm/18037831",
+      "url": "https://seatgeek.com/little-shop-of-horrors-tickets/theater/2026-12-26-2-pm/17420366",
       "source": "seatgeek",
-      "lat": 40.7632,
-      "lon": -73.9845
+      "lat": 40.7593,
+      "lon": -73.9927
     },
     {
       "id": "seatgeek:18366385",
@@ -6248,46 +6273,32 @@
       "lon": -73.9837
     },
     {
-      "id": "seatgeek:18229744",
-      "title": "Schmigadoon! - New York",
+      "id": "seatgeek:18037831",
+      "title": "MJ - The Musical - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Neil Simon Theatre",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/mj-the-musical-tickets/broadway/2026-12-26-2-pm/18037831",
+      "source": "seatgeek",
+      "lat": 40.7632,
+      "lon": -73.9845
+    },
+    {
+      "id": "seatgeek:18584631",
+      "title": "Here There Are Blueberries - New York",
       "category": "theater",
       "borough": "Manhattan",
       "neighborhood": "Midtown-Times Square",
-      "venue": "Nederlander Theatre - NY",
+      "venue": "Barrymore Theatre - New York",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/schmigadoon-tickets/theater/2026-12-26-2-pm/18229744",
+      "url": "https://seatgeek.com/here-there-are-blueberries-tickets/theater/2026-12-26-2-pm/18584631",
       "source": "seatgeek",
-      "lat": 40.7557,
-      "lon": -73.9882
-    },
-    {
-      "id": "seatgeek:18328142",
-      "title": "Maybe Happy Ending - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Belasco Theatre - NY",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/maybe-happy-ending-tickets/broadway/2026-12-26-2-pm/18328142",
-      "source": "seatgeek",
-      "lat": 40.7563,
-      "lon": -73.9836
-    },
-    {
-      "id": "seatgeek:18293342",
-      "title": "Galileo - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Shubert Theatre - NY",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/galileo-tickets/broadway/2026-12-26-2-pm/18293342",
-      "source": "seatgeek",
-      "lat": 40.7579,
-      "lon": -73.9875
+      "lat": 40.7602,
+      "lon": -73.9862
     },
     {
       "id": "seatgeek:18252676",
@@ -6304,62 +6315,6 @@
       "lon": -73.9851
     },
     {
-      "id": "seatgeek:18247268",
-      "title": "Much Ado About Nothing - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Winter Garden Theatre",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/much-ado-about-nothing-tickets/theater/2026-12-26-2-pm/18247268",
-      "source": "seatgeek",
-      "lat": 40.7617,
-      "lon": -73.9837
-    },
-    {
-      "id": "seatgeek:18128294",
-      "title": "The Book of Mormon - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Eugene O'Neill Theatre",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/the-book-of-mormon-tickets/broadway/2026-12-26-2-pm/18128294",
-      "source": "seatgeek",
-      "lat": 40.7611,
-      "lon": -73.9857
-    },
-    {
-      "id": "seatgeek:18373290",
-      "title": "A View from the Bridge - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Bowery",
-      "venue": "The Ellen Stewart Theatre at La Mama Experimental Theatre Club",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/a-view-from-the-bridge-tickets/theater/2026-12-26-2-pm/18373290",
-      "source": "seatgeek",
-      "lat": 40.72645,
-      "lon": -73.990486
-    },
-    {
-      "id": "seatgeek:18609975",
-      "title": "Perfect Crime - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "The Theater Center",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/perfect-crime-tickets/broadway/2026-12-26-2-pm/18609975",
-      "source": "seatgeek",
-      "lat": 40.7615,
-      "lon": -73.9845
-    },
-    {
       "id": "seatgeek:18651224",
       "title": "The Conversation - New York",
       "category": "theater",
@@ -6372,20 +6327,6 @@
       "source": "seatgeek",
       "lat": 40.7301,
       "lon": -73.9926
-    },
-    {
-      "id": "seatgeek:18639803",
-      "title": "Alvin Ailey American Dance Theater - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown West",
-      "venue": "New York City Center",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/alvin-ailey-american-dance-theater-tickets/dance/2026-12-26-2-pm/18639803",
-      "source": "seatgeek",
-      "lat": 40.764168,
-      "lon": -73.97932
     },
     {
       "id": "seatgeek:18286851",
@@ -6402,60 +6343,18 @@
       "lon": -73.9874
     },
     {
-      "id": "seatgeek:18396027",
-      "title": "George Balanchine's The Nutcracker - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Lincoln Square",
-      "venue": "David H Koch Theater",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/george-balanchine-s-the-nutcracker-tickets/dance/2026-12-26-2-pm/18396027",
-      "source": "seatgeek",
-      "lat": 40.772,
-      "lon": -73.9833
-    },
-    {
-      "id": "seatgeek:18471983",
-      "title": "Just In Time - New York",
+      "id": "seatgeek:18609975",
+      "title": "Perfect Crime - New York",
       "category": "other",
       "borough": "Manhattan",
       "neighborhood": "Midtown-Times Square",
-      "venue": "Circle In The Square Theatre",
+      "venue": "The Theater Center",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/just-in-time-tickets/broadway/2026-12-26-2-pm/18471983",
+      "url": "https://seatgeek.com/perfect-crime-tickets/broadway/2026-12-26-2-pm/18609975",
       "source": "seatgeek",
-      "lat": 40.7623,
-      "lon": -73.9852
-    },
-    {
-      "id": "seatgeek:18887188",
-      "title": "Spring Awakening - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown South",
-      "venue": "Studio Seaview",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/spring-awakening-tickets/theater/2026-12-26-2-pm/18887188",
-      "source": "seatgeek",
-      "lat": 40.758198,
-      "lon": -73.98968
-    },
-    {
-      "id": "seatgeek:18262687",
-      "title": "The Lion King - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Minskoff Theatre",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/the-lion-king-tickets/broadway/2026-12-26-2-pm/18262687",
-      "source": "seatgeek",
-      "lat": 40.7579,
-      "lon": -73.9862
+      "lat": 40.7615,
+      "lon": -73.9845
     },
     {
       "id": "seatgeek:18310176",
@@ -6472,32 +6371,32 @@
       "lon": -73.9848
     },
     {
-      "id": "seatgeek:18525443",
-      "title": "Harry Potter and the Cursed Child - New York",
+      "id": "seatgeek:18887188",
+      "title": "Spring Awakening - New York",
       "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Lyric Theatre - New York",
+      "neighborhood": "Midtown South",
+      "venue": "Studio Seaview",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/harry-potter-and-the-cursed-child-tickets/theater/2026-12-26-2-pm/18525443",
+      "url": "https://seatgeek.com/spring-awakening-tickets/theater/2026-12-26-2-pm/18887188",
       "source": "seatgeek",
-      "lat": 40.7565,
-      "lon": -73.9878
+      "lat": 40.758198,
+      "lon": -73.98968
     },
     {
-      "id": "seatgeek:18313146",
-      "title": "The Lost Boys - New York",
-      "category": "other",
+      "id": "seatgeek:18373290",
+      "title": "A View from the Bridge - New York",
+      "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Palace Theatre - New York",
+      "neighborhood": "Bowery",
+      "venue": "The Ellen Stewart Theatre at La Mama Experimental Theatre Club",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/the-lost-boys-tickets/broadway/2026-12-26-2-pm/18313146",
+      "url": "https://seatgeek.com/a-view-from-the-bridge-tickets/theater/2026-12-26-2-pm/18373290",
       "source": "seatgeek",
-      "lat": 40.7589,
-      "lon": -73.9846
+      "lat": 40.72645,
+      "lon": -73.990486
     },
     {
       "id": "seatgeek:18361031",
@@ -6514,6 +6413,62 @@
       "lon": -73.984
     },
     {
+      "id": "seatgeek:18313146",
+      "title": "The Lost Boys - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Palace Theatre - New York",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/the-lost-boys-tickets/broadway/2026-12-26-2-pm/18313146",
+      "source": "seatgeek",
+      "lat": 40.7589,
+      "lon": -73.9846
+    },
+    {
+      "id": "seatgeek:18471983",
+      "title": "Just In Time - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Circle In The Square Theatre",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/just-in-time-tickets/broadway/2026-12-26-2-pm/18471983",
+      "source": "seatgeek",
+      "lat": 40.7623,
+      "lon": -73.9852
+    },
+    {
+      "id": "seatgeek:18396027",
+      "title": "George Balanchine's The Nutcracker - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Lincoln Square",
+      "venue": "David H Koch Theater",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/george-balanchine-s-the-nutcracker-tickets/dance/2026-12-26-2-pm/18396027",
+      "source": "seatgeek",
+      "lat": 40.772,
+      "lon": -73.9833
+    },
+    {
+      "id": "seatgeek:18525443",
+      "title": "Harry Potter and the Cursed Child - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Lyric Theatre - New York",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/harry-potter-and-the-cursed-child-tickets/theater/2026-12-26-2-pm/18525443",
+      "source": "seatgeek",
+      "lat": 40.7565,
+      "lon": -73.9878
+    },
+    {
       "id": "seatgeek:18470582",
       "title": "Wanted - New York",
       "category": "other",
@@ -6528,20 +6483,74 @@
       "lon": -73.983
     },
     {
-      "id": "seatgeek:19116885",
-      "title": "Rooftop Party",
-      "category": "music",
-      "borough": "Brooklyn",
-      "neighborhood": "Williamsburg",
-      "venue": "Superior Ingredients - Brooklyn",
+      "id": "seatgeek:18639803",
+      "title": "Alvin Ailey American Dance Theater - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown West",
+      "venue": "New York City Center",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/rooftop-party-tickets/brooklyn-new-york-superior-ingredients-brooklyn-2026-12-26-2-pm/concert/19116885",
+      "url": "https://seatgeek.com/alvin-ailey-american-dance-theater-tickets/dance/2026-12-26-2-pm/18639803",
       "source": "seatgeek",
-      "lat": 40.7223,
-      "lon": -73.9578,
-      "image": "https://i.scdn.co/image/ab6761610000e5eb588c99eb7da128dca8b7ba13",
-      "spotifyUrl": "https://open.spotify.com/artist/0xrFDQ5J5ZKJl6KSpFZYXS"
+      "lat": 40.764168,
+      "lon": -73.97932
+    },
+    {
+      "id": "seatgeek:18262687",
+      "title": "The Lion King - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Minskoff Theatre",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/the-lion-king-tickets/broadway/2026-12-26-2-pm/18262687",
+      "source": "seatgeek",
+      "lat": 40.7579,
+      "lon": -73.9862
+    },
+    {
+      "id": "seatgeek:18324150",
+      "title": "Billy Crystal: 860 - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Imperial Theatre - NY",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/billy-crystal-860-tickets/broadway/2026-12-26-2-pm/18324150",
+      "source": "seatgeek",
+      "lat": 40.7588,
+      "lon": -73.9873
+    },
+    {
+      "id": "seatgeek:18209002",
+      "title": "Buena Vista Social Club - The Musical - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Gerald Schoenfeld Theatre",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2026-12-26-2-pm/18209002",
+      "source": "seatgeek",
+      "lat": 40.7587,
+      "lon": -73.9873
+    },
+    {
+      "id": "seatgeek:18499551",
+      "title": "Seven Guitars - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Upper West Side-Lincoln Square",
+      "venue": "Mitzi E. Newhouse Theater at Lincoln Center Theater",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/seven-guitars-tickets/theater/2026-12-26-2-pm/18499551",
+      "source": "seatgeek",
+      "lat": 40.7736,
+      "lon": -73.984
     },
     {
       "id": "seatgeek:18700678",
@@ -6558,18 +6567,32 @@
       "lon": -73.9897
     },
     {
-      "id": "seatgeek:18780395",
-      "title": "A Christmas Carol - New York City",
+      "id": "seatgeek:18606209",
+      "title": "Downstate - New York",
       "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "World Trade Center",
-      "venue": "Perelman Performing Arts Center",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Booth Theatre - New York",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/a-christmas-carol-tickets/theater/2026-12-26-2-pm/18780395",
+      "url": "https://seatgeek.com/downstate-play-tickets/theater/2026-12-26-2-pm/18606209",
       "source": "seatgeek",
-      "lat": 40.7124,
-      "lon": -74.0124
+      "lat": 40.7583,
+      "lon": -73.9863
+    },
+    {
+      "id": "seatgeek:18149144",
+      "title": "Operation Mincemeat - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "John Golden Theatre",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/operation-mincemeat-tickets/theater/2026-12-26-2-pm/18149144",
+      "source": "seatgeek",
+      "lat": 40.7589,
+      "lon": -73.9878
     },
     {
       "id": "seatgeek:18221841",
@@ -6600,48 +6623,6 @@
       "lon": -73.9849
     },
     {
-      "id": "seatgeek:18324150",
-      "title": "Billy Crystal: 860 - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Imperial Theatre - NY",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/billy-crystal-860-tickets/broadway/2026-12-26-2-pm/18324150",
-      "source": "seatgeek",
-      "lat": 40.7588,
-      "lon": -73.9873
-    },
-    {
-      "id": "seatgeek:18499551",
-      "title": "Seven Guitars - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Upper West Side-Lincoln Square",
-      "venue": "Mitzi E. Newhouse Theater at Lincoln Center Theater",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/seven-guitars-tickets/theater/2026-12-26-2-pm/18499551",
-      "source": "seatgeek",
-      "lat": 40.7736,
-      "lon": -73.984
-    },
-    {
-      "id": "seatgeek:18149144",
-      "title": "Operation Mincemeat - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "John Golden Theatre",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/operation-mincemeat-tickets/theater/2026-12-26-2-pm/18149144",
-      "source": "seatgeek",
-      "lat": 40.7589,
-      "lon": -73.9878
-    },
-    {
       "id": "seatgeek:18149486",
       "title": "The Outsiders - New York",
       "category": "other",
@@ -6654,34 +6635,6 @@
       "source": "seatgeek",
       "lat": 40.7586,
       "lon": -73.9878
-    },
-    {
-      "id": "seatgeek:18606209",
-      "title": "Downstate - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Booth Theatre - New York",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/downstate-play-tickets/theater/2026-12-26-2-pm/18606209",
-      "source": "seatgeek",
-      "lat": 40.7583,
-      "lon": -73.9863
-    },
-    {
-      "id": "seatgeek:18260504",
-      "title": "Aladdin - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "New Amsterdam Theatre",
-      "start": "2026-12-26T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/aladdin-tickets/theater/2026-12-26-2-pm/18260504",
-      "source": "seatgeek",
-      "lat": 40.7563,
-      "lon": -73.9877
     },
     {
       "id": "seatgeek:18193019",
@@ -6698,18 +6651,48 @@
       "lon": -73.9829
     },
     {
-      "id": "seatgeek:18209002",
-      "title": "Buena Vista Social Club - The Musical - New York",
-      "category": "other",
+      "id": "seatgeek:18780395",
+      "title": "A Christmas Carol - New York City",
+      "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Gerald Schoenfeld Theatre",
+      "neighborhood": "World Trade Center",
+      "venue": "Perelman Performing Arts Center",
       "start": "2026-12-26T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2026-12-26-2-pm/18209002",
+      "url": "https://seatgeek.com/a-christmas-carol-tickets/theater/2026-12-26-2-pm/18780395",
       "source": "seatgeek",
-      "lat": 40.7587,
-      "lon": -73.9873
+      "lat": 40.7124,
+      "lon": -74.0124
+    },
+    {
+      "id": "seatgeek:19116885",
+      "title": "Rooftop Party",
+      "category": "music",
+      "borough": "Brooklyn",
+      "neighborhood": "Williamsburg",
+      "venue": "Superior Ingredients - Brooklyn",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/rooftop-party-tickets/brooklyn-new-york-superior-ingredients-brooklyn-2026-12-26-2-pm/concert/19116885",
+      "source": "seatgeek",
+      "lat": 40.7223,
+      "lon": -73.9578,
+      "image": "https://i.scdn.co/image/ab6761610000e5eb588c99eb7da128dca8b7ba13",
+      "spotifyUrl": "https://open.spotify.com/artist/0xrFDQ5J5ZKJl6KSpFZYXS"
+    },
+    {
+      "id": "seatgeek:18260504",
+      "title": "Aladdin - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "New Amsterdam Theatre",
+      "start": "2026-12-26T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/aladdin-tickets/theater/2026-12-26-2-pm/18260504",
+      "source": "seatgeek",
+      "lat": 40.7563,
+      "lon": -73.9877
     },
     {
       "id": "ra:2599766",
@@ -7628,20 +7611,6 @@
       }
     },
     {
-      "id": "seatgeek:17925049",
-      "title": "A Drunk Christmas Carol - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "The Ruby Theatre",
-      "start": "2026-12-26T15:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/a-drunk-christmas-carol-tickets/theater/2026-12-26-3-pm/17925049",
-      "source": "seatgeek",
-      "lat": 40.7527,
-      "lon": -73.9841
-    },
-    {
       "id": "seatgeek:18536859",
       "title": "Six the Musical - New York",
       "category": "other",
@@ -7654,6 +7623,20 @@
       "source": "seatgeek",
       "lat": 40.7602,
       "lon": -73.9868
+    },
+    {
+      "id": "seatgeek:17925049",
+      "title": "A Drunk Christmas Carol - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "The Ruby Theatre",
+      "start": "2026-12-26T15:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/a-drunk-christmas-carol-tickets/theater/2026-12-26-3-pm/17925049",
+      "source": "seatgeek",
+      "lat": 40.7527,
+      "lon": -73.9841
     },
     {
       "id": "seatgeek:18513847",
@@ -7910,20 +7893,6 @@
       "lon": -73.9875
     },
     {
-      "id": "seatgeek:19004584",
-      "title": "Laughing Buddha Comedy",
-      "category": "comedy",
-      "borough": "Manhattan",
-      "neighborhood": "Union Square",
-      "venue": "The Stand",
-      "start": "2026-12-26T17:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/laughing-buddha-comedy-tickets/comedy/2026-12-26-5-pm/19004584",
-      "source": "seatgeek",
-      "lat": 40.7354,
-      "lon": -73.9885
-    },
-    {
       "id": "seatgeek:18706456",
       "title": "A Kidman Carol - New York",
       "category": "theater",
@@ -7950,6 +7919,20 @@
       "source": "seatgeek",
       "lat": 40.7577,
       "lon": -73.9846
+    },
+    {
+      "id": "seatgeek:19004584",
+      "title": "Laughing Buddha Comedy",
+      "category": "comedy",
+      "borough": "Manhattan",
+      "neighborhood": "Union Square",
+      "venue": "The Stand",
+      "start": "2026-12-26T17:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/laughing-buddha-comedy-tickets/comedy/2026-12-26-5-pm/19004584",
+      "source": "seatgeek",
+      "lat": 40.7354,
+      "lon": -73.9885
     },
     {
       "id": "ra:2544532",
@@ -8275,6 +8258,21 @@
       "lon": -73.992029,
       "image": "https://i.scdn.co/image/23550180853c491ef1045de19f4ebbbbcddb5c22",
       "spotifyUrl": "https://open.spotify.com/artist/5a1rzsZSGBEkn2mZ4CfJET"
+    },
+    {
+      "id": "ra:2570795",
+      "title": "Disco Tehran - End of Year Party",
+      "category": "music",
+      "borough": "Brooklyn",
+      "neighborhood": "East Williamsburg",
+      "venue": "Elsewhere",
+      "start": "2026-12-26T17:30:00",
+      "end": "2026-12-26T23:00:00",
+      "isFree": false,
+      "url": "https://ra.co/events/2570795",
+      "source": "resident-advisor",
+      "lat": 40.70967,
+      "lon": -73.923279
     },
     {
       "id": "ticketmaster:Z7r9jZ1AAv7vd",
@@ -9376,20 +9374,6 @@
       "lon": -73.9881
     },
     {
-      "id": "seatgeek:19029300",
-      "title": "Olivia Carter",
-      "category": "comedy",
-      "borough": "Manhattan",
-      "neighborhood": "Union Square",
-      "venue": "The Stand",
-      "start": "2026-12-26T21:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/olivia-carter-tickets/comedy/2026-12-26-9-pm/19029300",
-      "source": "seatgeek",
-      "lat": 40.7354,
-      "lon": -73.9885
-    },
-    {
       "id": "seatgeek:18745877",
       "title": "Big Shrimp",
       "category": "music",
@@ -9404,6 +9388,20 @@
       "lon": -73.986786,
       "image": "https://i.scdn.co/image/ab6761610000e5ebb3faa83cc417cd53f02562d2",
       "spotifyUrl": "https://open.spotify.com/artist/5KEqTbaf2sEinU5lkQpFkr"
+    },
+    {
+      "id": "seatgeek:19029300",
+      "title": "Olivia Carter",
+      "category": "comedy",
+      "borough": "Manhattan",
+      "neighborhood": "Union Square",
+      "venue": "The Stand",
+      "start": "2026-12-26T21:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/olivia-carter-tickets/comedy/2026-12-26-9-pm/19029300",
+      "source": "seatgeek",
+      "lat": 40.7354,
+      "lon": -73.9885
     },
     {
       "id": "ticketmaster:k7vGF_4Daiu80",
@@ -10025,7 +10023,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10044,7 +10042,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10063,7 +10061,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10082,7 +10080,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10101,7 +10099,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10120,7 +10118,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10152,8 +10150,8 @@
       "lon": -73.937465012074,
       "weather": {
         "icon": "04n",
-        "temp": 33,
-        "description": "overcast clouds",
+        "temp": 34,
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10173,7 +10171,7 @@
       "lon": -73.77400207519531,
       "weather": {
         "icon": "04n",
-        "temp": 32,
+        "temp": 33,
         "description": "broken clouds",
         "dt": 1798362000000
       }
@@ -10193,7 +10191,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10212,7 +10210,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10231,7 +10229,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10250,7 +10248,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10407,7 +10405,7 @@
       "lon": -73.809548844098,
       "weather": {
         "icon": "04n",
-        "temp": 32,
+        "temp": 33,
         "description": "broken clouds",
         "dt": 1798362000000
       }
@@ -10449,7 +10447,7 @@
       "lon": -73.836108863354,
       "weather": {
         "icon": "04n",
-        "temp": 32,
+        "temp": 33,
         "description": "broken clouds",
         "dt": 1798362000000
       }
@@ -10471,7 +10469,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10492,7 +10490,7 @@
       "weather": {
         "icon": "04n",
         "temp": 33,
-        "description": "overcast clouds",
+        "description": "broken clouds",
         "dt": 1798362000000
       }
     },
@@ -10983,7 +10981,7 @@
       "lon": -73.9124984741211,
       "weather": {
         "icon": "04n",
-        "temp": 31,
+        "temp": 32,
         "description": "overcast clouds",
         "dt": 1798372800000
       }
@@ -11046,94 +11044,10 @@
       "lon": -73.930557247851,
       "weather": {
         "icon": "04n",
-        "temp": 34,
+        "temp": 35,
         "description": "overcast clouds",
         "dt": 1798372800000
       }
-    },
-    {
-      "id": "seatgeek:18780398",
-      "title": "A Christmas Carol - New York City",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "World Trade Center",
-      "venue": "Perelman Performing Arts Center",
-      "start": "2026-12-27T13:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/a-christmas-carol-tickets/theater/2026-12-27-1-pm/18780398",
-      "source": "seatgeek",
-      "lat": 40.7124,
-      "lon": -74.0124
-    },
-    {
-      "id": "seatgeek:18609977",
-      "title": "Singfeld! A Musical About Nothing! - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "The Theater Center",
-      "start": "2026-12-27T13:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/singfeld-a-musical-about-nothing-tickets/broadway/2026-12-27-1-pm/18609977",
-      "source": "seatgeek",
-      "lat": 40.7615,
-      "lon": -73.9845
-    },
-    {
-      "id": "seatgeek:18509669",
-      "title": "& Juliet - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Stephen Sondheim Theatre - New York",
-      "start": "2026-12-27T13:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/juliet-tickets/broadway/2026-12-27-1-pm/18509669",
-      "source": "seatgeek",
-      "lat": 40.7559,
-      "lon": -73.9849
-    },
-    {
-      "id": "seatgeek:18396031",
-      "title": "George Balanchine's The Nutcracker - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Lincoln Square",
-      "venue": "David H Koch Theater",
-      "start": "2026-12-27T13:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/george-balanchine-s-the-nutcracker-tickets/dance/2026-12-27-1-pm/18396031",
-      "source": "seatgeek",
-      "lat": 40.772,
-      "lon": -73.9833
-    },
-    {
-      "id": "seatgeek:18260509",
-      "title": "Aladdin - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "New Amsterdam Theatre",
-      "start": "2026-12-27T13:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/aladdin-tickets/theater/2026-12-27-1-pm/18260509",
-      "source": "seatgeek",
-      "lat": 40.7563,
-      "lon": -73.9877
-    },
-    {
-      "id": "seatgeek:18262666",
-      "title": "The Lion King - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Minskoff Theatre",
-      "start": "2026-12-27T13:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/the-lion-king-tickets/broadway/2026-12-27-1-pm/18262666",
-      "source": "seatgeek",
-      "lat": 40.7579,
-      "lon": -73.9862
     },
     {
       "id": "seatgeek:18305968",
@@ -11150,6 +11064,48 @@
       "lon": -73.9874
     },
     {
+      "id": "seatgeek:18262666",
+      "title": "The Lion King - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Minskoff Theatre",
+      "start": "2026-12-27T13:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/the-lion-king-tickets/broadway/2026-12-27-1-pm/18262666",
+      "source": "seatgeek",
+      "lat": 40.7579,
+      "lon": -73.9862
+    },
+    {
+      "id": "seatgeek:18260509",
+      "title": "Aladdin - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "New Amsterdam Theatre",
+      "start": "2026-12-27T13:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/aladdin-tickets/theater/2026-12-27-1-pm/18260509",
+      "source": "seatgeek",
+      "lat": 40.7563,
+      "lon": -73.9877
+    },
+    {
+      "id": "seatgeek:18509669",
+      "title": "& Juliet - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Stephen Sondheim Theatre - New York",
+      "start": "2026-12-27T13:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/juliet-tickets/broadway/2026-12-27-1-pm/18509669",
+      "source": "seatgeek",
+      "lat": 40.7559,
+      "lon": -73.9849
+    },
+    {
       "id": "seatgeek:18470585",
       "title": "Wanted - New York",
       "category": "other",
@@ -11164,32 +11120,46 @@
       "lon": -73.983
     },
     {
-      "id": "seatgeek:18037832",
-      "title": "MJ - The Musical - New York",
+      "id": "seatgeek:18396031",
+      "title": "George Balanchine's The Nutcracker - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Lincoln Square",
+      "venue": "David H Koch Theater",
+      "start": "2026-12-27T13:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/george-balanchine-s-the-nutcracker-tickets/dance/2026-12-27-1-pm/18396031",
+      "source": "seatgeek",
+      "lat": 40.772,
+      "lon": -73.9833
+    },
+    {
+      "id": "seatgeek:18609977",
+      "title": "Singfeld! A Musical About Nothing! - New York",
       "category": "other",
       "borough": "Manhattan",
       "neighborhood": "Midtown-Times Square",
-      "venue": "Neil Simon Theatre",
+      "venue": "The Theater Center",
       "start": "2026-12-27T13:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/mj-the-musical-tickets/broadway/2026-12-27-1-pm/18037832",
+      "url": "https://seatgeek.com/singfeld-a-musical-about-nothing-tickets/broadway/2026-12-27-1-pm/18609977",
       "source": "seatgeek",
-      "lat": 40.7632,
+      "lat": 40.7615,
       "lon": -73.9845
     },
     {
-      "id": "seatgeek:18310178",
-      "title": "Other Desert Cities - New York",
-      "category": "other",
+      "id": "seatgeek:18780398",
+      "title": "A Christmas Carol - New York City",
+      "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Hudson Theatre - New York",
+      "neighborhood": "World Trade Center",
+      "venue": "Perelman Performing Arts Center",
       "start": "2026-12-27T13:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/other-desert-cities-tickets/broadway/2026-12-27-1-pm/18310178",
+      "url": "https://seatgeek.com/a-christmas-carol-tickets/theater/2026-12-27-1-pm/18780398",
       "source": "seatgeek",
-      "lat": 40.7569,
-      "lon": -73.9848
+      "lat": 40.7124,
+      "lon": -74.0124
     },
     {
       "id": "seatgeek:18298159",
@@ -11206,6 +11176,20 @@
       "lon": -73.9855
     },
     {
+      "id": "seatgeek:18037832",
+      "title": "MJ - The Musical - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Neil Simon Theatre",
+      "start": "2026-12-27T13:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/mj-the-musical-tickets/broadway/2026-12-27-1-pm/18037832",
+      "source": "seatgeek",
+      "lat": 40.7632,
+      "lon": -73.9845
+    },
+    {
       "id": "seatgeek:18193013",
       "title": "The Great Gatsby - The Musical - New York",
       "category": "other",
@@ -11220,6 +11204,20 @@
       "lon": -73.9829
     },
     {
+      "id": "seatgeek:18310178",
+      "title": "Other Desert Cities - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Hudson Theatre - New York",
+      "start": "2026-12-27T13:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/other-desert-cities-tickets/broadway/2026-12-27-1-pm/18310178",
+      "source": "seatgeek",
+      "lat": 40.7569,
+      "lon": -73.9848
+    },
+    {
       "id": "seatgeek:18141265",
       "title": "Hamilton - New York",
       "category": "other",
@@ -11232,6 +11230,20 @@
       "source": "seatgeek",
       "lat": 40.7592,
       "lon": -73.9866
+    },
+    {
+      "id": "seatgeek:18247262",
+      "title": "Much Ado About Nothing - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Winter Garden Theatre",
+      "start": "2026-12-27T13:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/much-ado-about-nothing-tickets/theater/2026-12-27-1-pm/18247262",
+      "source": "seatgeek",
+      "lat": 40.7617,
+      "lon": -73.9837
     },
     {
       "id": "seatgeek:18639374",
@@ -11260,20 +11272,6 @@
       "source": "seatgeek",
       "lat": 40.7583,
       "lon": -73.9863
-    },
-    {
-      "id": "seatgeek:18247262",
-      "title": "Much Ado About Nothing - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Winter Garden Theatre",
-      "start": "2026-12-27T13:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/much-ado-about-nothing-tickets/theater/2026-12-27-1-pm/18247262",
-      "source": "seatgeek",
-      "lat": 40.7617,
-      "lon": -73.9837
     },
     {
       "id": "ra:2599901",
@@ -11771,6 +11769,76 @@
       "lon": -74.002765
     },
     {
+      "id": "seatgeek:18187974",
+      "title": "Chicago - The Musical - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Ambassador Theatre - New York",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/chicago-the-musical-tickets/broadway/2026-12-27-2-pm/18187974",
+      "source": "seatgeek",
+      "lat": 40.7613,
+      "lon": -73.985
+    },
+    {
+      "id": "seatgeek:18208976",
+      "title": "Buena Vista Social Club - The Musical - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Gerald Schoenfeld Theatre",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2026-12-27-2-pm/18208976",
+      "source": "seatgeek",
+      "lat": 40.7587,
+      "lon": -73.9873
+    },
+    {
+      "id": "seatgeek:18513850",
+      "title": "Richard O'Brien's The Rocky Horror Show - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown West",
+      "venue": "Studio 54 - New York",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/the-rocky-horror-picture-show-tickets/theater/2026-12-27-2-pm/18513850",
+      "source": "seatgeek",
+      "lat": 40.764313,
+      "lon": -73.9838
+    },
+    {
+      "id": "seatgeek:18229756",
+      "title": "Schmigadoon! - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Nederlander Theatre - NY",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/schmigadoon-tickets/theater/2026-12-27-2-pm/18229756",
+      "source": "seatgeek",
+      "lat": 40.7557,
+      "lon": -73.9882
+    },
+    {
+      "id": "seatgeek:18395503",
+      "title": "The Fantasticks - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Theater District",
+      "venue": "The Hayes Theater",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/the-fantasticks-tickets/broadway/2026-12-27-2-pm/18395503",
+      "source": "seatgeek",
+      "lat": 40.758,
+      "lon": -73.9878
+    },
+    {
       "id": "seatgeek:18700706",
       "title": "Midnight - New York",
       "category": "theater",
@@ -11797,34 +11865,6 @@
       "source": "seatgeek",
       "lat": 40.758,
       "lon": -73.9875
-    },
-    {
-      "id": "seatgeek:18395503",
-      "title": "The Fantasticks - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Theater District",
-      "venue": "The Hayes Theater",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/the-fantasticks-tickets/broadway/2026-12-27-2-pm/18395503",
-      "source": "seatgeek",
-      "lat": 40.758,
-      "lon": -73.9878
-    },
-    {
-      "id": "seatgeek:18513850",
-      "title": "Richard O'Brien's The Rocky Horror Show - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown West",
-      "venue": "Studio 54 - New York",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/the-rocky-horror-picture-show-tickets/theater/2026-12-27-2-pm/18513850",
-      "source": "seatgeek",
-      "lat": 40.764313,
-      "lon": -73.9838
     },
     {
       "id": "seatgeek:18245575",
@@ -11855,74 +11895,46 @@
       "lon": -73.9868
     },
     {
-      "id": "seatgeek:18229756",
-      "title": "Schmigadoon! - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Nederlander Theatre - NY",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/schmigadoon-tickets/theater/2026-12-27-2-pm/18229756",
-      "source": "seatgeek",
-      "lat": 40.7557,
-      "lon": -73.9882
-    },
-    {
-      "id": "seatgeek:18187974",
-      "title": "Chicago - The Musical - New York",
+      "id": "seatgeek:18128298",
+      "title": "The Book of Mormon - New York",
       "category": "other",
       "borough": "Manhattan",
       "neighborhood": "Midtown-Times Square",
-      "venue": "Ambassador Theatre - New York",
+      "venue": "Eugene O'Neill Theatre",
       "start": "2026-12-27T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/chicago-the-musical-tickets/broadway/2026-12-27-2-pm/18187974",
+      "url": "https://seatgeek.com/the-book-of-mormon-tickets/broadway/2026-12-27-2-pm/18128298",
       "source": "seatgeek",
-      "lat": 40.7613,
-      "lon": -73.985
+      "lat": 40.7611,
+      "lon": -73.9857
     },
     {
-      "id": "seatgeek:18208976",
-      "title": "Buena Vista Social Club - The Musical - New York",
+      "id": "seatgeek:18293350",
+      "title": "Galileo - New York",
       "category": "other",
       "borough": "Manhattan",
       "neighborhood": "Midtown-Times Square",
-      "venue": "Gerald Schoenfeld Theatre",
+      "venue": "Shubert Theatre - NY",
       "start": "2026-12-27T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/buena-vista-social-club-the-musical-tickets/broadway/2026-12-27-2-pm/18208976",
+      "url": "https://seatgeek.com/galileo-tickets/broadway/2026-12-27-2-pm/18293350",
       "source": "seatgeek",
-      "lat": 40.7587,
-      "lon": -73.9873
+      "lat": 40.7579,
+      "lon": -73.9875
     },
     {
-      "id": "seatgeek:18499558",
-      "title": "Seven Guitars - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Upper West Side-Lincoln Square",
-      "venue": "Mitzi E. Newhouse Theater at Lincoln Center Theater",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/seven-guitars-tickets/theater/2026-12-27-2-pm/18499558",
-      "source": "seatgeek",
-      "lat": 40.7736,
-      "lon": -73.984
-    },
-    {
-      "id": "seatgeek:18313152",
-      "title": "The Lost Boys - New York",
+      "id": "seatgeek:18536861",
+      "title": "Six the Musical - New York",
       "category": "other",
       "borough": "Manhattan",
       "neighborhood": "Midtown-Times Square",
-      "venue": "Palace Theatre - New York",
+      "venue": "Lena Horne Theatre",
       "start": "2026-12-27T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/the-lost-boys-tickets/broadway/2026-12-27-2-pm/18313152",
+      "url": "https://seatgeek.com/six-the-musical-tickets/broadway/2026-12-27-2-pm/18536861",
       "source": "seatgeek",
-      "lat": 40.7589,
-      "lon": -73.9846
+      "lat": 40.7602,
+      "lon": -73.9868
     },
     {
       "id": "seatgeek:18149487",
@@ -11939,6 +11951,62 @@
       "lon": -73.9878
     },
     {
+      "id": "seatgeek:18313152",
+      "title": "The Lost Boys - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Palace Theatre - New York",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/the-lost-boys-tickets/broadway/2026-12-27-2-pm/18313152",
+      "source": "seatgeek",
+      "lat": 40.7589,
+      "lon": -73.9846
+    },
+    {
+      "id": "seatgeek:18471970",
+      "title": "Just In Time - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Circle In The Square Theatre",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/just-in-time-tickets/broadway/2026-12-27-2-pm/18471970",
+      "source": "seatgeek",
+      "lat": 40.7623,
+      "lon": -73.9852
+    },
+    {
+      "id": "seatgeek:18328078",
+      "title": "Maybe Happy Ending - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "Belasco Theatre - NY",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/maybe-happy-ending-tickets/broadway/2026-12-27-2-pm/18328078",
+      "source": "seatgeek",
+      "lat": 40.7563,
+      "lon": -73.9836
+    },
+    {
+      "id": "seatgeek:18499558",
+      "title": "Seven Guitars - New York",
+      "category": "theater",
+      "borough": "Manhattan",
+      "neighborhood": "Upper West Side-Lincoln Square",
+      "venue": "Mitzi E. Newhouse Theater at Lincoln Center Theater",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/seven-guitars-tickets/theater/2026-12-27-2-pm/18499558",
+      "source": "seatgeek",
+      "lat": 40.7736,
+      "lon": -73.984
+    },
+    {
       "id": "seatgeek:18221844",
       "title": "Hadestown - New York",
       "category": "other",
@@ -11950,20 +12018,6 @@
       "url": "https://seatgeek.com/hadestown-tickets/broadway/2026-12-27-2-pm/18221844",
       "source": "seatgeek",
       "lat": 40.7605,
-      "lon": -73.9857
-    },
-    {
-      "id": "seatgeek:18128298",
-      "title": "The Book of Mormon - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Eugene O'Neill Theatre",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/the-book-of-mormon-tickets/broadway/2026-12-27-2-pm/18128298",
-      "source": "seatgeek",
-      "lat": 40.7611,
       "lon": -73.9857
     },
     {
@@ -11981,74 +12035,32 @@
       "lon": -73.9927
     },
     {
-      "id": "seatgeek:18293350",
-      "title": "Galileo - New York",
-      "category": "other",
+      "id": "seatgeek:18373295",
+      "title": "A View from the Bridge - New York",
+      "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Shubert Theatre - NY",
+      "neighborhood": "Bowery",
+      "venue": "The Ellen Stewart Theatre at La Mama Experimental Theatre Club",
       "start": "2026-12-27T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/galileo-tickets/broadway/2026-12-27-2-pm/18293350",
+      "url": "https://seatgeek.com/a-view-from-the-bridge-tickets/theater/2026-12-27-2-pm/18373295",
       "source": "seatgeek",
-      "lat": 40.7579,
-      "lon": -73.9875
+      "lat": 40.72645,
+      "lon": -73.990486
     },
     {
-      "id": "seatgeek:18328078",
-      "title": "Maybe Happy Ending - New York",
-      "category": "other",
+      "id": "seatgeek:18651229",
+      "title": "The Conversation - New York",
+      "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Belasco Theatre - NY",
+      "neighborhood": "Lower Manhattan",
+      "venue": "Astor Place Theatre - New York",
       "start": "2026-12-27T14:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/maybe-happy-ending-tickets/broadway/2026-12-27-2-pm/18328078",
+      "url": "https://seatgeek.com/the-conversation-tickets/theater/2026-12-27-2-pm/18651229",
       "source": "seatgeek",
-      "lat": 40.7563,
-      "lon": -73.9836
-    },
-    {
-      "id": "seatgeek:18471970",
-      "title": "Just In Time - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Circle In The Square Theatre",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/just-in-time-tickets/broadway/2026-12-27-2-pm/18471970",
-      "source": "seatgeek",
-      "lat": 40.7623,
-      "lon": -73.9852
-    },
-    {
-      "id": "seatgeek:18536861",
-      "title": "Six the Musical - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "Lena Horne Theatre",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/six-the-musical-tickets/broadway/2026-12-27-2-pm/18536861",
-      "source": "seatgeek",
-      "lat": 40.7602,
-      "lon": -73.9868
-    },
-    {
-      "id": "seatgeek:18639809",
-      "title": "Alvin Ailey American Dance Theater - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown West",
-      "venue": "New York City Center",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/alvin-ailey-american-dance-theater-tickets/dance/2026-12-27-2-pm/18639809",
-      "source": "seatgeek",
-      "lat": 40.764168,
-      "lon": -73.97932
+      "lat": 40.7301,
+      "lon": -73.9926
     },
     {
       "id": "seatgeek:18887169",
@@ -12065,20 +12077,6 @@
       "lon": -73.98968
     },
     {
-      "id": "seatgeek:18373295",
-      "title": "A View from the Bridge - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Bowery",
-      "venue": "The Ellen Stewart Theatre at La Mama Experimental Theatre Club",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/a-view-from-the-bridge-tickets/theater/2026-12-27-2-pm/18373295",
-      "source": "seatgeek",
-      "lat": 40.72645,
-      "lon": -73.990486
-    },
-    {
       "id": "seatgeek:18361035",
       "title": "A Few Good Men - New York",
       "category": "theater",
@@ -12091,20 +12089,6 @@
       "source": "seatgeek",
       "lat": 40.7736,
       "lon": -73.984
-    },
-    {
-      "id": "seatgeek:18651229",
-      "title": "The Conversation - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Lower Manhattan",
-      "venue": "Astor Place Theatre - New York",
-      "start": "2026-12-27T14:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/the-conversation-tickets/theater/2026-12-27-2-pm/18651229",
-      "source": "seatgeek",
-      "lat": 40.7301,
-      "lon": -73.9926
     },
     {
       "id": "seatgeek:18149148",
@@ -12133,6 +12117,20 @@
       "source": "seatgeek",
       "lat": 40.7565,
       "lon": -73.9878
+    },
+    {
+      "id": "seatgeek:18639809",
+      "title": "Alvin Ailey American Dance Theater - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown West",
+      "venue": "New York City Center",
+      "start": "2026-12-27T14:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/alvin-ailey-american-dance-theater-tickets/dance/2026-12-27-2-pm/18639809",
+      "source": "seatgeek",
+      "lat": 40.764168,
+      "lon": -73.97932
     },
     {
       "id": "seatgeek:18252671",
@@ -12783,20 +12781,6 @@
       "source": "nyc-open-data"
     },
     {
-      "id": "seatgeek:18740818",
-      "title": "Slam Frank - New York",
-      "category": "theater",
-      "borough": "Manhattan",
-      "neighborhood": "Ukrainian Village",
-      "venue": "Orpheum Theatre - NY",
-      "start": "2026-12-27T15:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/slam-frank-tickets/theater/2026-12-27-3-pm/18740818",
-      "source": "seatgeek",
-      "lat": 40.7282,
-      "lon": -73.9875
-    },
-    {
       "id": "seatgeek:18884677",
       "title": "Les Ballets Trockadero De Monte Carlo - New York",
       "category": "other",
@@ -12811,32 +12795,18 @@
       "lon": -74.0007
     },
     {
-      "id": "seatgeek:18609925",
-      "title": "Perfect Crime - New York",
-      "category": "other",
-      "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "The Theater Center",
-      "start": "2026-12-27T15:00:00",
-      "isFree": false,
-      "url": "https://seatgeek.com/perfect-crime-tickets/broadway/2026-12-27-3-pm/18609925",
-      "source": "seatgeek",
-      "lat": 40.7615,
-      "lon": -73.9845
-    },
-    {
-      "id": "seatgeek:18286854",
-      "title": "The Play That Goes Wrong - New York",
+      "id": "seatgeek:18740818",
+      "title": "Slam Frank - New York",
       "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Hell's Kitchen",
-      "venue": "New World Stages - Stage 4",
+      "neighborhood": "Ukrainian Village",
+      "venue": "Orpheum Theatre - NY",
       "start": "2026-12-27T15:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/the-play-that-goes-wrong-tickets/theater/2026-12-27-3-pm/18286854",
+      "url": "https://seatgeek.com/slam-frank-tickets/theater/2026-12-27-3-pm/18740818",
       "source": "seatgeek",
-      "lat": 40.7628,
-      "lon": -73.9874
+      "lat": 40.7282,
+      "lon": -73.9875
     },
     {
       "id": "seatgeek:18324152",
@@ -12867,18 +12837,32 @@
       "lon": -73.9862
     },
     {
-      "id": "seatgeek:18990202",
-      "title": "Laughing Buddha Comedy",
-      "category": "comedy",
+      "id": "seatgeek:18286854",
+      "title": "The Play That Goes Wrong - New York",
+      "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "Kips Bay",
-      "venue": "New York Comedy Club",
+      "neighborhood": "Hell's Kitchen",
+      "venue": "New World Stages - Stage 4",
       "start": "2026-12-27T15:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/laughing-buddha-comedy-tickets/comedy/2026-12-27-3-pm/18990202",
+      "url": "https://seatgeek.com/the-play-that-goes-wrong-tickets/theater/2026-12-27-3-pm/18286854",
       "source": "seatgeek",
-      "lat": 40.7389,
-      "lon": -73.9808
+      "lat": 40.7628,
+      "lon": -73.9874
+    },
+    {
+      "id": "seatgeek:18609925",
+      "title": "Perfect Crime - New York",
+      "category": "other",
+      "borough": "Manhattan",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "The Theater Center",
+      "start": "2026-12-27T15:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/perfect-crime-tickets/broadway/2026-12-27-3-pm/18609925",
+      "source": "seatgeek",
+      "lat": 40.7615,
+      "lon": -73.9845
     },
     {
       "id": "seatgeek:18118896",
@@ -12893,6 +12877,20 @@
       "source": "seatgeek",
       "lat": 40.7577,
       "lon": -73.9846
+    },
+    {
+      "id": "seatgeek:18990202",
+      "title": "Laughing Buddha Comedy",
+      "category": "comedy",
+      "borough": "Manhattan",
+      "neighborhood": "Kips Bay",
+      "venue": "New York Comedy Club",
+      "start": "2026-12-27T15:00:00",
+      "isFree": false,
+      "url": "https://seatgeek.com/laughing-buddha-comedy-tickets/comedy/2026-12-27-3-pm/18990202",
+      "source": "seatgeek",
+      "lat": 40.7389,
+      "lon": -73.9808
     },
     {
       "id": "ticketmaster:1AdZZ_4Gkl2ey5n",
@@ -13245,18 +13243,20 @@
       "neighborhood": "Bushwick"
     },
     {
-      "id": "seatgeek:17925059",
-      "title": "A Drunk Christmas Carol - New York",
-      "category": "theater",
+      "id": "seatgeek:18361419",
+      "title": "Chris Botti",
+      "category": "music",
       "borough": "Manhattan",
-      "neighborhood": "Midtown-Times Square",
-      "venue": "The Ruby Theatre",
+      "neighborhood": "South Village",
+      "venue": "Blue Note",
       "start": "2026-12-27T17:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/a-drunk-christmas-carol-tickets/theater/2026-12-27-5-pm/17925059",
+      "url": "https://seatgeek.com/chris-botti-tickets/new-york-new-york-blue-note-28-2026-12-27-5-pm/concert/18361419",
       "source": "seatgeek",
-      "lat": 40.7527,
-      "lon": -73.9841
+      "lat": 40.7309,
+      "lon": -74.0007,
+      "image": "https://i.scdn.co/image/ab6761610000e5eb3536f18a4d9fe29772335ea3",
+      "spotifyUrl": "https://open.spotify.com/artist/3eFo5fMv53RYZBYlvT5Z6a"
     },
     {
       "id": "seatgeek:18706461",
@@ -13273,20 +13273,18 @@
       "lon": -73.9874
     },
     {
-      "id": "seatgeek:18361419",
-      "title": "Chris Botti",
-      "category": "music",
+      "id": "seatgeek:17925059",
+      "title": "A Drunk Christmas Carol - New York",
+      "category": "theater",
       "borough": "Manhattan",
-      "neighborhood": "South Village",
-      "venue": "Blue Note",
+      "neighborhood": "Midtown-Times Square",
+      "venue": "The Ruby Theatre",
       "start": "2026-12-27T17:00:00",
       "isFree": false,
-      "url": "https://seatgeek.com/chris-botti-tickets/new-york-new-york-blue-note-28-2026-12-27-5-pm/concert/18361419",
+      "url": "https://seatgeek.com/a-drunk-christmas-carol-tickets/theater/2026-12-27-5-pm/17925059",
       "source": "seatgeek",
-      "lat": 40.7309,
-      "lon": -74.0007,
-      "image": "https://i.scdn.co/image/ab6761610000e5eb3536f18a4d9fe29772335ea3",
-      "spotifyUrl": "https://open.spotify.com/artist/3eFo5fMv53RYZBYlvT5Z6a"
+      "lat": 40.7527,
+      "lon": -73.9841
     },
     {
       "id": "ra:2607231",
@@ -14093,7 +14091,7 @@
       "source": "nyc-greenmarket",
       "weather": {
         "icon": "10n",
-        "temp": 49,
+        "temp": 48,
         "description": "light rain",
         "dt": 1798448400000
       }
@@ -14114,7 +14112,7 @@
       "lon": -73.971298217773,
       "weather": {
         "icon": "10n",
-        "temp": 49,
+        "temp": 47,
         "description": "light rain",
         "dt": 1798448400000
       }
@@ -14167,7 +14165,7 @@
       "lon": -73.964828491211,
       "weather": {
         "icon": "10n",
-        "temp": 49,
+        "temp": 47,
         "description": "light rain",
         "dt": 1798448400000
       }
@@ -14188,7 +14186,7 @@
       "lon": -73.77775144577,
       "weather": {
         "icon": "10n",
-        "temp": 49,
+        "temp": 47,
         "description": "light rain",
         "dt": 1798448400000
       }
@@ -14257,7 +14255,7 @@
       "lon": -73.9256081,
       "weather": {
         "icon": "10n",
-        "temp": 49,
+        "temp": 47,
         "description": "light rain",
         "dt": 1798448400000
       }
@@ -14278,7 +14276,7 @@
       "lon": -73.918452858924,
       "weather": {
         "icon": "10n",
-        "temp": 51,
+        "temp": 48,
         "description": "moderate rain",
         "dt": 1798459200000
       }
@@ -14299,8 +14297,8 @@
       "lon": -73.9240055,
       "weather": {
         "icon": "10n",
-        "temp": 53,
-        "description": "moderate rain",
+        "temp": 50,
+        "description": "heavy intensity rain",
         "dt": 1798459200000
       }
     },
@@ -14384,8 +14382,8 @@
       "lon": -73.7683806,
       "weather": {
         "icon": "10n",
-        "temp": 51,
-        "description": "moderate rain",
+        "temp": 49,
+        "description": "heavy intensity rain",
         "dt": 1798459200000
       }
     },
@@ -14405,8 +14403,8 @@
       "lon": -73.97480010986328,
       "weather": {
         "icon": "10n",
-        "temp": 52,
-        "description": "moderate rain",
+        "temp": 49,
+        "description": "heavy intensity rain",
         "dt": 1798459200000
       }
     },
@@ -14458,8 +14456,8 @@
       "lon": -73.893402099609,
       "weather": {
         "icon": "10n",
-        "temp": 51,
-        "description": "moderate rain",
+        "temp": 49,
+        "description": "heavy intensity rain",
         "dt": 1798459200000
       }
     },
@@ -14479,8 +14477,8 @@
       "lon": -73.949578225613,
       "weather": {
         "icon": "10n",
-        "temp": 51,
-        "description": "moderate rain",
+        "temp": 49,
+        "description": "heavy intensity rain",
         "dt": 1798459200000
       }
     },
@@ -14812,8 +14810,8 @@
       "lon": -74.00219727,
       "weather": {
         "icon": "10d",
-        "temp": 53,
-        "description": "heavy intensity rain",
+        "temp": 50,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -14850,8 +14848,8 @@
       "lon": -73.832638487255,
       "weather": {
         "icon": "10d",
-        "temp": 52,
-        "description": "heavy intensity rain",
+        "temp": 51,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -14871,8 +14869,8 @@
       "lon": -73.9111354,
       "weather": {
         "icon": "10d",
-        "temp": 52,
-        "description": "heavy intensity rain",
+        "temp": 51,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -14892,8 +14890,8 @@
       "lon": -73.94999695,
       "weather": {
         "icon": "10d",
-        "temp": 52,
-        "description": "heavy intensity rain",
+        "temp": 51,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -14913,8 +14911,8 @@
       "lon": -73.97570038,
       "weather": {
         "icon": "10d",
-        "temp": 53,
-        "description": "heavy intensity rain",
+        "temp": 50,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -14934,8 +14932,8 @@
       "lon": -73.9419066,
       "weather": {
         "icon": "10d",
-        "temp": 52,
-        "description": "heavy intensity rain",
+        "temp": 49,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -14987,7 +14985,7 @@
       "lon": -73.776700019836,
       "weather": {
         "icon": "10d",
-        "temp": 53,
+        "temp": 50,
         "description": "moderate rain",
         "dt": 1798480800000
       }
@@ -15008,8 +15006,8 @@
       "lon": -73.76249695,
       "weather": {
         "icon": "10d",
-        "temp": 52,
-        "description": "heavy intensity rain",
+        "temp": 53,
+        "description": "light rain",
         "dt": 1798480800000
       }
     },
@@ -15044,8 +15042,8 @@
       "lon": -73.943664550781,
       "weather": {
         "icon": "10d",
-        "temp": 52,
-        "description": "heavy intensity rain",
+        "temp": 49,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -15065,8 +15063,8 @@
       "lon": -73.97570038,
       "weather": {
         "icon": "10d",
-        "temp": 53,
-        "description": "heavy intensity rain",
+        "temp": 50,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -15086,8 +15084,8 @@
       "lon": -73.9651413,
       "weather": {
         "icon": "10d",
-        "temp": 52,
-        "description": "heavy intensity rain",
+        "temp": 48,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -15194,8 +15192,8 @@
       "lon": -73.9935168,
       "weather": {
         "icon": "10d",
-        "temp": 52,
-        "description": "heavy intensity rain",
+        "temp": 48,
+        "description": "moderate rain",
         "dt": 1798480800000
       }
     },
@@ -15387,9 +15385,9 @@
       "lat": 40.859411944915,
       "lon": -73.934134840965,
       "weather": {
-        "icon": "10n",
-        "temp": 44,
-        "description": "light rain",
+        "icon": "04n",
+        "temp": 40,
+        "description": "overcast clouds",
         "dt": 1798524000000
       }
     },
@@ -15406,9 +15404,9 @@
       "url": "https://www.grownyc.org/greenmarket",
       "source": "nyc-greenmarket",
       "weather": {
-        "icon": "03n",
-        "temp": 41,
-        "description": "scattered clouds",
+        "icon": "04n",
+        "temp": 39,
+        "description": "broken clouds",
         "dt": 1798534800000
       }
     },
@@ -15427,9 +15425,9 @@
       "lat": 40.67350006,
       "lon": -73.93479919,
       "weather": {
-        "icon": "03n",
-        "temp": 41,
-        "description": "scattered clouds",
+        "icon": "04n",
+        "temp": 39,
+        "description": "broken clouds",
         "dt": 1798534800000
       }
     },
@@ -15448,9 +15446,9 @@
       "lat": 40.7451662,
       "lon": -73.9256081,
       "weather": {
-        "icon": "03n",
-        "temp": 41,
-        "description": "scattered clouds",
+        "icon": "04n",
+        "temp": 39,
+        "description": "broken clouds",
         "dt": 1798534800000
       }
     },
@@ -15469,9 +15467,9 @@
       "lat": 40.767200469971,
       "lon": -73.971298217773,
       "weather": {
-        "icon": "03n",
-        "temp": 42,
-        "description": "scattered clouds",
+        "icon": "04n",
+        "temp": 39,
+        "description": "broken clouds",
         "dt": 1798534800000
       }
     },
@@ -15490,9 +15488,9 @@
       "lat": 40.84260178,
       "lon": -73.93430328,
       "weather": {
-        "icon": "03n",
-        "temp": 42,
-        "description": "scattered clouds",
+        "icon": "04n",
+        "temp": 39,
+        "description": "broken clouds",
         "dt": 1798534800000
       }
     },
@@ -15511,9 +15509,9 @@
       "lat": 40.792235644025,
       "lon": -73.77775144577,
       "weather": {
-        "icon": "03n",
-        "temp": 42,
-        "description": "scattered clouds",
+        "icon": "04n",
+        "temp": 39,
+        "description": "broken clouds",
         "dt": 1798534800000
       }
     },
@@ -15533,7 +15531,7 @@
       "lon": -73.836108863354,
       "weather": {
         "icon": "03n",
-        "temp": 41,
+        "temp": 39,
         "description": "scattered clouds",
         "dt": 1798534800000
       }
@@ -15553,9 +15551,9 @@
       "lat": 40.755045994592,
       "lon": -73.949578225613,
       "weather": {
-        "icon": "02n",
-        "temp": 41,
-        "description": "few clouds",
+        "icon": "03n",
+        "temp": 37,
+        "description": "scattered clouds",
         "dt": 1798545600000
       }
     },
@@ -15574,9 +15572,9 @@
       "lat": 40.647701263427734,
       "lon": -74.00450134277344,
       "weather": {
-        "icon": "02n",
-        "temp": 40,
-        "description": "few clouds",
+        "icon": "03n",
+        "temp": 37,
+        "description": "scattered clouds",
         "dt": 1798545600000
       }
     },
@@ -15595,9 +15593,9 @@
       "lat": 40.825536,
       "lon": -73.867359,
       "weather": {
-        "icon": "02n",
-        "temp": 41,
-        "description": "few clouds",
+        "icon": "03n",
+        "temp": 37,
+        "description": "scattered clouds",
         "dt": 1798545600000
       }
     },
@@ -15630,9 +15628,9 @@
       "lat": 40.750070102298,
       "lon": -73.80746781826,
       "weather": {
-        "icon": "02n",
-        "temp": 41,
-        "description": "few clouds",
+        "icon": "03n",
+        "temp": 37,
+        "description": "scattered clouds",
         "dt": 1798545600000
       }
     },
@@ -15652,7 +15650,7 @@
       "lon": -73.920600891113,
       "weather": {
         "icon": "03n",
-        "temp": 41,
+        "temp": 37,
         "description": "scattered clouds",
         "dt": 1798545600000
       }
@@ -15672,9 +15670,9 @@
       "lat": 40.837001800537,
       "lon": -73.893402099609,
       "weather": {
-        "icon": "02n",
-        "temp": 41,
-        "description": "few clouds",
+        "icon": "03n",
+        "temp": 37,
+        "description": "scattered clouds",
         "dt": 1798545600000
       }
     },
@@ -15753,7 +15751,7 @@
       "lon": -73.99763525,
       "weather": {
         "icon": "04d",
-        "temp": 44,
+        "temp": 40,
         "description": "broken clouds",
         "dt": 1798556400000
       }
@@ -15788,7 +15786,7 @@
       "lon": -74.00219727,
       "weather": {
         "icon": "04d",
-        "temp": 44,
+        "temp": 40,
         "description": "broken clouds",
         "dt": 1798556400000
       }
@@ -15823,9 +15821,9 @@
       "lat": 40.82419968,
       "lon": -73.94249725,
       "weather": {
-        "icon": "03d",
-        "temp": 44,
-        "description": "scattered clouds",
+        "icon": "04d",
+        "temp": 39,
+        "description": "broken clouds",
         "dt": 1798556400000
       }
     },
@@ -15845,8 +15843,8 @@
       "lon": -73.861925057672,
       "weather": {
         "icon": "04d",
-        "temp": 48,
-        "description": "overcast clouds",
+        "temp": 43,
+        "description": "broken clouds",
         "dt": 1798567200000
       }
     },
@@ -15866,8 +15864,8 @@
       "lon": -73.8377884,
       "weather": {
         "icon": "04d",
-        "temp": 48,
-        "description": "overcast clouds",
+        "temp": 44,
+        "description": "broken clouds",
         "dt": 1798567200000
       }
     },
@@ -15886,9 +15884,9 @@
       "lat": 40.74829865,
       "lon": -74.00219727,
       "weather": {
-        "icon": "04d",
-        "temp": 49,
-        "description": "overcast clouds",
+        "icon": "03d",
+        "temp": 44,
+        "description": "scattered clouds",
         "dt": 1798567200000
       }
     },
@@ -15936,9 +15934,9 @@
       "lat": 40.795944213867,
       "lon": -73.967864990234,
       "weather": {
-        "icon": "04d",
-        "temp": 48,
-        "description": "overcast clouds",
+        "icon": "03d",
+        "temp": 42,
+        "description": "scattered clouds",
         "dt": 1798567200000
       }
     },
@@ -15957,9 +15955,9 @@
       "lat": 40.65189722298,
       "lon": -73.958265781403,
       "weather": {
-        "icon": "04d",
-        "temp": 49,
-        "description": "overcast clouds",
+        "icon": "03d",
+        "temp": 44,
+        "description": "scattered clouds",
         "dt": 1798567200000
       }
     },
@@ -15978,9 +15976,9 @@
       "lat": 40.6855549,
       "lon": -73.9411715,
       "weather": {
-        "icon": "04d",
-        "temp": 48,
-        "description": "overcast clouds",
+        "icon": "03d",
+        "temp": 43,
+        "description": "scattered clouds",
         "dt": 1798567200000
       }
     },
@@ -15999,9 +15997,9 @@
       "lat": 40.7928133,
       "lon": -73.9657847,
       "weather": {
-        "icon": "04d",
-        "temp": 48,
-        "description": "overcast clouds",
+        "icon": "03d",
+        "temp": 42,
+        "description": "scattered clouds",
         "dt": 1798567200000
       }
     },
@@ -16020,9 +16018,9 @@
       "lat": 40.67350006,
       "lon": -73.93479919,
       "weather": {
-        "icon": "04d",
-        "temp": 48,
-        "description": "overcast clouds",
+        "icon": "03d",
+        "temp": 43,
+        "description": "scattered clouds",
         "dt": 1798567200000
       }
     },
@@ -16089,8 +16087,8 @@
       "lon": -73.929733514786,
       "weather": {
         "icon": "04d",
-        "temp": 48,
-        "description": "overcast clouds",
+        "temp": 44,
+        "description": "broken clouds",
         "dt": 1798567200000
       }
     },
@@ -16124,9 +16122,9 @@
       "lat": 40.727699279785156,
       "lon": -73.99230194091797,
       "weather": {
-        "icon": "04d",
-        "temp": 49,
-        "description": "overcast clouds",
+        "icon": "03d",
+        "temp": 44,
+        "description": "scattered clouds",
         "dt": 1798567200000
       }
     },
@@ -16145,9 +16143,9 @@
       "lat": 40.75646973,
       "lon": -73.9651413,
       "weather": {
-        "icon": "04d",
-        "temp": 48,
-        "description": "overcast clouds",
+        "icon": "03d",
+        "temp": 42,
+        "description": "scattered clouds",
         "dt": 1798567200000
       }
     },
@@ -16440,10 +16438,10 @@
       "url": "https://www.grownyc.org/greenmarket",
       "source": "nyc-greenmarket",
       "weather": {
-        "icon": "10n",
-        "temp": 37,
-        "description": "light rain",
-        "dt": 1798610400000
+        "icon": "04n",
+        "temp": 34,
+        "description": "broken clouds",
+        "dt": 1798621200000
       }
     },
     {
@@ -16459,10 +16457,10 @@
       "url": "https://www.grownyc.org/greenmarket",
       "source": "nyc-greenmarket",
       "weather": {
-        "icon": "10n",
-        "temp": 37,
-        "description": "light rain",
-        "dt": 1798610400000
+        "icon": "04n",
+        "temp": 34,
+        "description": "broken clouds",
+        "dt": 1798621200000
       }
     },
     {
@@ -16478,10 +16476,10 @@
       "url": "https://www.grownyc.org/greenmarket",
       "source": "nyc-greenmarket",
       "weather": {
-        "icon": "10n",
-        "temp": 37,
-        "description": "light rain",
-        "dt": 1798610400000
+        "icon": "04n",
+        "temp": 34,
+        "description": "broken clouds",
+        "dt": 1798621200000
       }
     },
     {
@@ -16499,10 +16497,10 @@
       "lat": 40.65660095,
       "lon": -73.90200043,
       "weather": {
-        "icon": "10n",
-        "temp": 38,
-        "description": "light rain",
-        "dt": 1798610400000
+        "icon": "04n",
+        "temp": 34,
+        "description": "overcast clouds",
+        "dt": 1798621200000
       }
     },
     {
@@ -16518,7 +16516,13 @@
       "url": "http://www.nycgovparks.org/events/2026/12/30/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
       "source": "nyc-parks",
       "lat": 40.767200469971,
-      "lon": -73.971298217773
+      "lon": -73.971298217773,
+      "weather": {
+        "icon": "04n",
+        "temp": 34,
+        "description": "overcast clouds",
+        "dt": 1798621200000
+      }
     },
     {
       "id": "nyc-parks:2322161",
@@ -16533,7 +16537,13 @@
       "url": "http://www.nycgovparks.org/events/2026/12/30/open-call-to-artists-bhs-26th-annual-winter-art-show",
       "source": "nyc-parks",
       "lat": 40.792235644025,
-      "lon": -73.77775144577
+      "lon": -73.77775144577,
+      "weather": {
+        "icon": "04n",
+        "temp": 34,
+        "description": "overcast clouds",
+        "dt": 1798621200000
+      }
     },
     {
       "id": "nyc-parks:2311320",
@@ -16548,7 +16558,13 @@
       "url": "http://www.nycgovparks.org/events/2026/12/30/senior-cardio-sculpt",
       "source": "nyc-parks",
       "lat": 40.7451662,
-      "lon": -73.9256081
+      "lon": -73.9256081,
+      "weather": {
+        "icon": "04n",
+        "temp": 34,
+        "description": "overcast clouds",
+        "dt": 1798621200000
+      }
     },
     {
       "id": "nyc-parks:2294137",
@@ -16563,7 +16579,13 @@
       "url": "http://www.nycgovparks.org/events/2026/12/30/kids-week-seal-exploration-for-kids",
       "source": "nyc-parks",
       "lat": 40.870399475098,
-      "lon": -73.786697387695
+      "lon": -73.786697387695,
+      "weather": {
+        "icon": "04n",
+        "temp": 34,
+        "description": "overcast clouds",
+        "dt": 1798621200000
+      }
     },
     {
       "id": "nyc-parks:2297319",
@@ -16578,7 +16600,13 @@
       "url": "http://www.nycgovparks.org/events/2026/12/30/kids-week-winter-birding-for-kids",
       "source": "nyc-parks",
       "lat": 40.808799743652,
-      "lon": -73.966003417969
+      "lon": -73.966003417969,
+      "weather": {
+        "icon": "04n",
+        "temp": 34,
+        "description": "overcast clouds",
+        "dt": 1798621200000
+      }
     },
     {
       "id": "nyc-parks:2324902",
@@ -16593,7 +16621,13 @@
       "url": "http://www.nycgovparks.org/events/2026/12/30/queens-decathlon-challenge",
       "source": "nyc-parks",
       "lat": 40.731846657524,
-      "lon": -73.86563074786
+      "lon": -73.86563074786,
+      "weather": {
+        "icon": "04n",
+        "temp": 34,
+        "description": "overcast clouds",
+        "dt": 1798621200000
+      }
     },
     {
       "id": "nyc-parks:2296384",
