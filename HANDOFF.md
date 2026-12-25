@@ -2,6 +2,20 @@
 
 Read `CLAUDE.md` first. This file is the current status; update it as you work.
 
+## New York ran out of events after a few days (2026-12-25, draft PR, not merged)
+
+- Ticketmaster only serves the first 1,000 results of a query, date-ascending. The
+  2026-12-25 02:50 UTC board had no Ticketmaster New York events after Dec 28, while
+  less crowded states ran to February or later. New York is now read in date windows
+  that split until each fits (`ticketmasterWindows.ts`), out to the 120-day live window.
+- Not verified against the live API (no key outside CI). On the first cron run after
+  merge, check the log for a `ticketmaster:` limit warning and check that Ticketmaster
+  dates in `events.json` run about 120 days out.
+- Same symptom, not fixed: SeatGeek returned exactly 300 records ending Dec 27 (3 pages
+  of 100, though we ask for 200), and Resident Advisor exactly 150 ending Dec 31
+  (3 pages of 50). API-PLAN.md records a ~500-event free cap for SeatGeek; settle that
+  before raising its page count.
+
 ## Done and working
 
 - Full pipeline → static JSON → React PWA → GitHub Pages flow, unattended since

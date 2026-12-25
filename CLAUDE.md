@@ -13,7 +13,7 @@ main is usually behind). State of play, bugs, and next steps: see `HANDOFF.md`.
 ```bash
 npm ci               # install (Node 22)
 npm run check        # typecheck + full test suite (~10s) — THE verification command
-npm test             # tests only (436 tests, ~3s)
+npm test             # tests only (445 tests, ~3s)
 npm run dev          # dashboard at localhost:5173 (or .claude/launch.json "dashboard")
 npm run build        # production build (expect a >500kB chunk warning — known, ignore)
 npm run build:data   # data pipeline — READ THE WARNING BELOW FIRST
@@ -32,6 +32,7 @@ with `git checkout -- public/data/`.
 - `src/pipeline/run.ts` — composition root: reads env, wires the real fetchers into `refresh()`.
 - `src/pipeline/refresh.ts` — one refresh end to end: validate both snapshots (fail closed on a corrupt/unreadable existing file; only a missing file is a first run), fetch, run the pipeline, write. Filesystem is an injectable seam.
 - `src/pipeline/sources.ts` — every `fetch<Source>()` (HTTP/scrape). 900 lines, no test file.
+- `src/pipeline/ticketmasterWindows.ts` — reads a Ticketmaster date range completely by splitting windows over the API's 1,000-result reach (New York only).
 - `src/ingestion/<source>.ts` — pure `normalize<Source>Event(raw) => Event | null`, one per source, test-first.
 - `src/pipeline/assemble.ts` — `SourceName` union + `NORMALIZERS` registry; drops bad records.
 - `src/pipeline/sourceOutcome.ts` — per-source outcome: `ok` / `missing-key` / `skipped` / `error`. Only `ok` is authoritative.
