@@ -1,9 +1,7 @@
 import { withRetry } from './retry';
 
 /**
- * Transient statuses worth retrying. NYC Parks (CloudFront origin/WAF) returns a
- * sporadic 403 on cache-miss that a retry recovers; Socrata returns transient
- * 503s. A non-retryable status (e.g. 404) is returned as-is for the caller.
+ * Transient statuses worth retrying; Socrata, for one, returns transient 503s. A non-retryable status (e.g. 404) is returned as-is for the caller.
  */
 const RETRYABLE_STATUS = new Set([403, 429, 500, 502, 503, 504]);
 
@@ -77,7 +75,7 @@ export async function fetchJson<T = any>(
   return (await res.json()) as T;
 }
 
-/** As {@link fetchJson}, but returns the response body as text (RSS/HTML feeds). */
+/** As {@link fetchJson}, but returns the response body as text (HTML pages). */
 export async function fetchText(
   url: string,
   init: RequestInit | undefined,

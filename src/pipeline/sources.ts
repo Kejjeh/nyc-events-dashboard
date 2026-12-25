@@ -1,10 +1,9 @@
-import { XMLParser } from 'fast-xml-parser';
 import type { RawBatch } from './assemble';
 import { parseSmallsCalendar } from '../ingestion/smallslive';
 import { smorgasburgMarketDescriptors } from '../ingestion/smorgasburg';
 import { greenmarketDescriptors } from '../ingestion/nycGreenmarket';
 import { nycDateOf } from '../ingestion/datetime';
-import { fetchJson, fetchText, fetchWithRetry } from './http';
+import { fetchJson, fetchWithRetry } from './http';
 import { LIVE_WINDOW_DAYS } from './partition';
 import { MissingCredentialsError } from './sourceOutcome';
 import {
@@ -37,8 +36,8 @@ const TARGET_BOROUGHS = ['Manhattan', 'Brooklyn', 'Bronx', 'Queens'];
 /** Ticketmaster Discovery API — events in the New York City market. */
 const TICKETMASTER_URL = 'https://app.ticketmaster.com/discovery/v2/events.json';
 
-/** NYC Parks public events RSS feed (upcoming 14 days, all free). */
-const PARKS_RSS_URL = 'https://www.nycgovparks.org/xml/events_300_rss.xml';
+/** NYC Open Data — "NYC Parks Public Events – Upcoming 14 Days" (w3wp-dpdi, all free). */
+const PARKS_DATASET_URL = 'https://data.cityofnewyork.us/resource/w3wp-dpdi.json';
 
 /** SmallsLIVE calendar JSON API (Smalls, Mezzrow & the Café — all Manhattan jazz). */
 const SMALLS_AJAX_URL = 'https://www.smallslive.com/search/upcoming-ajax/';
@@ -74,29 +73,20 @@ export async function fetchSmalls(nowIso: string): Promise<RawBatch> {
 }
 
 /**
- * Fetches upcoming NYC Parks events from the RSS feed. The feed namespaces its
- * event fields (event:startdate, etc.); removeNSPrefix strips those so the
- * parsed records match the keys the Parks normalizer expects.
+ * Fetches upcoming NYC Parks events from the city's Open Data copy, which Parks
+ * publishes for reuse and refreshes daily. It holds the same events, ids and
+ * 14-day window as the RSS feed on nycgovparks.org, which we no longer read:
+ * that site challenges most GitHub runners (HTTP 405) and its robots.txt closes
+ * /xml/. An empty dataset throws, so carry-forward keeps the last good events.
  */
 export async function fetchParks(): Promise<RawBatch> {
-  const xml = await fetchText(PARKS_RSS_URL, {
-    headers: {
-      // nycgovparks.org sits behind CloudFront; on a cache-miss the origin/WAF
-      // sporadically 403s datacenter IPs. fetchWithRetry recovers by landing on
-      // a warm edge on a subsequent attempt.
-      'User-Agent': BROWSER_UA,
-      Accept: 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
-      'Accept-Language': 'en-US,en;q=0.9',
-    },
-  }, 'NYC Parks RSS');
-  const parser = new XMLParser({
-    removeNSPrefix: true,
-    parseTagValue: false, // keep all values as strings (guid, coordinates, etc.)
-    trimValues: true,
-  });
-  const parsed = parser.parse(xml);
-  const items = parsed?.rss?.channel?.item ?? [];
-  const records = Array.isArray(items) ? items : [items];
+  const params = new URLSearchParams({ $order: 'starttime ASC', $limit: '5000' });
+  const records = await fetchJson<any[]>(
+    `${PARKS_DATASET_URL}?${params}`,
+    { headers: socrataHeaders() },
+    'NYC Parks',
+  );
+  if (!Array.isArray(records) || records.length === 0) throw new Error('NYC Parks: the dataset is empty');
   return { source: 'nyc-parks', records };
 }
 

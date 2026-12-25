@@ -112,7 +112,10 @@ list — the footer is correspondingly longer on a bad run.
      different endpoint), 403 there means the JSON:API itself is gone. The
      "transient" wording was the retry layer's per-attempt message leaking
      through; fixed in `http.ts` ("HTTP 403 on all 4 attempts").
-   - nyc-parks — HTTP 405 (RSS; 1294 records locally, so a CI-IP block).
+   - ~~nyc-parks — HTTP 405~~ **FIXED 2026-12-25**: the Parks site challenged
+     most GitHub runners (51 of the 65 refreshes since 2026-11-21) and its
+     robots.txt closes `/xml/`. The source now reads the city's Open Data copy,
+     `w3wp-dpdi`: same ids, same 14 days, refreshed daily.
    - eventbrite — every lane parses to zero (markup drift; 0 locally too).
    - serpapi — HTTP 400 with the key set (`***` in the log): a bad request, so
      check the key's validity/quota on the SerpAPI account, not the code.
