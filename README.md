@@ -12,7 +12,7 @@ GitHub Pages serves static files only, so data is built ahead of time:
 
 ```
 GitHub Actions (cron, twice daily)
-  fetch ~17 sources → normalize → carry-forward → dedup →
+  fetch ~14 sources → normalize → carry-forward → dedup →
   partition (live NYC board / multi-state archive) → enrich
   (geocode, neighborhood, weather, Spotify) → commit public/data/*.json
         ↓

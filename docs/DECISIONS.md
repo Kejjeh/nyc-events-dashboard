@@ -86,8 +86,15 @@ evidence. "(inferred)" = reconstructed from code/history, not found stated.
 
 15. **Eventbrite via HTML scrape** — their public search API was removed in
     2019; the scrape brace-matches embedded JSON from 10 listing-page "lanes".
-    Accepted fragility, mitigated by the <7-lanes failure policy.
+    Accepted fragility, mitigated by the <7-lanes failure policy. Retired: see 17.
 
 16. **Songkick replaced Prospect Park source** (Jun 16) — Prospect Park's feed
     was CI-blocked; Songkick had an official (approval-gated) API. Currently
     returns 0 events — see HANDOFF known bugs.
+
+17. **SmallsLIVE, Eventbrite and JamBase retired (2026-12-25).** SmallsLIVE's
+    robots.txt closes `/search/`, where its calendar endpoint lives. Eventbrite's
+    terms (13.1) bar automated extraction. JamBase's trial key expired. Their banked
+    events go too, because nothing can refresh them. On that day's data Ticketmaster
+    listed 301 of the 421 SmallsLIVE sets at the same place and time; most of the
+    rest are jam sessions. The normalizers stay in case a permitted feed appears.

@@ -1,7 +1,7 @@
 # NYC Events Dashboard — agent guide
 
 Static events dashboard for NYC (+ banked Northeast cities): a TypeScript pipeline
-fetches ~17 event sources, normalizes them into one `Event` model, and commits
+fetches ~14 event sources, normalizes them into one `Event` model, and commits
 `public/data/*.json`; a Vite + React 19 PWA reads that JSON and renders
 filter/sort/map views on GitHub Pages. No server, no database. Built June 2026;
 since then it runs unattended on a twice-daily GitHub Actions cron (which commits
@@ -20,7 +20,7 @@ npm run build:data   # data pipeline — READ THE WARNING BELOW FIRST
 ```
 
 **`build:data` note:** a keyless local run no longer wipes the bank — keyed
-fetchers (ticketmaster, seatgeek, songkick, serpapi, jambase) throw
+fetchers (ticketmaster, seatgeek, songkick, serpapi) throw
 `MissingCredentialsError`, so they count as *not configured*, not as a successful
 zero, and carry-forward keeps their banked events (see `sourceOutcome.ts`). It
 still rewrites `public/data/*.json` with a fresh `generatedAt` and whatever your
@@ -77,14 +77,15 @@ with `git checkout -- public/data/`.
 - **Never hand-edit** `public/data/*` (CI-owned) or `*-polygons.json` (regenerate via `scripts/build-*-polygons.mjs`).
 - Event `start` is **bare ET wall-clock ISO with no timezone suffix**; date logic is string
   `YYYY-MM-DD` compares. Don't `new Date(start)` and expect correct UTC math.
-- Cost controls: push-triggered CI runs skip ticketmaster/serpapi/jambase (SerpAPI free tier
+- Cost controls: push-triggered CI runs skip ticketmaster/serpapi (SerpAPI free tier
   is 250 searches/month). Don't remove the `GITHUB_EVENT_NAME === 'push'` gate in `run.ts`.
 - `base: '/nyc-events-dashboard/'` is hardcoded in `vite.config.ts` + PWA manifest (4 places).
 - Workflow secret `MAPTILER_API_KEY` feeds env var `VITE_MAPTILER_API_KEY` — name mismatch is intentional.
 - All secrets are GitHub Actions secrets read via `process.env`. Never write a key into a file.
 - Data commits use `[skip ci]` and a reset+reapply push strategy (`deploy.yml`); `events.json`
   has `merge=ours` in `.gitattributes`. Don't "fix" either.
-- Only jambase + ticketmaster set `city`/`state`; the whole multi-state archive depends on them.
+- Only ticketmaster sets `city`/`state` now; the whole multi-state archive depends on it.
+- `RETIRED_SOURCES` in `run.ts` lists sources we stopped reading, and why. Check it before re-adding one.
 
 ## Skills for this repo
 

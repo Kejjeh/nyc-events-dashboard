@@ -27,7 +27,6 @@ which are genuinely blocked from an automated job.
 | **NYC Parks** events, next 14 days (`w3wp-dpdi`) | free outdoor programming, SummerStage, movies | Socrata JSON, keyless |
 | **GrowNYC Greenmarkets** (`8vwk-6iz2`) | farmers markets, all 4 boroughs | Socrata JSON, keyless |
 | **Smorgasburg** | weekend food markets + special events | Squarespace JSON |
-| **SmallsLIVE** | Smalls / Mezzrow / Café jazz sets | undocumented calendar JSON |
 | **Village Vanguard** | nightly jazz | SquadUp Next.js data |
 | **DICE.fm** | comedy, music, theater, film, sports | keyless Next.js data |
 | **TodayTix** | off-Broadway / theater | keyless `api.todaytix.com` |

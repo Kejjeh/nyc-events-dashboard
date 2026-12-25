@@ -91,6 +91,8 @@ export interface RefreshOptions {
   onPush: boolean;
   /** Fetches and classifies every source (`collectSources` in run.ts). */
   collect: (nowIso: string, onPush: boolean) => Promise<SourceOutcome[]>;
+  /** Sources we no longer read; see `PipelineDeps.retiredSources`. */
+  retiredSources?: readonly string[];
   keys?: {
     googleMaps?: string;
     openWeather?: string;
@@ -135,6 +137,7 @@ export async function refresh(opts: RefreshOptions): Promise<PipelineResult> {
     previousArchive: previousArchive.events,
     hasExistingOutput: !previous.absent,
     previousProvenance: previous.provenance,
+    retiredSources: opts.retiredSources,
     googleMapsKey: opts.keys?.googleMaps,
     openWeatherKey: opts.keys?.openWeather,
     spotifyToken,

@@ -526,3 +526,28 @@ describe('runPipeline — existing semantics are preserved', () => {
     expect(result.status).toBe('published');
   });
 });
+
+describe('retired sources', () => {
+  it('publishes nothing from a retired source, live or archived, and keeps the rest', async () => {
+    const result = await runPipeline({
+      nowIso: NOW,
+      onPush: true,
+      outcomes: [skippedSource('ticketmaster', 'push run')],
+      previousLive: [banked('smallslive', '2026-10-01T20:00:00'), banked('ticketmaster', '2026-10-01T20:00:00')],
+      previousArchive: [
+        banked('jambase', '2027-03-01T20:00:00', { city: 'Boston', state: 'MA' }),
+        banked('ticketmaster', '2027-03-01T20:00:00', { city: 'Boston', state: 'MA' }),
+      ],
+      hasExistingOutput: true,
+      retiredSources: ['smallslive', 'jambase'],
+      liveStages: [],
+      archiveStages: [],
+    });
+
+    if (result.status !== 'published') throw new Error('expected a published run');
+    expect(result.live.events.map((e) => e.source)).toEqual(['ticketmaster']);
+    expect(result.archive.events.map((e) => e.source)).toEqual(['ticketmaster']);
+    expect(result.live.sources.map((s) => s.source)).toEqual(['ticketmaster']);
+    expect(result.carried).toBe(2);
+  });
+});
