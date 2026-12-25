@@ -114,11 +114,13 @@ const SQUADUP_EVENT_BASE = 'https://www.squadup.com/api/v3/events/';
  */
 export async function fetchVillageVanguard(): Promise<RawBatch> {
   const headers = { 'User-Agent': BROWSER_UA };
-  const home = await (await fetchWithRetry(VV_HOME, { headers })).text();
+  const homeRes = await fetchWithRetry(VV_HOME, { headers });
+  if (!homeRes.ok) throw new Error(`Village Vanguard fetch failed: HTTP ${homeRes.status}`);
+  const home = await homeRes.text();
   const slugs = [
     ...new Set([...home.matchAll(/vv\.squadup\.com\/artists\/([a-z0-9-]+)/g)].map((m) => m[1])),
   ];
-  if (slugs.length === 0) return { source: 'village-vanguard', records: [] };
+  if (slugs.length === 0) throw new Error('Village Vanguard: no artists on the home page');
 
   // Discover the page chunk (hashed filename), the access token, and the slug map.
   const shell = await (await fetchWithRetry(`${VV_ARTIST_BASE}${slugs[0]}`, { headers })).text();
@@ -178,6 +180,7 @@ export async function fetchVillageVanguard(): Promise<RawBatch> {
       }),
     )
   ).filter(Boolean);
+  if (records.length === 0) throw new Error(`Village Vanguard: none of ${jobs.length} shows could be read`);
 
   return { source: 'village-vanguard', records };
 }

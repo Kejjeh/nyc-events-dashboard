@@ -75,6 +75,7 @@ async function main(): Promise<void> {
     nowIso,
     onPush,
     collect: collectSources,
+    annotate: process.env.GITHUB_ACTIONS === 'true',
     keys: {
       googleMaps: process.env.GOOGLE_MAPS_API_KEY,
       openWeather: process.env.OPENWEATHER_API_KEY,

@@ -183,3 +183,45 @@ describe('refresh — files that are genuinely absent or healthy', () => {
     expect(JSON.parse(writes[ARC]).events.map((e: Event) => e.id)).toEqual(['jambase:2027-03-01T20:00:00']);
   });
 });
+
+describe('failing-source warnings', () => {
+  const failing = async (): Promise<SourceOutcome[]> => [
+    okBpl(),
+    { source: 'smallslive', health: 'error', batch: null, detail: 'HTTP 500' },
+  ];
+  const files = {
+    [OUT]: payload([], {
+      sources: [{ source: 'smallslive', count: 0, fresh: false, status: 'error', asOf: '2026-09-10T16:00:00.000Z' }],
+    }),
+    [ARC]: payload([]),
+  };
+
+  async function lines(annotate?: boolean) {
+    const out: string[] = [];
+    const result = await refresh({
+      nowIso: NOW,
+      onPush: true,
+      collect: failing,
+      annotate,
+      paths: { output: OUT, archive: ARC },
+      io: memIo(files).io,
+      liveStages: [],
+      archiveStages: [],
+      log: { info: (m) => out.push(m), warn: () => {} },
+    });
+    return { result, warnings: out.filter((l) => l.startsWith('::warning')) };
+  }
+
+  it('warns about the failing source on GitHub and still publishes the rest', async () => {
+    const { result, warnings } = await lines(true);
+
+    expect(result.status).toBe('published');
+    expect(warnings).toEqual([
+      '::warning title=Event source failing%3A smallslive::HTTP 500. Last refreshed 2026-09-10.',
+    ]);
+  });
+
+  it('prints no GitHub commands on a local run', async () => {
+    expect((await lines()).warnings).toEqual([]);
+  });
+});

@@ -5,6 +5,7 @@ import type { Event, SourceStatus } from '../domain/event';
 import { runPipeline, type PipelineLogger, type PipelineResult } from './runPipeline';
 import type { EnrichmentStage } from './enrichmentChain';
 import type { SourceOutcome } from './sourceOutcome';
+import { sourceWarnings } from './sourceWarnings';
 import type { PreviousProvenance } from './sourceSummary';
 
 export const OUTPUT_PATH = 'public/data/events.json';
@@ -101,6 +102,8 @@ export interface RefreshOptions {
   liveStages?: EnrichmentStage[];
   archiveStages?: EnrichmentStage[];
   log?: PipelineLogger;
+  /** On GitHub Actions: show each failing source as a warning on the run's page. */
+  annotate?: boolean;
 }
 
 /**
@@ -119,6 +122,9 @@ export async function refresh(opts: RefreshOptions): Promise<PipelineResult> {
   const previousArchive = await readSnapshot(archivePath, io);
 
   const outcomes = await opts.collect(opts.nowIso, opts.onPush);
+  if (opts.annotate) {
+    for (const line of sourceWarnings(outcomes, previous.provenance?.sources)) log.info(line);
+  }
   const spotifyToken = (await opts.keys?.spotifyToken?.()) ?? null;
 
   const result = await runPipeline({
