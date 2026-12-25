@@ -36,6 +36,7 @@ with `git checkout -- public/data/`.
 - `src/ingestion/<source>.ts` — pure `normalize<Source>Event(raw) => Event | null`, one per source, test-first.
 - `src/pipeline/assemble.ts` — `SourceName` union + `NORMALIZERS` registry; drops bad records.
 - `src/pipeline/sourceOutcome.ts` — per-source outcome: `ok` / `missing-key` / `skipped` / `error`. Only `ok` is authoritative.
+- `src/pipeline/sourceWarnings.ts` — one GitHub Actions warning per failing source, shown on the run's page.
 - `src/pipeline/runPipeline.ts` — the orchestration itself, I/O-free and injectable (`run.ts` supplies clock, fetchers, files).
 - `src/pipeline/carryForward.ts` — keeps last-good events for sources that were not authoritative this run.
 - `src/pipeline/dedup.ts` — collapses the same show across ticketing sources into `altTicketLinks`.

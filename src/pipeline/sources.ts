@@ -114,7 +114,9 @@ const SQUADUP_EVENT_BASE = 'https://www.squadup.com/api/v3/events/';
  */
 export async function fetchVillageVanguard(): Promise<RawBatch> {
   const headers = { 'User-Agent': BROWSER_UA };
-  const home = await (await fetchWithRetry(VV_HOME, { headers })).text();
+  const homeRes = await fetchWithRetry(VV_HOME, { headers });
+  if (!homeRes.ok) throw new Error(`Village Vanguard fetch failed: HTTP ${homeRes.status}`);
+  const home = await homeRes.text();
   const slugs = [
     ...new Set([...home.matchAll(/vv\.squadup\.com\/artists\/([a-z0-9-]+)/g)].map((m) => m[1])),
   ];
