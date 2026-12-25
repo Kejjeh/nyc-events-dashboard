@@ -29,5 +29,10 @@
     "maplibre-gl": "^5.24.1",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
+  },
+  "overrides": {
+    "workbox-build": {
+      "glob": "^15.0.8"
+    }
   }
 }
