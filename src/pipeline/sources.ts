@@ -5,7 +5,15 @@ import { smorgasburgMarketDescriptors } from '../ingestion/smorgasburg';
 import { greenmarketDescriptors } from '../ingestion/nycGreenmarket';
 import { nycDateOf } from '../ingestion/datetime';
 import { fetchJson, fetchText, fetchWithRetry } from './http';
+import { LIVE_WINDOW_DAYS } from './partition';
 import { MissingCredentialsError } from './sourceOutcome';
+import {
+  fetchTicketmasterWindows,
+  paced,
+  TM_MAX_PAGES,
+  TM_PAGE_SIZE,
+  type TmResponse,
+} from './ticketmasterWindows';
 
 const BROWSER_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
@@ -872,8 +880,20 @@ export async function fetchResidentAdvisor(nowIso: string): Promise<RawBatch> {
 const TICKETMASTER_STATES = [
   'NY', 'NJ', 'CT', 'RI', 'MA', 'PA', 'MD', 'DE', 'DC', 'VA', 'NH', 'VT', 'ME',
 ];
-// TM caps deep paging at (page+1)*size <= 1000, so up to 5 pages of 200 per state.
-const TICKETMASTER_MAX_PAGES = 5;
+/**
+ * New York has far more than the 1,000 events one query can reach, and it feeds
+ * the live board, so it is read window by window over the board's whole range.
+ * The other states only feed the archive and keep a single query each.
+ */
+const TICKETMASTER_WINDOWED_STATE = 'NY';
+/**
+ * Calls New York may use per run. With ≤60 for the other states, the two daily
+ * cron runs plus a manual one stay under Ticketmaster's free 5,000 calls/day
+ * (3,780 before retries).
+ */
+const TICKETMASTER_WINDOWED_MAX_CALLS = 1200;
+/** Ticketmaster allows 5 requests/second; start calls no closer than 4/second. */
+const TICKETMASTER_CALL_GAP_MS = 250;
 
 /**
  * Fetches upcoming events from Ticketmaster across the Northeast / rail-corridor
@@ -886,24 +906,43 @@ const TICKETMASTER_MAX_PAGES = 5;
 export async function fetchTicketmaster(apiKey: string | undefined, nowIso: string): Promise<RawBatch> {
   if (!apiKey) throw new MissingCredentialsError('TICKETMASTER_API_KEY');
 
-  const startDateTime = `${nowIso.slice(0, 19)}Z`;
+  const query = paced((params: Record<string, string>): Promise<TmResponse> => {
+    const search = new URLSearchParams({
+      apikey: apiKey,
+      countryCode: 'US',
+      sort: 'date,asc',
+      size: String(TM_PAGE_SIZE),
+      ...params,
+    });
+    return fetchJson(`${TICKETMASTER_URL}?${search}`, undefined, 'Ticketmaster');
+  }, TICKETMASTER_CALL_GAP_MS);
+
   const byId = new Map<string, any>();
+  const keep = (events: any[]) => {
+    for (const e of events) if (e?.id) byId.set(e.id, e);
+  };
+
+  const startMs = new Date(nowIso).getTime();
+  keep(
+    await fetchTicketmasterWindows({
+      startMs,
+      // The board's cutoff is a whole calendar day, so read a day past it.
+      endMs: startMs + (LIVE_WINDOW_DAYS + 1) * 24 * 60 * 60 * 1000,
+      maxCalls: TICKETMASTER_WINDOWED_MAX_CALLS,
+      fetchPage: (startDateTime, endDateTime, page) =>
+        query({ stateCode: TICKETMASTER_WINDOWED_STATE, startDateTime, endDateTime, page: String(page) }),
+    }),
+  );
+
+  const startDateTime = `${nowIso.slice(0, 19)}Z`;
   for (const stateCode of TICKETMASTER_STATES) {
-    for (let page = 0; page < TICKETMASTER_MAX_PAGES; page++) {
-      const params = new URLSearchParams({
-        apikey: apiKey,
-        countryCode: 'US',
-        stateCode,
-        startDateTime,
-        sort: 'date,asc',
-        size: '200',
-        page: String(page),
-      });
-      const body = (await fetchJson(`${TICKETMASTER_URL}?${params}`, undefined, 'Ticketmaster')) as any;
+    if (stateCode === TICKETMASTER_WINDOWED_STATE) continue;
+    for (let page = 0; page < TM_MAX_PAGES; page++) {
+      const body = await query({ stateCode, startDateTime, page: String(page) });
       const events = body?._embedded?.events ?? [];
-      for (const e of events) if (e?.id) byId.set(e.id, e);
+      keep(events);
       const totalPages = body?.page?.totalPages ?? 1;
-      if (events.length === 0 || page + 1 >= Math.min(totalPages, TICKETMASTER_MAX_PAGES)) break;
+      if (events.length === 0 || page + 1 >= Math.min(totalPages, TM_MAX_PAGES)) break;
     }
   }
   return { source: 'ticketmaster', records: [...byId.values()] };
