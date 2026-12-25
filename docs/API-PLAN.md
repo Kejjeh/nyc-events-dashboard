@@ -85,7 +85,7 @@ enrichment niceties. SeatGeek and Bandsintown are optional given their limits.
     `event_borough` directly (no geocoding needed).
   - `6v4b-5gp4` **Public Programs Special Events.**
   - `fudw-fgrp` **NYC Parks Events Listing** — has a `cost_free` flag + canonical
-    URL. *(Caveat: public copy has stale dates; live Parks RSS already covers
+    URL. *(Caveat: public copy has stale dates; the Parks 14-day dataset covers
     this — evaluate before shipping.)*
 - **Work:** one normalizer + fetcher each, same shape as `nycOpenData.ts`.
 

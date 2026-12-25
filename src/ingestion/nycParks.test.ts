@@ -2,16 +2,14 @@ import { describe, it, expect } from 'vitest';
 import { normalizeParksEvent } from './nycParks';
 
 describe('normalizeParksEvent', () => {
-  it('normalizes a Parks concert RSS item into a free music Event', () => {
-    // Shape produced by parsing one <item> of the NYC Parks events RSS feed.
+  it('normalizes a Parks concert row into a free music Event', () => {
+    // Shape of one row of the NYC Open Data dataset w3wp-dpdi (unused columns left out).
     const raw = {
       guid: '2200001',
       title: 'Charlie Parker Jazz Festival',
-      link: 'http://www.nycgovparks.org/events/2026/08/23/charlie-parker-jazz-festival',
-      startdate: '2026-08-23',
-      enddate: '2026-08-23',
-      starttime: '3:00 pm',
-      endtime: '7:00 pm',
+      link: { url: 'http://www.nycgovparks.org/events/2026/08/23/charlie-parker-jazz-festival' },
+      starttime: '2026-08-23T15:00:00.000',
+      endtime: '2026-08-23T19:00:00.000',
       location: 'Marcus Garvey Park',
       categories: 'Best for Kids | Concerts | Free Summer Concerts',
       coordinates: '40.80230, -73.94209', // Harlem, Manhattan
@@ -40,11 +38,9 @@ describe('normalizeParksEvent', () => {
     return normalizeParksEvent({
       guid: '1',
       title: 'x',
-      link: 'x',
-      startdate: '2026-08-23',
-      enddate: '2026-08-23',
-      starttime: '1:00 pm',
-      endtime: '2:00 pm',
+      link: { url: 'x' },
+      starttime: '2026-08-23T13:00:00.000',
+      endtime: '2026-08-23T14:00:00.000',
       location: 'x',
       categories,
       coordinates: '40.80230, -73.94209',
@@ -68,11 +64,9 @@ describe('normalizeParksEvent', () => {
     return normalizeParksEvent({
       guid: '1',
       title: 'x',
-      link: 'x',
-      startdate: '2026-08-23',
-      enddate: '2026-08-23',
-      starttime: '1:00 pm',
-      endtime: '2:00 pm',
+      link: { url: 'x' },
+      starttime: '2026-08-23T13:00:00.000',
+      endtime: '2026-08-23T14:00:00.000',
       location: 'x',
       categories: 'Nature',
       coordinates,
@@ -92,5 +86,35 @@ describe('normalizeParksEvent', () => {
     ['outside NYC (Newark)', '40.73570, -74.17240'],
   ])('drops events outside the four boroughs (%s)', (_label, coordinates) => {
     expect(eventAt(coordinates)).toBeNull();
+  });
+
+  it('leaves the end off, rather than dropping the event, when the row has none', () => {
+    const event = normalizeParksEvent({
+      guid: '1',
+      title: 'x',
+      link: { url: 'x' },
+      starttime: '2026-08-23T13:00:00.000',
+      location: 'x',
+      categories: 'Nature',
+      coordinates: '40.80230, -73.94209',
+    });
+
+    expect(event!.start).toBe('2026-08-23T13:00:00');
+    expect(event).not.toHaveProperty('end');
+  });
+
+  it.each(['title', 'guid', 'starttime'])('drops a row with no %s', (field) => {
+    const raw: Record<string, unknown> = {
+      guid: '1',
+      title: 'x',
+      link: { url: 'x' },
+      starttime: '2026-08-23T13:00:00.000',
+      location: 'x',
+      categories: 'Nature',
+      coordinates: '40.80230, -73.94209',
+    };
+    delete raw[field];
+
+    expect(normalizeParksEvent(raw)).toBeNull();
   });
 });

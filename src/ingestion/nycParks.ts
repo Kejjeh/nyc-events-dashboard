@@ -1,5 +1,4 @@
 import type { Category, Event } from '../domain/event';
-import { combineDateTime } from './datetime';
 import { nycLocationFromLatLng } from './nycLocation';
 
 /**
@@ -61,29 +60,39 @@ function categoryForParks(categories: string): Category {
   return 'other';
 }
 
+/** Socrata's "2026-08-23T15:00:00.000" (New York wall-clock) as our bare local ISO. */
+function localIso(value: unknown): string | undefined {
+  return typeof value === 'string' && value ? value.slice(0, 19) : undefined;
+}
+
 /**
- * Derives the borough from a "lat, lon" coordinate string via point-in-polygon
- * against the four target boroughs. Returns null for points outside them
- * (Staten Island, New Jersey, bad data).
+ * Normalizes one row of the city's "NYC Parks Public Events – Upcoming 14 Days"
+ * dataset. The borough comes from the row's "lat, lon" string by
+ * point-in-polygon against the four target boroughs; points outside them
+ * (Staten Island, New Jersey, bad data) return null. The dataset leaves out
+ * empty columns, so everything but the id, title, start and place is optional.
  */
 export function normalizeParksEvent(raw: any): Event | null {
+  const start = localIso(raw.starttime);
+  if (!raw.guid || !raw.title || !start) return null;
+
   const [lat, lon] = (raw.coordinates ?? '').split(',').map((n: string) => parseFloat(n.trim()));
   const loc = nycLocationFromLatLng(lat, lon);
-  if (!loc) {
-    return null;
-  }
+  if (!loc) return null;
 
+  const end = localIso(raw.endtime);
   return {
     id: `nyc-parks:${raw.guid}`,
     title: raw.title,
-    category: categoryForParks(raw.categories),
+    category: categoryForParks(raw.categories ?? ''),
     ...loc,
-    venue: raw.location,
-    start: combineDateTime(raw.startdate, raw.starttime),
-    end: combineDateTime(raw.enddate, raw.endtime),
+    venue: raw.location ?? raw.parknames ?? 'NYC Parks',
+    start,
+    ...(end && { end }),
     isFree: true,
-    url: raw.link,
+    url: raw.link?.url ?? '',
     source: 'nyc-parks',
-    ...(Number.isFinite(lat) && Number.isFinite(lon) && { lat, lon }),
+    lat,
+    lon,
   };
 }

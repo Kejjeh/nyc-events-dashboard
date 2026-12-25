@@ -24,7 +24,7 @@ which are genuinely blocked from an automated job.
 | Source | Covers | Access |
 |---|---|---|
 | **NYC Open Data — Permitted Events** (`bkfu-528j`) | street fairs, festivals, parades | Socrata JSON, keyless |
-| **NYC Parks** events RSS | free outdoor programming, SummerStage, movies | RSS/XML |
+| **NYC Parks** events, next 14 days (`w3wp-dpdi`) | free outdoor programming, SummerStage, movies | Socrata JSON, keyless |
 | **GrowNYC Greenmarkets** (`8vwk-6iz2`) | farmers markets, all 4 boroughs | Socrata JSON, keyless |
 | **Smorgasburg** | weekend food markets + special events | Squarespace JSON |
 | **SmallsLIVE** | Smalls / Mezzrow / Café jazz sets | undocumented calendar JSON |
@@ -47,7 +47,7 @@ boundaries (NYC Open Data `9nt8-h7nd`).
      `event_borough` directly (no geocoding needed).
    - `fudw-fgrp` **NYC Parks Events Listing** — has a `cost_free` flag, canonical
      URL, and start/end times. *(Caveat: the public copy currently has stale
-     dates; the live Parks RSS source already covers this.)*
+     dates; `w3wp-dpdi` already covers this.)*
    - `6v4b-5gp4` Public Programs Special Events.
    - A free **app token** (`X-App-Token`) only raises rate limits; not required.
 
