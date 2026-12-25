@@ -166,7 +166,10 @@ Two uses: **(a)** geocode venue addresses for the coverage lift; **(b)** attach
 - **Caveat:** **artist-centric** — query by artist name, not "all NYC shows."
   Worth it only if we maintain a watchlist of artists/venues to poll.
 
-### 11. JamBase — ACTIVE (⏳ trial, expires ~2026-06-30)
+### 11. JamBase — RETIRED 2026-12-25 (trial expired; see DECISIONS 17)
+> The site no longer reads JamBase or shows its stored events. The notes below are
+> from when it was live.
+>
 > ⚠️ **The JamBase key is a 14-day trial** ("no credit card — start now, upgrade
 > anytime"). When it lapses the key goes **inactive**. **Renew or replace
 > `JAMBASE_API_KEY` by ~June 30, 2026**, or JamBase stops adding fresh concerts.

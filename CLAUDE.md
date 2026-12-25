@@ -20,7 +20,7 @@ npm run build:data   # data pipeline — READ THE WARNING BELOW FIRST
 ```
 
 **`build:data` note:** a keyless local run no longer wipes the bank — keyed
-fetchers (ticketmaster, seatgeek, songkick, serpapi, jambase) throw
+fetchers (ticketmaster, seatgeek, songkick, serpapi) throw
 `MissingCredentialsError`, so they count as *not configured*, not as a successful
 zero, and carry-forward keeps their banked events (see `sourceOutcome.ts`). It
 still rewrites `public/data/*.json` with a fresh `generatedAt` and whatever your

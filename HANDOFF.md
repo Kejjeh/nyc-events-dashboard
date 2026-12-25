@@ -114,14 +114,10 @@ list — the footer is correspondingly longer on a bad run.
      through; fixed in `http.ts` ("HTTP 403 on all 4 attempts").
    - nyc-parks — HTTP 405 (RSS; 1294 records locally, so a CI-IP block).
    - eventbrite — every lane parses to zero (markup drift; 0 locally too).
-   - smallslive, eventbrite and jambase are retired: see DECISIONS 17.
    - serpapi — HTTP 400 with the key set (`***` in the log): a bad request, so
      check the key's validity/quota on the SerpAPI account, not the code.
-   - jambase — HTTP 401 (expired trial; see bug 5).
-5. **jambase `fresh: false`** — trial key expired ~Jun 30 as planned; 724
-   banked events (2026-09-18) decaying as dates pass. Decision needed:
-   renew/replace key, or remove the wiring to silence per-run failures (see
-   docs/API-PLAN.md §11). Owner has ruled out renewal for now.
+5. ~~jambase on an expired key~~ **RETIRED 2026-12-25**, with smallslive (16) and
+   eventbrite (4): see DECISIONS 17.
 6. ~~cityparks `fresh: false`~~ — recovered on its own; fresh with 91 events in
    the 2026-09-18 payload. No action; re-check if it lapses again.
 7. ~~Keyless `build:data` wipes banked events~~ **FIXED 2026-09-18.** Root cause:
@@ -208,9 +204,6 @@ list — the footer is correspondingly longer on a bad run.
     Parks event ending before it starts. All now 0. An end that is not after the
     start falls back to start + 2 h.
 16. **OPEN, seen 2026-12-25, not fixed:**
-    - smallslive has failed every run since 2026-12-16 ("calendar template parsed
-      to zero records", most likely a markup change). 428 banked events are decaying.
-      Needs a sample of the current `/search/upcoming-ajax/` payload.
     - serpapi: every event since at least 2026-10-18 has an empty `url`, so its
       cards have no link. Needs a sample payload to see where the link moved.
     - nyc-parks titles keep numeric entities ("New Year&#8217;s Eve"): 8 of 244.
@@ -234,13 +227,8 @@ list — the footer is correspondingly longer on a bad run.
   so it can be tested offline), `runPipeline.test.ts` (15 integration fixtures
   driving the real assemble/carry-forward/dedup/partition path), plus
   `sourceOutcome.test.ts`. 373 tests green.
-- Investigate cityparks + eventbrite failures (bugs 4/6). Accept: root cause
+- Investigate cityparks failures (bug 6). Accept: root cause
   written here, fix if it's a parser/URL change.
-- JamBase decision (bug 5): ask the repo owner whether to renew. If no key is
-  coming, remove jambase from the `collectSources()` list to stop the per-run
-  noise (keep normalizer + tests; carry-forward keeps banked events either way).
-  Not urgent now: a lapsed key reads as `missing-key`, which is honest and
-  non-destructive.
 
 **P2 — quality**
 - ~~MapView fixes (bug 8)~~ **DONE 2026-09-18** — see bug 8. Landed
@@ -263,7 +251,6 @@ list — the footer is correspondingly longer on a bad run.
 
 ## Open questions (for the repo owner)
 
-- Renew/replace JAMBASE_API_KEY (paid?) or retire the source?
 - Songkick: was the API application ever approved / is the key valid? (The
   Actions secret is currently blank — see bug 1.)
 - A June architecture review (prior session, not in repo) picked a "Candidate 1"
