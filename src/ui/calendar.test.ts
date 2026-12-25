@@ -81,3 +81,68 @@ describe('toIcs', () => {
     expect(ics).toMatch(/\r\n /);
   });
 });
+
+/** The ICS content lines with RFC 5545 folding undone. */
+function icsLines(event: Event): string[] {
+  return toIcs(event, '2026-06-10T12:00:00Z').replace(/\r\n /g, '').split('\r\n');
+}
+
+describe('real source shapes that used to export broken entries', () => {
+  // NYC Open Data (Socrata) timestamps carry milliseconds.
+  const socrata: Event = {
+    ...base,
+    source: 'nyc-open-data',
+    start: '2026-12-27T08:00:00.000',
+    end: '2026-12-27T10:00:00.000',
+  };
+
+  it('drops fractional seconds, which neither calendar format allows', () => {
+    const url = new URL(googleCalendarUrl(socrata));
+    expect(url.searchParams.get('dates')).toBe('20261227T080000/20261227T100000');
+    expect(icsLines(socrata)).toContain('DTSTART;TZID=America/New_York:20261227T080000');
+    expect(icsLines(socrata)).toContain('DTEND;TZID=America/New_York:20261227T100000');
+  });
+
+  it('drops fractional seconds from the default end too', () => {
+    const url = new URL(googleCalendarUrl({ ...socrata, end: undefined }));
+    expect(url.searchParams.get('dates')).toBe('20261227T080000/20261227T100000');
+  });
+
+  it('falls back to the default duration when the end is not after the start', () => {
+    // NYC Parks published a New Year's Eve party as 10 PM – 12:30 AM on one date.
+    const party = { ...base, start: '2026-12-31T22:00:00', end: '2026-12-31T00:30:00' };
+    const url = new URL(googleCalendarUrl(party));
+    expect(url.searchParams.get('dates')).toBe('20261231T220000/20270101T000000');
+    expect(icsLines(party)).toContain('DTEND;TZID=America/New_York:20270101T000000');
+
+    const zeroLength = new URL(googleCalendarUrl({ ...base, end: base.start }));
+    expect(zeroLength.searchParams.get('dates')).toBe('20260615T200000/20260615T220000');
+  });
+
+  it('makes an all-day event last at least one day (DTEND is exclusive)', () => {
+    const url = new URL(googleCalendarUrl({ ...base, start: '2026-06-15', end: '2026-06-15' }));
+    expect(url.searchParams.get('dates')).toBe('20260615/20260616');
+  });
+
+  it('calls only free events free', () => {
+    const paid = { ...base, isFree: false };
+    expect(new URL(googleCalendarUrl(paid)).searchParams.get('details')).toBe(
+      'https://example.com/e/123\n\nVia NYC Events.',
+    );
+    expect(icsLines(paid).join('\n')).not.toContain('Free event');
+    expect(new URL(googleCalendarUrl(base)).searchParams.get('details')).toBe(
+      'https://example.com/e/123\n\nFree event via NYC Events.',
+    );
+  });
+
+  it.each([['empty', ''], ['script', 'javascript:alert(1)']])(
+    'leaves out an unusable link (%s)',
+    (_label, url) => {
+      const event = { ...base, url };
+      expect(new URL(googleCalendarUrl(event)).searchParams.get('details')).toBe('Free event via NYC Events.');
+      const lines = icsLines(event);
+      expect(lines.some((l) => l.startsWith('URL:'))).toBe(false);
+      expect(lines).toContain('DESCRIPTION:Free event via NYC Events.');
+    },
+  );
+});
