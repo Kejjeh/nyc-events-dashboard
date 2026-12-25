@@ -114,6 +114,7 @@ list — the footer is correspondingly longer on a bad run.
      through; fixed in `http.ts` ("HTTP 403 on all 4 attempts").
    - nyc-parks — HTTP 405 (RSS; 1294 records locally, so a CI-IP block).
    - eventbrite — every lane parses to zero (markup drift; 0 locally too).
+   - smallslive, eventbrite and jambase are retired: see DECISIONS 17.
    - serpapi — HTTP 400 with the key set (`***` in the log): a bad request, so
      check the key's validity/quota on the SerpAPI account, not the code.
    - jambase — HTTP 401 (expired trial; see bug 5).

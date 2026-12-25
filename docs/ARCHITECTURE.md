@@ -14,9 +14,9 @@ reproducible. Everything else follows from two constraints: free-tier API quotas
 GitHub Actions (cron 11:00/23:00 UTC, push, manual)  [deploy.yml]
   npm test
   npm run build:data                                  [src/pipeline/run.ts]
-    1 fetch     sources.ts: 17 fetch<Src>() in parallel, each wrapped in
+    1 fetch     sources.ts: 14 fetch<Src>() in parallel, each wrapped in
                 settle() — a throwing source is logged and EXCLUDED from
-                succeededSources; push runs skip ticketmaster/serpapi/jambase
+                succeededSources; push runs skip ticketmaster/serpapi
     2 assemble  assemble.ts: NORMALIZERS[source](record) → Event; bad records
                 dropped; per-source dedup by id
     3 carry     carryForward.ts: previous live+archive events whose source is

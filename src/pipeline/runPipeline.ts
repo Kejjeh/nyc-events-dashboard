@@ -69,6 +69,8 @@ export interface PipelineDeps {
   hasExistingOutput: boolean;
   /** The previous `events.json`'s `generatedAt` + `sources`, so carried rows keep their as-of. */
   previousProvenance?: PreviousProvenance;
+  /** Sources we no longer read; their banked events are dropped, not carried. */
+  retiredSources?: readonly string[];
   googleMapsKey?: string;
   openWeatherKey?: string;
   spotifyToken?: string | null;
@@ -112,6 +114,7 @@ export async function runPipeline(deps: PipelineDeps): Promise<PipelineResult> {
     previousLive,
     previousArchive,
     hasExistingOutput,
+    retiredSources = [],
     liveStages = liveEnrichmentStages,
     archiveStages = archiveEnrichmentStages,
     log = SILENT_LOGGER,
@@ -130,7 +133,7 @@ export async function runPipeline(deps: PipelineDeps): Promise<PipelineResult> {
   // run, over the FULL superset (live board + offline archive) so banked
   // far-future / other-city events survive a lapsed source (e.g. the JamBase
   // trial) even though only NYC near-term is displayed.
-  const previousAll = [...previousLive, ...previousArchive];
+  const previousAll = [...previousLive, ...previousArchive].filter((e) => !retiredSources.includes(e.source));
   const withCarry = carryForwardEvents(fresh, previousAll, succeededSources, nowIso);
 
   const carried = withCarry.length - fresh.length;
