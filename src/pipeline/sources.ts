@@ -888,7 +888,8 @@ const TICKETMASTER_STATES = [
 const TICKETMASTER_WINDOWED_STATE = 'NY';
 /**
  * Calls New York may use per run. With ≤60 for the other states, the two daily
- * cron runs plus a manual one stay under Ticketmaster's free 5,000 calls/day.
+ * cron runs plus a manual one stay under Ticketmaster's free 5,000 calls/day
+ * (3,780 before retries).
  */
 const TICKETMASTER_WINDOWED_MAX_CALLS = 1200;
 /** Ticketmaster allows 5 requests/second; start calls no closer than 4/second. */

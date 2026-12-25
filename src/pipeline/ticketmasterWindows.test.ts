@@ -41,10 +41,32 @@ describe('fetchTicketmasterWindows', () => {
   });
 
   it('does not split a range one query can reach', async () => {
-    const fetchPage = fakeApi(catalogue(100, 10)); // exactly 1,000
+    const fetchPage = fakeApi(catalogue(90, 10)); // 900
     const got = await fetchTicketmasterWindows({ startMs: START, endMs: START + 10 * DAY, maxCalls: 50, fetchPage });
-    expect(got).toHaveLength(1000);
+    expect(got).toHaveLength(900);
     expect(fetchPage).toHaveBeenCalledTimes(5);
+  });
+
+  it('still reads everything if the reported total stops counting at 1,000', async () => {
+    const events = catalogue(250, 30);
+    const inner = fakeApi(events);
+    const fetchPage: TmPageFn = async (...args) => {
+      const body = await inner(...args);
+      return { ...body, page: { totalElements: Math.min(body.page!.totalElements!, 1000) } };
+    };
+    const got = await fetchTicketmasterWindows({ startMs: START, endMs: START + 30 * DAY, maxCalls: 1200, fetchPage });
+    expect(got).toHaveLength(events.length);
+  });
+
+  it('rejects when a page comes back empty although the total says it has events', async () => {
+    const inner = fakeApi(catalogue(90, 10));
+    const fetchPage: TmPageFn = async (from, to, page) => {
+      const body = await inner(from, to, page);
+      return page === 2 ? { page: body.page } : body;
+    };
+    await expect(
+      fetchTicketmasterWindows({ startMs: START, endMs: START + 10 * DAY, maxCalls: 50, fetchPage }),
+    ).rejects.toThrow('page 2 is empty');
   });
 
   it('stops at the call limit, keeping the nearest dates and saying where coverage ends', async () => {

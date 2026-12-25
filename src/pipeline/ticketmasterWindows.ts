@@ -27,7 +27,7 @@ export type TmPageFn = (startDateTime: string, endDateTime: string, page: number
 export interface TmWindowOptions {
   startMs: number;
   endMs: number;
-  /** Hard stop on API calls, so no result set can drain the daily quota. */
+  /** Hard stop on API calls, so no result set can drain the daily quota. Retries are not counted. */
   maxCalls: number;
   fetchPage: TmPageFn;
   warn?: (message: string) => void;
@@ -54,7 +54,11 @@ export async function fetchTicketmasterWindows(opts: TmWindowOptions): Promise<a
     const total = body?.page?.totalElements;
     // Without a total there is no telling a complete window from a truncated one.
     if (typeof total !== 'number') throw new Error('Ticketmaster: response has no page.totalElements');
-    for (const e of body._embedded?.events ?? []) if (e?.id) byId.set(e.id, e);
+    const events = body._embedded?.events ?? [];
+    if (events.length === 0 && page * TM_PAGE_SIZE < total) {
+      throw new Error(`Ticketmaster: page ${page} is empty but the query reports ${total} events`);
+    }
+    for (const e of events) if (e?.id) byId.set(e.id, e);
     return total;
   };
 
@@ -71,13 +75,14 @@ export async function fetchTicketmasterWindows(opts: TmWindowOptions): Promise<a
     if (outOfCalls()) break;
     const total = await load(start, end, 0);
 
-    if (total > REACHABLE && end - start > MIN_WINDOW_MS) {
+    // Exactly 1,000 is split too: it may be a total that stops counting at the reach.
+    if (total >= REACHABLE && end - start > MIN_WINDOW_MS) {
       const mid = Math.floor((start + end) / 2000) * 1000;
       // Overlap by a second so an event exactly on the boundary is in at least one half.
       pending.push([mid - 1000, end], [start, mid]);
       continue;
     }
-    if (total > REACHABLE) {
+    if (total >= REACHABLE) {
       warn(`  ticketmaster: ${total} events between ${tmDate(start)} and ${tmDate(end)}; only the first ${REACHABLE} are reachable`);
     }
 
